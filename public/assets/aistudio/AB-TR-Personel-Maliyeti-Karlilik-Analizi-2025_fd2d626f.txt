@@ -1,0 +1,1652 @@
+================================================================================
+AVRUPA BİRLİĞİ VE BÜYÜK AVRUPA SANAYİ DEVLERİNDE
+YILLIK PERSONEL MALİYETLERİNİN ŞİRKET KÂRLILIĞINA ORANI
+Makro Sektör Ortalamaları ve Denetlenmiş 2025 IFRS Analizi
+================================================================================
+
+Avrupa Birliği (EU-27) genelinde ve kıtanın önde gelen çok uluslu sanayi devlerinde
+yıllık toplam personel maliyetlerinin yıllık şirket kârına oranı, sektörün sermaye
+yoğunluğuna, değer zincirindeki konumuna ve 2025 mali yılındaki döngüsel kârlılık
+şoklarına bağlı olarak 0,38 kattan 21,36 kata kadar geniş bir bantta dağılmaktadır.
+
+Eurostat Yapısal İş İstatistikleri (SBS) 2023-2024 verileri, 2024'te toplam 10.925
+milyar EUR katma değer üreten AB iş ekonomisinde toptan ve perakende ticaretin
+(NACE G) 1,41x, perakende ticaretin (G47) 1,88x, madenciliğin (B) 0,73x ve imalat
+sanayiinin (C) yaklaşık 1,43x düzeyinde bir Personel Maliyeti / Brüt İşletme Artığı
+(GOS) oranıyla çalıştığını göstermektedir. Buna karşılık, sermaye yoğunluğu ve fikri
+mülkiyet kârlılığı yüksek temel eczacılık (C21), rafine petrol (C19) ve elektrik-gaz
+(D) sektörlerinde işgücü payı katma değerin üçte birinin altında kalmakta ve Ücrete
+Göre Düzeltilmiş İşgücü Verimliliği (WALP) üzerinden ima edilen üst sınır Personel /
+Brüt İşletme Artığı oranı 0,38x-0,47x bandına gerilemektedir.
+
+Denetlenmiş 2025 IFRS yıllık faaliyet raporları incelendiğinde, Avrupa'nın büyük
+sanayi ve hizmet devlerinin işletme nakit kârlılığı (FAVÖK) bazında makro sektör
+yapısıyla büyük ölçüde örtüştüğü, ancak esas faaliyet kârı (EBIT) ve net kâr
+düzeyinde ücret katılığı nedeniyle çok daha sert dalgalanmalar yaşadığı görülmektedir.
+
+2025 mali yılında Personel Gideri / FAVÖK (EBITDA) oranı:
+  - Inditex         : 0,52x
+  - BMW Group       : 0,83x
+  - Volkswagen Group: 1,06x (Otomotiv Bölümü FAVÖK bazında 1,53x)
+  - Bayer           : 1,21x (özel kalemler öncesi FAVÖK bazında)
+  - Carrefour       : 1,62x
+  - BASF            : 2,19x (devam eden faaliyetler uyumlu 2,03x)
+  - Robert Bosch    : 4,47x
+
+Esas faaliyet kârı (EBIT) baz alındığında ise gümrük tarifeleri, değer düşüklükleri
+ve yeniden yapılandırma yükleri nedeniyle oran Volkswagen'de 5,53x'e, BASF'de 7,53x'e
+ve Bosch'ta 21,36x'e tırmanırken; enerji devi TotalEnergies'de Personel / IFRS Net Kâr
+oranı 0,76x, Inditex'te ise 0,95x ile net kârın altında kalmıştır.
+
+Bu analizde yalnızca birincil, resmi ve bağımsız denetimden geçmiş kaynaklar (Eurostat
+SBS, Avrupa Merkez Bankası / Deutsche Bundesbank, Fransa Ulusal İstatistik Ofisi INSEE
+ve şirketlerin resmi IFRS Yıllık Raporları, Evrensel Kayıt Dokümanları ve SEC Form
+20-F bildirimleri) esas alınmıştır. Kesin veri bütünlüğü ve tarafsızlık kuralı gereği,
+Eurostat veri tabanında gizli (: C) olarak işaretlenen alt sektör hücreleri ile resmi
+yıllık raporların erişilen kesitlerinde personel gideri dipnotu veya konsolide EBIT
+satırı ayrıştırılamayan şirketler (ArcelorMittal, thyssenkrupp, Nestlé, H&M, Novartis
+ve kısmi verili Siemens) için hiçbir tahminde bulunulmamış, eksik kalemler açıkça
+"Veri erişilemedi" biçiminde raporlanmıştır.
+
+
+--------------------------------------------------------------------------------
+1. METODOLOJİ, MUHASEBE STANDARTLARI VE DÖVİZ KURU ÇERÇEVESİ
+--------------------------------------------------------------------------------
+
+Makroekonomik istatistikler ile şirket düzeyindeki IFRS mali tabloları arasında
+tutarlı karşılaştırma yapabilmek için AB-27 makro omurgası olarak Eurostat Yapısal İş
+İstatistikleri (sbs_ovw_act ve sbs_sc_ovw, Eylül 2026 güncellemesiyle 2021-2024
+dönemi), ölçek yoğunlaşması doğrulaması için INSEE Ésane kayıtları ve döviz
+dönüşümleri için ECB / Deutsche Bundesbank resmi referans kurları kullanılmıştır.
+Destatis ve OECD STAN veri tabanları bu incelemede AB-27 işletme düzeyinde 2023-2024
+dönemine ait daha güncel veya daha kapsamlı bir eşleştirme sunmadığından, birincil
+makro kıyaslama doğrudan harmonize edilmiş Eurostat SBS serileri üzerinden
+yürütülmüştür.
+
+Eurostat SBS çerçevesinde temel kârlılık göstergesi olan Brüt İşletme Artığı
+(Gross Operating Surplus - GOS), "Katma Değer (Value Added) eksi Personel Maliyetleri
+(Employee Benefits Expense)" olarak tanımlanır ve amortisman, faiz ile kurumlar
+vergisi öncesi işletme nakit yaratımını ölçtüğü için kurumsal finansmandaki FAVÖK
+(EBITDA) kavramının makroekonomik karşılığıdır.
+
+Eurostat ayrıca işgücü maliyetine kıyasla yaratılan katma değeri ölçen Ücrete Göre
+Düzeltilmiş İşgücü Verimliliği (Wage-Adjusted Labour Productivity - WALP) göstergesini
+yayımlamaktadır. Bu gösterge, kişi başına görünür katma değerin ücretli çalışan başına
+ortalama personel maliyetine oranının 100 ile çarpılmasıyla elde edilir ve şu analitik
+ilişkiyi verir:
+
+  Katma Değer İçinde İşgücü Payı = Personel Maliyeti / Katma Değer
+                                 = Ücretli Çalışan Oranı / (WALP / 100)
+                                 <= 100 / WALP
+
+Burada Ücretli Çalışan Oranı, ücretli çalışanların (SAL_NR) kendi hesabına çalışan
+işletme sahipleri ve ücretsiz aile işçilerini de içeren toplam istihdama (EMP_NR)
+oranıdır. Çok sayıda mikro işletmenin yer aldığı perakende gibi sektörlerde ücretli
+çalışan oranı %85 civarında olduğundan 100 / WALP gerçek işgücü payının üzerinde bir
+üst sınır verir; buna karşılık büyük fabrikaların ve sermaye yoğun tesislerin egemen
+olduğu rafineri (C19), kimya (C20), ilaç (C21), otomotiv (C29) ve enerji (D)
+sektörlerinde ücretli çalışan oranı %100'e çok yaklaştığı için 100 / WALP katma değer
+içindeki işgücü payına, 1 / (WALP/100 - 1) ise Personel Maliyeti / Brüt İşletme Artığı
+oranına dar bir üst sınır (analitik gösterge) sunar.
+
+Şirket bazındaki hesaplamalarda tüm personel giderleri -brüt ücret ve maaşlar,
+işveren sosyal güvenlik primleri, emeklilik sonrası fayda maliyetleri ve ilgili
+dipnotta kapsanan yeniden yapılandırma/prim giderleri- doğrudan denetlenmiş IFRS
+konsolide mali tablo dipnotlarından alınmıştır. Her şirket için üç kâr tabanı
+ayrıştırılmıştır:
+
+  (1) Esas Faaliyet Kârı (Operating Profit / EBIT)
+  (2) FAVÖK (EBITDA) - şirket tarafından doğrudan raporlanmadığında
+      IFRS EBIT + Nakit Akış Tablosu Amortisman ve İtfa Payları formülüyle hesaplanmıştır
+  (3) Net Kâr (Net Income / Earnings After Tax)
+
+Karşılaştırılabilirliği doğrudan etkileyen üç IFRS muhasebe mekanizması -durdurulan
+faaliyetlerin ayrıştırılması (IFRS 5, örn. BASF ve Carrefour), mağaza kiralarının
+amortismana taşınması (IFRS 16, örn. Inditex ve H&M) ve otomotiv finansal hizmetler
+kiralama varlıkları amortismanı (Volkswagen ve BMW)- ilgili şirketlerin alternatif baz
+hesaplamalarında ayrıca gösterilmiştir.
+
+Euro dışındaki para birimlerinde raporlama yapan şirketlerin (TotalEnergies,
+ArcelorMittal, Novartis için USD; Nestlé için CHF; H&M için SEK) yıllık akış tutarları,
+Deutsche Bundesbank Wechselkursstatistik bülteninde yayımlanan Avrupa Merkez Bankası
+(ECB) resmi yıllık ortalama euro referans kurları kullanılarak EUR'a çevrilmiştir.
+H&M'nin mali yılı 1 Aralık 2024 - 30 Kasım 2025 dönemini kapsadığından (11 ayı 2025
+takvim yılındadır), kur dönüşümünde 2025 ECB yıllık ortalaması esas alınmıştır.
+
+  Döviz Kuru Tablosu (1 EUR =)
+  ------------------------------------------------------------------
+  Para Birimi   2025 Yıllık Ort.   2024 Yıllık Ort.   Kaynak
+  ------------------------------------------------------------------
+  ABD Doları         1,1300            1,0824        ECB / Bundesbank
+  İsviçre Frangı     0,9370            0,9526        ECB / Bundesbank
+                                                     (Nestlé 2025: 0,937)
+  İsveç Kronu       11,0663           11,4325        ECB / Bundesbank
+  İngiliz Sterlini   0,85679           0,84662       ECB / Bundesbank
+  ------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+2. AVRUPA BİRLİĞİ (EU-27) MAKRO SEKTÖR ORTALAMALARI: EUROSTAT SBS ANALİZİ
+--------------------------------------------------------------------------------
+
+Eurostat'ın Eylül 2026'da yayımlanan 2024 referans yıllı Yapısal İş İstatistikleri'ne
+göre Avrupa Birliği (EU-27) iş ekonomisinde 34,0 milyon aktif işletme, 164,5 milyon
+kişiye istihdam sağlamakta ve 10.925 milyar EUR (10,92 trilyon EUR) katma değer
+üretmektedir. İş ekonomisi genelinde çalışan başına ortalama yıllık personel maliyeti
+2021'deki 38.930 EUR düzeyinden 2024'te 44.880 EUR'ya yükselirken, kişi başına görünür
+işgücü verimliliği 66.400 EUR ve brüt işletme oranı (GOS / Ciro) %12,19 olarak
+gerçekleşmiştir.
+
+Büyük ölçekli sanayi işletmelerinin makro ortalamalar içindeki ağırlığı belirleyicidir.
+AB'de 250'den az çalışanı bulunan KOBİ'ler toplam işletme sayısının %99,8'ini ve
+istihdamın %63,5'ini oluştururken, toplam katma değerin %50,9'unu üretmektedir.
+Buna karşılık, sayıca toplam işletmelerin yalnızca %0,2'sini temsil eden 250 ve üzeri
+çalışanlı büyük ölçekli işletmeler, istihdamın %36,5'iyle toplam katma değerin
+%49,1'ini tek başına yaratmaktadır.
+
+Büyük işletmelerin istihdam payı elektrik-gaz (D), madencilik (B), su-atık yönetimi (E)
+ve finans-sigorta (K) sektörlerinde %50'yi aşmakta; imalat sanayiinde (C) ise yaklaşık
+30,0 milyonluk işgücünün 15,2 milyonu KOBİ'lerde, yaklaşık 14,8 milyonu (~%49,3) büyük
+işletmelerde çalışmaktadır.
+
+Ulusal istatistik ofisi kayıtları da bu yoğunlaşmayı teyit etmektedir: Fransa Ulusal
+İstatistik Ofisi (INSEE) Ésane verilerine göre yalnızca 294 büyük işletme (bunların
+%96'sı çok uluslu şirketlerin Fransa operasyonlarıdır), ücretli çalışanların %28'ini
+istihdam etmesine karşın ulusal ciro, katma değer ve brüt işletme artığının (EBE)
+üçte birini üretmekte; KOBİ'lerde ise %29'luk istihdam payına karşılık brüt işletme
+artığı payı %18'de kalmaktadır. Bu ölçek etkisi, büyük çok uluslu devlerin olağan
+kârlılık yıllarında kendi NACE sektör ortalamalarından daha yüksek sermaye yoğunluğuna
+ve daha düşük yapısal işgücü/kâr oranına sahip olma eğilimini açıklamaktadır.
+
+Eurostat SBS veri tabanından (sbs_ovw_act) elde edilen makro bulgular, metodolojik
+şeffaflık açısından iki ayrı tabloda sunulmaktadır. Tablo 1A, Eurostat'ın katma değer,
+personel maliyeti ve brüt işletme artığı tutarlarını doğrudan milyon EUR bazında tam
+olarak yayımladığı sektörleri (ve imalat sanayii toplamının 2023 resmi oranlarından
+cebirsel olarak türetilen makro kıyaslamasını) içermektedir. Tablo 1B ise imalat
+sanayiinin temel alt sektörleri (NACE C10-C29) ile enerji sektöründeki (Bölüm D)
+doğrudan yayımlanan katma değer, ortalama personel maliyeti, görünür işgücü verimliliği
+ve WALP göstergeleri üzerinden hesaplanan üst sınır işgücü payı ve Personel / GOS
+oranlarını göstermektedir.
+
+
+TABLO 1A: EUROSTAT SBS DOĞRUDAN YAYIMLANAN EU-27 SEKTÖR ÜÇLÜLERİ (2023)
+
+NACE sektörü | Ref. yılı | Katma Değer (Mn EUR) | Personel Maliyeti (Mn EUR) |
+GOS (Mn EUR) | Personel/GOS | İşgücü Payı (%) | GOS/Ciro (%)
+
+G - Toptan ve Perakende Ticaret (Toplam)
+  2023 | 1.576.069,0 | 922.976,6 | 653.176,2 | 1,41x | %58,6 | %5,8 (2024: %5,5)
+
+G45 - Motorlu Taşıt Ticareti ve Onarımı
+  2023 | 204.502,5 | 113.606,2 | 90.900,9 | 1,25x | %55,6 | Veri erişilemedi
+
+G46 - Toptan Ticaret (Motorlu Taşıt Hariç)
+  2023 | 778.498,3 | 421.891,8 | 356.661,8 | 1,18x | %54,2 | Veri erişilemedi
+
+G47 - Perakende Ticaret (Motorlu Taşıt Hariç)
+  2023 | 593.068,2 | 387.478,6 | 205.613,4 | 1,88x | %65,3 | Veri erişilemedi
+
+B - Madencilik ve Taş Ocakçılığı
+  2023 (e) | 41.089,5 | 17.400,0 (e) | 24.000,0 (e) | 0,73x | %42,3 | %16,9
+
+F - İnşaat (Karşılaştırma Referansı)
+  2023 | 727.500,0 | 450.400,0 | 277.200,0 | 1,62x | %61,9 | Veri erişilemedi
+
+C - İmalat Sanayii Toplamı (Türetilen referans)*
+  2023 | ~2.500.000 (2024: 2.510.000) | ~1.470.400* | ~1.029.600* | ~1,43x* | ~%58,8* | %10,4
+
+Kaynak veri seti: Eurostat sbs_ovw_act
+
+*Not: İmalat Sanayii (Bölüm C) toplamı için Eurostat'ın 2023 yılına ait yuvarlanmış
+makro göstergeleri (Net Ciro: 9,9 trilyon EUR; Katma Değer: 2,5 trilyon EUR; Brüt
+İşletme Oranı: %10,4) kullanılarak GOS ≈ 9.900 × %10,4 = 1.029,6 milyar EUR ve
+Personel ≈ 2.500 - 1.029,6 = 1.470,4 milyar EUR biçiminde analitik türetim yapılmıştır;
+trilyon düzeyindeki yuvarlama payı nedeniyle işgücü payında ±2 puan civarında
+hassasiyet payı mevcuttur. Bölüm B ve G alt kalemlerindeki küçük toplam farkları
+(Personel + GOS ≠ Katma Değer), Eurostat'ın AB-27 tahmin ve yuvarlama (e) yönteminden
+kaynaklanmaktadır.
+
+
+TABLO 1B: EUROSTAT SBS İMALAT ALT SEKTÖRLERİ VE ENERJİ (EU-27, 2023-2024)
+YAPISAL İŞGÜCÜ YOĞUNLUĞU
+
+NACE | Katma Değer 2023/2024 (Mn EUR) | Görünür Verimlilik 2023/2024 (Bin EUR/Kişi) |
+Ort. Personel Maliyeti 2023 (Bin EUR) | WALP 2023 (%) | Üst Sınır İşgücü Payı |
+Üst Sınır Personel/GOS
+
+C29 - Motorlu Kara Taşıtları İmalatı
+  240.812,4 / 247.124,3 | 99,10 (e) / 103,40 (e) | 62,70 (e) | %156,78 (e)
+  | <= %63,8 | <= 1,76x
+
+C28 - Makine ve Ekipman İmalatı
+  İmalatta 1. büyük sektör* | 92,35 / 95,45 (e) | 62,72 | %144,69
+  | <= %69,1 | <= 2,24x
+
+C19 - Kok Kömürü ve Rafine Petrol
+  46.800,8 / 35.553,3 | 290,01 / 212,52 | 81,40 | %354,36
+  | <= %28,2 | <= 0,39x
+
+D - Elektrik, Gaz, Buhar ve İklimlendirme
+  393.483,5 / 360.000,0 (e) | İş ekonomisi ort. üstünde | 76,92 (2024) | %312,00 (2024)
+  | <= %32,1 | <= 0,47x
+
+C20 - Kimyasalların İmalatı
+  146.000,0 (e) / 150.000,0 (e) | 118,87 (e) / 125,00 (e) | 70,90 | %165,14 (e)
+  | <= %60,6 | <= 1,54x
+
+C21 - Temel Eczacılık ve İlaç İmalatı
+  197.699,0 / 222.362,4 | 291,18 / 316,88 | 80,20 | %362,05
+  | <= %27,6 | <= 0,38x
+
+C24 - Ana Metal Sanayii (Çelik dahil)
+  74.047,9 / 71.600,0 (e) | 84,82 (e) / 82,68 (e) | Veri erişilemedi | Veri erişilemedi
+  | Veri erişilemedi | Veri erişilemedi
+
+C10 - Gıda Ürünlerinin İmalatı
+  246.433,9 / 267.090,3 | 60,57 / Veri erişilemedi | 36,10 | %158,83
+  | <= %63,0 | <= 1,70x
+
+C13 - Tekstil Ürünleri İmalatı
+  : C / 24.486,3 | Veri erişilemedi | İmalatta en düşük* | Veri erişilemedi
+  (2023 KD : C) | Veri erişilemedi | Veri erişilemedi
+
+C14 - Giyim Eşyası İmalatı
+  23.204,4 / 23.236,0 | Veri erişilemedi | Veri erişilemedi | : C (Gizli)
+  | Veri erişilemedi | Veri erişilemedi
+
+C30 - Diğer Ulaşım Araçları (Referans)
+  75.800,0 (e) / 84.000,0 (e) | Veri erişilemedi | 67,95 (e) | %141,21 (e)
+  | <= %70,8 | <= 2,43x
+
+Kaynak veri seti: Eurostat sbs_ovw_act
+
+*Not: Eurostat, C28 Makine İmalatı'nın 2023'te AB imalat sanayiinin en büyük katma
+değer üreticisi olduğunu (C10 Gıda 246,4 Mr EUR ile 2., C29 Otomotiv 240,8 Mr EUR ile
+3. sıradadır) ve C13 Tekstil'in AB imalat sanayiindeki en düşük ortalama personel
+maliyetine sahip olduğunu bildirmektedir. Bölüm G (Dağıtım Ticareti) için doğrulama
+kontrolünde 2023 gerçek işgücü payı %58,6, 100 / WALP (%144,6 WALP üzerinden) ise
+%69,2'dir; aradaki 10,6 puanlık fark, sektördeki 5,46 milyon mikro işletmenin (%93,7)
+yarattığı yüksek kendi hesabına çalışma oranından (ücretli çalışan oranı ~%84,7)
+kaynaklanır. Büyük fabrika ölçeğinin egemen olduğu C19, C20, C21, C29 ve D
+sektörlerinde ise ücretli çalışan oranı %100'e çok yakın olduğundan 100 / WALP gerçek
+işgücü payına dar bir üst sınır verir.
+
+Makro tabloların ortaya koyduğu en dikkat çekici yapısal bulgu, yüksek ücret düzeyinin
+yüksek Personel / Kâr oranı anlamına gelmediğidir. Avrupa imalat sanayiinde çalışan
+başına en yüksek yıllık personel maliyetini ödeyen iki sektör -kok ve rafine petrol
+ürünleri (C19: 81.400 EUR/çalışan) ile temel eczacılık ürünleri (C21: 80.200
+EUR/çalışan)- aynı zamanda katma değer içinde en düşük işgücü payına (<=%27,6-%28,2)
+ve en düşük Personel / Brüt İşletme Artığı oranına (<=0,38x-0,39x) sahiptir. Bunun
+temel nedeni, rafinerilerde devasa fiziksel sermaye donanımının, ilaç sanayiinde ise
+patent korumalı yüksek Ar-Ge marjlarının kişi başına görünür işgücü verimliliğini
+290.000-316.900 EUR düzeyine -yani ortalama personel maliyetinin 3,5-3,6 katına-
+taşımasıdır.
+
+Tersine, çalışan başına ortalama personel maliyetinin 2024'te yalnızca 38.240 EUR
+olduğu dağıtım ticaretinde (G) ve özellikle perakende ticarette (G47) yoğun insan emeği
+ve dar ticari marjlar nedeniyle personel giderleri brüt işletme artığının 1,88 katına
+(katma değerin %65,3'üne) çıkmaktadır. Avrupa'nın geleneksel sanayi omurgası olan
+makine imalatı (C28, <=2,24x), otomotiv (C29, <=1,76x) ve kimya (C20, <=1,54x) ise
+62.700-70.900 EUR bandındaki yüksek mühendislik ve sanayi ücretlerinin, küresel rekabet
+ortamında %145-%165 aralığında sıkışan WALP oranlarıyla buluşması sonucu katma değerin
+üçte ikisine yakınını işgücüne ayıran bir denge sergilemektedir.
+
+
+--------------------------------------------------------------------------------
+3. BÜYÜK AVRUPA ŞİRKETLERİ KARŞILAŞTIRMA TABLOLARI (DENETLENMİŞ 2025 IFRS)
+--------------------------------------------------------------------------------
+
+Aşağıdaki Tablo 2, kapsanan 7 ana sektörden her biri için iki Avrupa devini
+(toplam 14 çok uluslu şirket) içermekte ve istenen tüm sütunları denetlenmiş 2025
+mali yılı (thyssenkrupp için FY 2024/2025) resmi IFRS raporlarına dayandırarak
+sunmaktadır. Personel gideri dipnotu veya konsolide kâr satırı erişilen resmi doküman
+kesitlerinde ayrıştırılamayan şirketlerde tahminde bulunulmamıştır. Tablo 3 ise
+metodoloji gereği zorunlu olan Yıllık Personel Gideri / Yıllık FAVÖK (EBITDA) oranını
+ve muhasebe duyarlılık bazlarını ayrıntılandırmaktadır.
+
+
+TABLO 2: AVRUPA DEVLERİ ŞİRKET BAZLI PERSONEL MALİYETİ VE KÂRLILIK KARŞILAŞTIRMASI
+(2025 MALİ YILI)
+
+1) VOLKSWAGEN GROUP - Almanya - Otomotiv - 2025 (31 Ara)
+   Çalışan: 667.000 (ort.) / 662.942 (yıl sonu)
+   Personel Gideri: 49.080 Mn EUR
+   Faaliyet Kârı (EBIT): 8.868 Mn EUR
+   Net Kâr: 6.904 Mn EUR (Ana ortaklık: 6.673 Mn EUR)
+   Personel / EBIT: 5,53x
+   Personel / Net Kâr: 7,11x (Ana ortaklık: 7,36x)
+   Kaynak: VW Group Annual Report 2025, Cons. Income Statement & Note 42
+
+2) BMW GROUP - Almanya - Otomotiv - 2025 (31 Ara)
+   Çalışan: 154.540 (yıl sonu)
+   Personel Gideri: 15.672 Mn EUR
+   Faaliyet Kârı (EBIT): 10.186 Mn EUR
+   Net Kâr: 7.451 Mn EUR
+   Personel / EBIT: 1,54x
+   Personel / Net Kâr: 2,10x
+   Kaynak: BMW Group Report / Financial Statements 2025
+
+3) ROBERT BOSCH GmbH - Almanya - Endüstriyel Üretim, Makine ve Teknoloji - 2025
+   Çalışan: 413.000 (yıl sonu)
+   Personel Gideri: 29.800 Mn EUR (29,8 Mr EUR, yuvarlanmış)*
+   Faaliyet Kârı (EBIT): 1.395 Mn EUR (faaliyetlerden EBIT: 1.800 Mn EUR)
+   Net Kâr: -363 Mn EUR (zarar)
+   Personel / EBIT: 21,36x (faaliyetlerden EBIT: 16,56x)
+   Personel / Net Kâr: Negatif net kâr
+   Kaynak: Bosch Geschäftsbericht 2025, Tablo T 30 (Personalaufwand)
+
+4) SIEMENS AG - Almanya - Endüstriyel Üretim, Makine ve Teknoloji - FY 2025 (30 Eyl)
+   Çalışan: ~318.000 (yıl sonu)
+   Personel Gideri: Veri erişilemedi (emeklilik hariç kısmi: 30.503 Mn EUR)*
+   Endüstriyel İş Kârı: 11.800 Mn EUR
+   Net Kâr: 10.387 Mn EUR
+   Personel / End. İş Kârı: Veri erişilemedi (alt sınır >2,58x)
+   Personel / Net Kâr: Veri erişilemedi (alt sınır >2,94x)
+   Kaynak: Siemens Annual Financial Report FY2025, Note 27 & Q4 FY2025 Earnings Release
+
+5) BASF SE - Almanya - Enerji/Petrokimya-Kimya - 2025 (31 Ara)
+   Çalışan: 108.251 (yıl sonu) / 110.440 (ortalama)
+   Personel Gideri: 12.299 Mn EUR (devam eden: 11.421 Mn EUR)*
+   Faaliyet Kârı (EBIT): 1.634 Mn EUR
+   Net Kâr: 1.619 Mn EUR (ana ortaklık)
+   Personel / EBIT: 7,53x (devam eden: 6,99x)
+   Personel / Net Kâr: 7,60x (devam eden: 7,05x)
+   Kaynak: BASF Report 2025, Note 27
+
+6) TOTALENERGIES SE - Fransa - Enerji/Petrokimya - 2025 (31 Ara)
+   Çalışan: >100.000
+   Personel Gideri: 8.849,6 Mn EUR ($10,0 Mr)
+   Faaliyet Kârı: Veri erişilemedi
+   Net Kâr: 11.592,9 Mn EUR ($13,1 Mr IFRS)
+   Personel / EBIT: Veri erişilemedi
+   Personel / Net Kâr: 0,76x (düzeltilmiş net kâr: 0,64x)
+   Kaynak: TotalEnergies URD 2025 (Bölüm 1.1.1, s. 6) & Form 20-F 2025
+
+7) ARCELORMITTAL S.A. - Lüksemburg - Çelik ve Ağır Sanayi - 2025 (31 Ara)
+   Çalışan: ~125.554 (yıl sonu)
+   Personel Gideri: Veri erişilemedi
+   Faaliyet Kârı (EBIT): 3.210,6 Mn EUR ($3.628 Mn)
+   Net Kâr: 2.789,4 Mn EUR ($3.152 Mn, ana ortaklık)
+   Personel / EBIT: Veri erişilemedi
+   Personel / Net Kâr: Veri erişilemedi
+   Kaynak: ArcelorMittal Annual Report 2025, Fact Book 2025 & FY 2025 Results
+
+8) THYSSENKRUPP AG - Almanya - Çelik ve Ağır Sanayi - FY 2024/2025 (30 Eyl)
+   Çalışan: ~93.400 (yıl sonu)
+   Personel Gideri: Veri erişilemedi
+   Düzeltilmiş EBIT: 640 Mn EUR
+   Net Kâr: Veri erişilemedi
+   Oranlar: Veri erişilemedi
+   Kaynak: thyssenkrupp Annual Report 2024/2025 (s. 6-8)
+
+9) CARREFOUR S.A. - Fransa - Gıda ve Perakende - 2025 (31 Ara)
+   Çalışan: 298.604 (yıl sonu)
+   Personel Gideri: 7.322 Mn EUR
+   Faaliyet Kârı (EBIT): 2.137 Mn EUR (tekrarlayan faaliyet kârı ROI: 2.158 Mn EUR)
+   Net Kâr: 385 Mn EUR (devam eden faaliyetler: 1.043 Mn EUR)
+   Personel / EBIT: 3,43x (ROI: 3,39x)
+   Personel / Net Kâr: 19,02x (devam eden: 7,02x)
+   Kaynak: Carrefour Cons. Financial Statements 2025, URD 2025 & Les effectifs 2025
+
+10) NESTLÉ S.A. - İsviçre - Gıda ve Perakende - 2025 (31 Ara)
+    Çalışan: 271.000
+    Personel Gideri: Veri erişilemedi (Note 10 erişilemedi)
+    Faaliyet Kârı (EBIT): 13.102,5 Mn EUR (12.277 Mn CHF)
+    Net Kâr: 9.876,2 Mn EUR (9.254 Mn CHF)
+    Oranlar: Veri erişilemedi
+    Kaynak: Nestlé Consolidated Financial Statements 2025
+
+11) INDITEX S.A. - İspanya - Tekstil/Hazır Giyim - FY 2025 (31 Oca 2026)
+    Çalışan: 162.083 (FY24 sonu; FY25 verisi erişilemedi)
+    Personel Gideri: 5.914 Mn EUR
+    Faaliyet Kârı (EBIT): 7.997 Mn EUR
+    Net Kâr: 6.220 Mn EUR
+    Personel / EBIT: 0,74x
+    Personel / Net Kâr: 0,95x
+    Kaynak: Inditex Group Cons. Annual Accounts 2025, Note 6 (s. 42)
+
+12) H&M HENNES & MAURITZ AB - İsveç - Tekstil/Hazır Giyim - FY 2025 (30 Kas)
+    Çalışan: 94.744 FTE (ortalama)
+    Personel Gideri: Veri erişilemedi (Note 8 erişilemedi)
+    Faaliyet Kârı (EBIT): 1.662,3 Mn EUR (18.395 Mn SEK)
+    Net Kâr: 1.092,1 Mn EUR (12.085 Mn SEK)
+    Oranlar: Veri erişilemedi
+    Kaynak: H&M Group Annual & Sustainability Report 2025 (Note 8 s. 156 hariç)
+
+13) BAYER AG - Almanya - İlaç ve Kimya - 2025 (31 Ara)
+    Çalışan: 88.078 FTE (yıl sonu)
+    Personel Gideri: 11.725 Mn EUR
+    Faaliyet Kârı (EBIT): -1.077 Mn EUR (zarar)
+    Net Kâr: -3.595 Mn EUR (ana ortaklık: -3.620 Mn EUR)
+    Personel / EBIT: Negatif EBIT
+    Personel / Net Kâr: Negatif net kâr
+    Kaynak: Bayer Annual Report 2025, Ch. B Note (s. 298)
+
+14) NOVARTIS AG - İsviçre - İlaç ve Kimya - 2025 (31 Ara)
+    Çalışan: Veri erişilemedi (saha ekibi: 17.491 FTE)
+    Personel Gideri: Veri erişilemedi
+    Core Operating Income: 19.380,5 Mn EUR
+    Net Kâr: 12.360,2 Mn EUR ($13.967 Mn)
+    Oranlar: Veri erişilemedi
+    Kaynak: Novartis FY 2025 Condensed Financial Report (SEC 6-K) & Form 20-F 2025
+
+KISALTMALAR: YS = Yıl sonu; ort. = Yıllık ortalama; FTE = Tam zamanlı eşdeğer;
+Ana ort. = Ana ortaklık hissedarlarına düşen pay; ROI = Tekrarlayan faaliyet kârı
+(Recurring Operating Income); Düz. NK = Düzeltilmiş Net Kâr.
+
+Notlar: USD, CHF ve SEK tutarları 2025 ECB yıllık ortalama kurlarıyla
+(1 EUR = 1,1300 USD; 0,9370 CHF; 11,0663 SEK) EUR'a çevrilmiştir. Bosch'un 29,8 Mr EUR
+tutarı yıllık raporda yuvarlanmış toplam olup Tablo T 30'da ücret/maaşlar (24.767 Mn
+EUR) ve sosyal güvenlik (4.050 Mn EUR) doğrudan ayrıştırılmıştır. Siemens Note 27'de
+ücret/maaş (26.370 Mn EUR) ve yasal sosyal güvenlik (4.133 Mn EUR) satırları teyit
+edilmesine karşın emeklilik sonrası fayda satırı kesildiği için tam toplam
+"Veri erişilemedi" bırakılmıştır. BASF Note 27 toplamı (12.299 Mn EUR) durdurulan
+kaplama işinin 878 Mn EUR'luk personel giderini içerdiğinden, devam eden faaliyetlerle
+tam uyumlu 11.421 Mn EUR bazındaki oranlar parantez içinde verilmiştir.
+
+
+TABLO 3: YILLIK FAVÖK (EBITDA) VE PERSONEL / FAVÖK KARŞILAŞTIRMASI (2025)
+
+INDITEX - Tekstil/Hazır Giyim
+  Personel: 5.914 Mn EUR | FAVÖK: 11.267 Mn EUR | Oran: 0,52x
+  FAVÖK tanımı: Doğrudan raporlanan IFRS EBITDA (IFRS 16 dahil D&A: 3.270 Mn EUR);
+  FY24: 0,53x
+
+BMW GROUP - Otomotiv
+  Personel: 15.672 Mn EUR | FAVÖK: 18.878 Mn EUR | Oran: 0,83x
+  FAVÖK tanımı: EBIT (10.186) + Nakit Akış D&A (8.692); kiralama ürünleri dahil toplam
+  D&A (15.219 Mn EUR) ile FAVÖK 25.405 Mn EUR ve oran 0,62x
+
+VOLKSWAGEN GROUP - Otomotiv
+  Personel: 49.080 Mn EUR | FAVÖK: 46.340 Mn EUR | Oran: 1,06x
+  FAVÖK tanımı: Grup EBIT (8.868) + Nakit Akış D&A/Değer Düşüklüğü (37.472);
+  kiralama D&A hariç Grup FAVÖK (34.099 Mn EUR) bazında 1,44x; Otomotiv Bölümü resmi
+  FAVÖK (32.102 Mn EUR) kıyaslamasında 1,53x
+
+BAYER - İlaç ve Kimya
+  Personel: 11.725 Mn EUR | FAVÖK: 9.669 Mn EUR (özel kalem öncesi) | Oran: 1,21x
+  Raporlanan EBITDA before special items (2024: 10.123 Mn EUR, oran 1,23x); dava
+  giderleri sonrası IFRS EBITDA ayrıca raporlanmamıştır
+
+CARREFOUR - Gıda ve Perakende
+  Personel: 7.322 Mn EUR | FAVÖK: 4.506 Mn EUR | Oran: 1,62x
+  Doğrudan raporlanan FY 2025 EBITDA (ROI 2.158 + Nakit Akış D&A 2.349)
+
+BASF - Enerji/Petrokimya-Kimya
+  Personel: 12.299 Mn EUR (devam eden: 11.421) | FAVÖK: 5.618 Mn EUR
+  (özel kalem öncesi: 6.554) | Oran: 2,19x (devam eden: 2,03x)
+  Raporlanan IFRS EBITDA (EBIT 1.634 + D&A 3.984); özel kalemler öncesi FAVÖK bazında
+  1,88x (devam eden uyumlu 1,74x)
+
+ROBERT BOSCH - Endüstriyel Üretim ve Teknoloji
+  Personel: 29.800 Mn EUR | FAVÖK: 6.671 Mn EUR | Oran: 4,47x
+  IFRS EBIT (1.395) + D&A (5.276; değer artışları netleştirilmiş)
+
+NESTLÉ - Gıda ve Perakende
+  Personel: Veri erişilemedi | FAVÖK: 16.979,7 Mn EUR (15.910 Mn CHF) | Oran: -
+  EBIT (12.277 Mn CHF) + D&A (3.633 Mn CHF); değer düşüklüğü (923 Mn CHF) dahil
+  17.964,8 Mn EUR
+
+ARCELORMITTAL - Çelik ve Ağır Sanayi
+  Personel: Veri erişilemedi | FAVÖK: 5.788,5 Mn EUR ($6.541 Mn) | Oran: -
+  Şirket resmi EBITDA tanımı (2024: $7.053 Mn); personel dipnotu erişilemedi
+
+H&M - Tekstil/Hazır Giyim
+  Personel: Veri erişilemedi | FAVÖK: 3.572,6 Mn EUR (39.535 Mn SEK) | Oran: -
+  EBIT (18.395 Mn SEK) + D&A ve değer düşüklükleri (21.140 Mn SEK, IFRS 16 dahil)
+
+TOTALENERGIES - Enerji/Petrokimya
+  Personel: 8.849,6 Mn EUR | FAVÖK: Veri erişilemedi (CFFO: 24.601,8 Mn EUR) | Oran: -
+  İşletme sermayesi hariç faaliyet nakit akışı (CFFO: $27,8 Mr) bazında referans
+  oran 0,36x
+
+Tablo 2 ve Tablo 3'teki şirket verileri üç kâr katmanı boyunca (FAVÖK -> Esas Faaliyet
+Kârı -> Net Kâr) yan yana izlendiğinde, amortisman, değer düşüklüğü, yeniden
+yapılandırma, durdurulan faaliyetler ve dava karşılıklarının sanayi şirketlerindeki
+personel-kâr çarpanını nasıl katlayarak büyüttüğü belirginleşmektedir.
+
+
+--------------------------------------------------------------------------------
+4. SEKTÖREL DERİNLEMESİNE ANALİZ:
+   MAKRO ORTALAMALAR İLE ŞİRKET DEVLERİNİN AYRIŞMASI
+--------------------------------------------------------------------------------
+
+4.1 OTOMOTİV (NACE C29): SABİT ÜCRET TABANI, KİRALAMA AMORTİSMANI VE 2025 KÂR ŞOKU
+
+Avrupa Birliği otomotiv imalatı (NACE C29), 2023'te 240,8 milyar EUR ve 2024'te 247,1
+milyar EUR katma değer üreterek AB imalat sanayiinin en büyük üçüncü alt sektörü
+konumundadır. Sektörün 2023'teki 62.700 EUR'luk ortalama personel maliyetine ve
+%156,78'lik WALP oranına dayanan üst sınır Personel / Brüt İşletme Artığı göstergesi
+<=1,76x düzeyindedir. 2025 mali yılı denetlenmiş şirket verileri, aynı sektör içindeki
+iki Alman devinin -kitle pazarı ve geniş Alman istihdam tabanına (284.032 kişi) sahip
+Volkswagen Group ile premium segment odaklı BMW Group'un- kârlılık şoklarına karşı ne
+denli farklı dayanıklılık gösterdiğini ortaya koymaktadır.
+
+Volkswagen Group'un toplam personel gideri 2025'te bir önceki yıla göre %1,4 gerileyerek
+49.080 milyon EUR'ya inmiş (39.484 Mn EUR ücret ve maaş, 7.540 Mn EUR sosyal güvenlik,
+2.056 Mn EUR emeklilik sonrası fayda) ve yıllık ortalama işgücü 683 binden 667 bine
+düşmüştür. Buna karşılık, Porsche'nin güncellenen ürün planlamasına bağlı 4,7 milyar
+EUR tutarındaki nakit dışı değer düşüklüğü ve proje giderleri, Nisan 2025'te devreye
+giren ABD ithalat tarifelerinin getirdiği 2,9 milyar EUR ek maliyet ve Avrupa CO2 filo
+düzenlemesi yükleri konsolide esas faaliyet kârını 2024'teki 19.060 milyon EUR'dan
+2025'te 8.868 milyon EUR'ya (%53,5 düşüş) çekmiştir. Sonuç olarak Volkswagen'in
+Personel / EBIT oranı tek bir yılda 2,61x'ten 5,53x'e, Personel / Net Kâr oranı ise
+4,02x'ten 7,11x'e yükselmiştir.
+
+FAVÖK bazında ise muhasebe kapsamının etkisi belirgindir: finansal hizmetler kolundaki
+kiralama varlıkları amortismanı (12.203 Mn EUR) dahil edildiğinde Grup FAVÖK'ü 46.340
+Mn EUR ve Personel / FAVÖK oranı 1,06x iken, kiralama varlıkları amortismanı hariç
+tutulduğunda Grup FAVÖK'ü 34.099 Mn EUR ve oran 1,44x olmaktadır. Yalnızca Otomotiv
+Bölümü'nün resmi 32.102 Mn EUR FAVÖK'ü referans alındığında (Grup toplam bordrosuyla
+çapraz kıyaslama) oran 1,53x düzeyindedir ve Eurostat C29 makro çıpasına (<=1,76x)
+yaklaşmaktadır.
+
+BMW Group ise 2025'te 154.540 çalışanına toplam 15.672 milyon EUR personel gideri
+(12.800 Mn EUR ücret/maaş, 1.520 Mn EUR emeklilik/refah, 1.352 Mn EUR sosyal sigorta;
+132 Mn EUR işgücü önlemleri dahil) ödemiştir. Çalışan başına 101.411 EUR birim
+maliyetle çalışan BMW, Volkswagen'in raporlanan ortalama grup işgücü bazındaki 73.583
+EUR düzeyinin %38 üzerindedir. Burada önemli bir konsolidasyon ayrımı dikkate
+alınmalıdır: Volkswagen'in 662.942'lik yıl sonu (667 bin ortalama) işgücü, özkaynak
+yöntemiyle muhasebeleştirilen ve bordroları konsolide personel giderine dahil edilmeyen
+Çin ortak girişimlerinin çalışanlarını kapsamakta; Çin ortak girişimleri hariç konsolide
+yıl sonu işgücü 602.659 kişi olarak raporlanmaktadır. Konsolide kapsam esas alındığında
+dahi Volkswagen'in çalışan başına maliyeti ~81.400 EUR düzeyinde kalmakta ve BMW
+yaklaşık %25 daha yüksek birim işgücü maliyetine katlanmaktadır.
+
+Buna rağmen BMW'nin 10.186 Mn EUR esas faaliyet kârı ve 7.451 Mn EUR net kârı koruması
+sayesinde Personel / EBIT oranı 1,54x (2024: 1,31x), Personel / FAVÖK oranı 0,83x
+(kiralama ürünleri dahil toplam 15.219 Mn EUR amortismanla 0,62x) ve Personel / Net Kâr
+oranı 2,10x (2024: 1,97x) gibi istikrarlı seviyelerde kalmıştır.
+
+Sektördeki diğer iki Avrupa devine ilişkin resmi rapor kapsamı da not edilmelidir:
+Mercedes-Benz Group AG Annual Report 2025 132,2 milyar EUR ciro, 5,8 milyar EUR
+raporlanan EBIT (8,2 Mr EUR düzeltilmiş EBIT) ve 164.120 çalışan bildirirken;
+Stellantis N.V. Annual Report 2025 250.000'in üzerinde küresel işgücü ve 2025
+sonuçlarını etkileyen yaklaşık 22 milyar EUR tutarında masraf/değer düşüklüğü
+bildirmiştir. Her iki şirketin konsolide personel gideri dipnotu erişilen kesitlerde
+yer almadığından ana oran tablosuna dahil edilmemiştir.
+
+
+4.2 ENDÜSTRİYEL ÜRETİM, MAKİNE VE TEKNOLOJİ (NACE C26-C28):
+    MÜHENDİSLİK YOĞUNLUĞU VE MARJ AYRIŞMASI
+
+AB imalat sanayiinin katma değer lideri olan makine ve ekipman imalatında (NACE C28),
+62.720 EUR'luk yüksek ortalama personel maliyeti ve %144,69'luk görece düşük WALP oranı
+nedeniyle katma değer içindeki işgücü payı üst sınırı <=%69,1, Personel / Brüt İşletme
+Artığı üst sınırı ise <=2,24x ile izlenen tüm ana sanayi dalları arasındaki en yüksek
+düzeydedir. Bu makro baskı, 2025 mali yılında özellikle otomotiv tedarik zincirine
+yüksek maruziyeti bulunan Robert Bosch GmbH'nin mali tablolarında belirgin biçimde
+ortaya çıkmıştır.
+
+Dünya genelinde 413.000 çalışanı bulunan Robert Bosch GmbH'nin toplam personel
+giderleri 2025'te %1,1 artışla rapor metninde yuvarlanmış olarak 29,8 milyar EUR'ya
+ulaşmıştır (Tablo T 30'da ücret ve maaşlar 24.767 Mn EUR, sosyal güvenlik maliyetleri
+4.050 Mn EUR olarak ayrıştırılmış olup bakiye yaklaşık 1,0 Mr EUR emeklilik sonrası
+fayda giderleridir). 91,0 milyar EUR'luk yatay ciroya karşın yüksek sabit mühendislik ve
+üretim maliyetleri nedeniyle IFRS esas faaliyet kârı (EBIT) 2024'teki 2.796 milyon
+EUR'dan 2025'te 1.395 milyon EUR'ya (faaliyetlerden EBIT 1,8 Mr EUR, %2,0 marj)
+gerilemiş, vergi sonrası sonuç ise -363 milyon EUR net zarar olarak gerçekleşmiştir.
+Bu tablo, Bosch'un Personel / IFRS EBIT oranını 21,36x'e (faaliyetlerden EBIT bazında
+16,56x'e), Personel / FAVÖK oranını ise 4,47x'e taşımıştır. Bu sonuç, vakıf mülkiyeti
+yapısı içinde uzun vadeli Ar-Ge ve kadro sürekliliğini koruyan Bosch'un kısa vadeli marj
+daralması dönemlerinde ağır bir ücret yükünü bilançosunda taşıdığını göstermektedir.
+
+Buna karşılık yazılım, otomasyon ve akıllı altyapı ağırlıklı yüksek marjlı bir portföye
+odaklanan Siemens AG (30 Eylül 2025 kapanışlı FY 2025), 78,9 milyar EUR ciro üzerinden
+11,8 milyar EUR rekor Endüstriyel İş Kârı (Profit Industrial Business) ve Innomotics
+satış kazancı (vergi sonrası 2,1 Mr EUR) dahil 10.387 milyon EUR rekor net kâr
+açıklamıştır. Siemens Annual Financial Report FY2025 Note 27'de devam eden faaliyetlere
+ilişkin yalnızca ücret ve maaşlar (26.370 Mn EUR) ile yasal sosyal güvenlik/isteğe bağlı
+destek giderlerinin (4.133 Mn EUR) toplamı 30.503 milyon EUR'dur (durdurulan faaliyetler
+dahil 30.510 Mn EUR). Emeklilik sonrası fayda gideri satırı erişilen kesitte yer
+almadığından kesin toplam hesaplanamamakla birlikte, emeklilik sonrası fayda kaleminin
+pozitif olması koşuluyla bu kısmi toplam Siemens'in Personel / Net Kâr oranının
+2,94x'in üzerinde ve Personel / Endüstriyel İş Kârı oranının 2,58x'in üzerinde bir alt
+sınıra sahip olduğunu göstermektedir. Dolayısıyla yazılım ağırlıklı yüksek kârlılığına
+rağmen Siemens'te dahi çalışanlara ödenen yıllık kaynak şirket net kârının yaklaşık üç
+katına ulaşmaktadır.
+
+
+4.3 ENERJİ VE PETROKİMYA (NACE B, C19, C20, D):
+    SERMAYE YOĞUN HİDROKARBON RANTI İLE AVRUPA KİMYA KRİZİ
+
+Enerji ve petrokimya kümesi kendi içinde iki zıt ekonomik rejimi barındırmaktadır.
+Yukarı akım hidrokarbon çıkarımı (NACE B: 0,73x), petrol rafinajı (NACE C19: <=0,39x)
+ve elektrik-gaz üretimi (NACE D: <=0,47x) yüksek sermaye yoğunluğu nedeniyle işgücü
+maliyetinin brüt işletme artığının yarısının dahi altında kaldığı sektörlerdir. Buna
+karşılık enerji girdisi kullanan ve Avrupa enerji maliyetlerinden doğrudan etkilenen
+temel kimya ve petrokimya sanayii (NACE C20: <=1,54x) çok daha yüksek bir işgücü payına
+sahiptir.
+
+Fransız enerji devi TotalEnergies SE, yukarı akım ve entegre enerji rejiminin tipik bir
+örneğidir. Universal Registration Document 2025 (Bölüm 1.1.1, s. 6) özet göstergelerine
+ve Form 20-F 2025 faaliyet raporuna göre 100.000'in üzerinde çalışana sahip olan şirket,
+2025 yılında sosyal güvenlik primleri dahil yuvarlanmış olarak 10,0 milyar USD (8.849,6
+Mn EUR) toplam bordro ödemesi yaparken, petrol fiyatlarındaki %15'lik gerilemeye rağmen
+13,1 milyar USD (11.592,9 Mn EUR) IFRS Net Kârı (düzeltilmiş net kâr 15,6 milyar USD /
+13.805,3 Mn EUR) ve 27,8 milyar USD (24.601,8 Mn EUR) işletme sermayesi hariç faaliyet
+nakit akışı (CFFO) üretmiştir. Bu verilerle TotalEnergies'de Personel / IFRS Net Kâr
+oranı 0,76x (düzeltilmiş net kâr bazında 0,64x; CFFO bazında 0,36x) olarak
+hesaplanmakta ve net kârın toplam işgücü maliyetini aştığı nadir Avrupa devlerinden biri
+öne çıkmaktadır. Burada bordro tutarının ayrıntılı IFRS dipnotu yerine entegre rapor
+özetinde milyar USD bazında yuvarlanarak verildiği not edilmelidir.
+
+Sektörün diğer devi Shell plc için resmi Form 20-F 2025 ve SEC kayıtları ortalama çalışan
+sayısının 88.000 (2024: 98.000), faaliyet nakit akışının 42,9 milyar USD ve serbest nakit
+akışının 26,1 milyar USD olduğunu doğrulamakta, ancak personel gideri dipnotu (R41)
+erişilemediğinden oran hesaplanamamıştır.
+
+Avrupa'nın en büyük kimya ve petrokimya üreticisi BASF SE ise kıtadaki sanayi maliyet
+baskısının karşı ucunda yer almaktadır. 2025'te Note 27 kapsamında 12.299 milyon EUR
+toplam personel gideri (9.936 Mn EUR ücret/maaş, 1.826 Mn EUR sosyal güvenlik, 538 Mn
+EUR emeklilik; 110.440 ortalama çalışanla kişi başı 111.364 EUR) kaydeden BASF'nin devam
+eden faaliyetler IFRS EBIT'i 1.634 milyon EUR, IFRS EBITDA'sı 5.618 milyon EUR (özel
+kalemler öncesi 6.554 Mn EUR) ve ana ortaklık net kârı 1.619 milyon EUR olmuştur.
+
+Bu verilerle BASF'nin oranları Note 27 toplamı bazında 7,53x EBIT, 2,19x EBITDA ve 7,60x
+Net Kâr olarak hesaplanmaktadır. Ancak IFRS 5 düzeltmesi yapıldığında önemli bir kapsam
+farkı ortaya çıkar: Note 27'deki 12.299 Mn EUR toplam, satışı planlanan kaplama iş
+kolunun 878 Mn EUR'luk personel giderini (9.928 çalışan) içerirken konsolide gelir
+tablosu bu birimi durdurulan faaliyet olarak ayrıştırmaktadır. Kaplama işi ayıklandığında
+(11.421 Mn EUR personel gideri) BASF'nin devam eden faaliyetlerle tam uyumlu oranları
+6,99x EBIT, 2,03x EBITDA (özel kalemler öncesi EBITDA bazında 1,74x) ve 7,05x Net Kâr
+düzeyindedir. Ludwigshafen tesisindeki 937 Mn EUR'luk yeniden yapılandırma yükleri ve
+zayıf katkı marjları, BASF'yi Eurostat C20 makro üst sınırının (<=1,54x) belirgin
+biçimde üzerine itmiştir.
+
+
+4.4 ÇELİK VE AĞIR SANAYİ (NACE C24):
+    YAPISAL KAPASİTE DARALMASI VE RAPORLAMA KAPSAMI
+
+Eurostat SBS verileri, Avrupa ana metal sanayiinin (NACE C24) son yıllarda belirgin bir
+katma değer ve verimlilik daralması yaşadığını göstermektedir: sektörün AB-27 toplam
+katma değeri 2022'deki 90,0 milyar EUR zirvesinden 2023'te 74,05 milyar EUR'ya ve
+2024'te 71,6 milyar EUR (e) düzeyine gerilerken, kişi başına görünür işgücü verimliliği
+de 2022'deki 102.460 EUR'dan (e) 2023'te 84.820 EUR'ya (e) ve 2024'te 82.680 EUR'ya (e)
+inmiştir. Zayıf Avrupa otomotiv ve makine talebi, yüksek lokasyon ve enerji maliyetleri
+ile küresel rekabet bu erozyonun ana nedenleridir.
+
+Sektörün Avrupa'daki iki ana temsilcisinden ArcelorMittal S.A. (Lüksemburg), 2025 mali
+yılında yaklaşık 125.554 çalışan ve 61.352 milyon USD (54.293,8 Mn EUR) satış geliri
+üzerinden 3.628 milyon USD (3.210,6 Mn EUR) esas faaliyet kârı, 6.541 milyon USD
+(5.788,5 Mn EUR) FAVÖK ve 3.152 milyon USD (2.789,4 Mn EUR) ana ortaklık net kârı elde
+etmiştir.
+
+Alman ağır sanayi ve çelik grubu thyssenkrupp AG ise 30 Eylül 2025 kapanışlı FY 2024/2025
+mali yılında yaklaşık 93.400 çalışan ve ~33 milyar EUR satış hasılatıyla %6'lık ciro
+düşüşüne karşın APEX verimlilik programı sayesinde düzeltilmiş EBIT'ini 640 milyon EUR'ya
+yükseltmiş, ancak Steel Europe biriminde üretim kapasitesini 8,7-9,0 milyon ton sevkiyat
+bandına indirme ve TKMS deniz savunma birimini borsaya açma gibi kapsamlı yeniden
+yapılandırma adımlarına yönelmiştir.
+
+Her iki şirketin 2025 resmi yıllık rapor ve Form 20-F dokümanlarının erişilen
+kesitlerinde toplam yıllık personel gideri dipnotu ayrıştırılamadığından, kesin kural
+gereği tahmin üretilmemiş ve oran sütunları "Veri erişilemedi" bırakılmıştır.
+
+
+4.5 GIDA VE PERAKENDE (NACE C10 & G47):
+    DÜŞÜK MARJLI SÜPERMARKET MODELİ İLE KÜRESEL MARKALI GIDA ÜRETİMİ
+
+Gıda değer zincirinin iki ucu -gıda imalatı (NACE C10) ve perakende dağıtım (NACE G47)-
+Eurostat SBS verilerinde yüksek işgücü yoğunluklarıyla öne çıkmaktadır. AB perakende
+ticaretinde (G47) 2023 yılında personel maliyetleri (387,5 Mr EUR), brüt işletme
+artığının (205,6 Mr EUR) 1,88 katına ve katma değerin %65,3'üne ulaşmaktadır. Gıda
+ürünleri imalatında (C10) ise 36.100 EUR'luk görece düşük ortalama ücrete karşın
+%158,83'lük WALP oranı işgücü payı üst sınırını <=%63,0 ve Personel / GOS üst sınırını
+<=1,70x olarak belirlemektedir.
+
+Fransız perakende devi Carrefour S.A., 2025 mali yılında 82.102 milyon EUR net satış
+(KDV dahil brüt satış 91.484 Mn EUR) ve 298.604 çalışanla gıda perakendeciliğinin yapısal
+kârlılık profilini yakından yansıtmaktadır. Burada kritik bir muhasebe ayrımının
+vurgulanması gerekir: Carrefour'un Konsolide Gelir Tablosunda yer alan 13.867 Mn EUR
+tutarı tüm satış, genel yönetim, kira, vergi ve amortisman giderlerini kapsayan Toplam
+Faaliyet Gideridir (OpEx); buna karşılık şirketin Les effectifs 2025 (Tablo 9) ve URD
+2024 dokümanlarında doğrudan ücret ve sosyal güvenlik yükü olarak ayrıştırılan Toplam
+Çalışan Maliyeti 2025'te 7.322 milyon EUR (2024: 7.648 Mn EUR, çalışan başına ortalama
+24.521 EUR) düzeyindedir.
+
+Bu veriyle Carrefour'un Personel / FAVÖK oranı 1,62x (4.506 Mn EUR EBITDA) ve Personel /
+IFRS EBIT oranı 3,43x (2.137 Mn EUR EBIT; tekrarlayan faaliyet kârı 2.158 Mn EUR bazında
+3,39x) olarak hesaplanmakta ve Eurostat G47 makro ortalamasının (1,88x GOS) hemen
+altında, büyük ölçekli perakendeci verimliliğiyle tutarlı bir konumda yer almaktadır.
+Net kâr cephesinde ise durdurulan faaliyet zararları (başta İtalya çıkışıyla bağlantılı
+kapsam değişiklikleri) toplam net kârı 1.043 Mn EUR'dan (devam eden faaliyetler) 385 Mn
+EUR'ya (ana ortaklık payı 319 Mn EUR) indirdiğinden, Personel / Toplam Net Kâr oranı
+19,02x'e (ana ortaklık payı bazında 22,95x'e) yükselirken, devam eden faaliyetler net
+kârı bazında 7,02x düzeyinde kalmaktadır. Ayrıca 2024-2025 karşılaştırmasında çalışan
+sayısındaki %8,05'lik ve personel giderindeki %4,3'lük düşüşün kapsam değişikliklerinden
+(IFRS 5) etkilendiği göz önünde bulundurulmalıdır.
+
+Gıda imalatı tarafında İsviçreli küresel lider Nestlé S.A., 2025'te 271.000 çalışan ve
+89.490 milyon CHF (95.506,9 Mn EUR) satış üzerinden 12.277 milyon CHF (13.102,5 Mn EUR)
+IFRS faaliyet kârı (%13,7 EBIT marjı), 15.910 milyon CHF (16.979,7 Mn EUR) FAVÖK (değer
+düşüklüğü hariç; dahil 17.964,8 Mn EUR) ve 9.254 milyon CHF (9.876,2 Mn EUR) toplam net
+kâr üreterek süpermarket perakendeciliğinden tamamen farklı, markalı ürün gücüne dayalı
+bir kârlılık rejimi sergilemiştir. Ancak Nestlé Consolidated Financial Statements 2025
+Note 10 (Employee benefits, s. 118) içeriğine erişilemediğinden personel oranı
+hesaplanmamıştır.
+
+Benzer şekilde Fransız gıda devi Danone S.A. 2025'te ~90.000 çalışanla 3.665 Mn EUR
+tekrarlayan faaliyet kârı (%13,4 marj) ve 2.461 Mn EUR ana ortaklık net kârı açıklamış,
+ancak basın bülteninde görülen 1.283 Mn EUR'luk personel maliyeti satırının konsolide
+grup toplamı mı yoksa belirli bir fonksiyon alt kalemi mi olduğu Note 8.1 tam metni
+olmadan doğrulanamadığından ana tabloya dahil edilmemiştir.
+
+
+4.6 TEKSTİL VE HAZIR GİYİM (NACE C13, C14, G47.71):
+    DIŞ KAYNAKLI ÜRETİM VE IFRS 16 ETKİSİ
+
+Avrupa Birliği'nde tekstil (C13: 2024 katma değer 24,5 Mr EUR) ve giyim eşyası imalatı
+(C14: 23,2 Mr EUR) görece küçük hacimli ve imalat sanayiinin en düşük ortalama ücret
+düzeyine sahip alt sektörleridir; Eurostat 2023 yılında C13 katma değer ve C14 WALP
+hücrelerini gizlilik (: C) nedeniyle yayımlamamıştır. Avrupa'nın iki küresel hazır giyim
+devi olan Inditex S.A. (İspanya) ve H&M Hennes & Mauritz AB (İsveç) ise ekonomik faaliyet
+açısından doğrudan konfeksiyon imalatından ziyade uzmanlaşmış giyim perakendeciliği
+(G47.71) ve küresel tedarik zinciri yönetimi konumundadır.
+
+Inditex S.A. (31 Ocak 2026 kapanışlı FY 2025), incelenen tüm sanayi ve perakende
+şirketleri içinde en düşük Personel / Kâr oranlarına sahip Avrupa devidir. 39.864 milyon
+EUR net satış ve %58,3 brüt kâr marjı üzerinden 5.914 milyon EUR personel gideri
+kaydeden Inditex, 11.267 milyon EUR FAVÖK, 7.997 milyon EUR esas faaliyet kârı (%20,1
+EBIT marjı) ve 6.220 milyon EUR net kâr açıklamıştır. Bu sonuçlar 0,74x Personel / EBIT,
+0,52x Personel / FAVÖK ve 0,95x Personel / Net Kâr oranlarını vermekte ve bir önceki
+yılın (FY 2024: 0,75x EBIT, 0,53x FAVÖK, 0,96x Net Kâr) istikrarını sürdürmektedir.
+
+Inditex'in Eurostat perakende ortalamasından (1,88x GOS) ve Carrefour'dan (1,62x EBITDA)
+üç kattan fazla ayrışmasının arkasında üç yapısal ve muhasebesel etken yer almaktadır:
+  (1) dış kaynaklı giyim tedarik modeli gereği konfeksiyon üretiminin emek maliyetlerinin
+      kendi personel gideri dipnotunda değil, harici tedarik alımları içinde Satılan
+      Malın Maliyeti (COGS) altında muhasebeleştirilmesi;
+  (2) entegre mağaza-çevrimiçi satış modelinin %20,1 gibi perakende ortalamasının çok
+      üzerinde bir EBIT marjı üretmesi;
+  (3) IFRS 16 kapsamında mağaza kiralama yükümlülüklerinin ağırlıklı olarak amortisman
+      satırına (3.270 Mn EUR D&A) yansıyarak FAVÖK paydasını mekanik biçimde büyütmesi.
+
+İsveçli rakip H&M Hennes & Mauritz AB (30 Kasım 2025 kapanışlı FY 2025) ise 94.744 FTE
+ortalama çalışan ve 228.285 milyon SEK (20.628,8 Mn EUR) net satış üzerinden 18.395
+milyon SEK (1.662,3 Mn EUR) esas faaliyet kârı (%8,1 EBIT marjı), IFRS 16 dahil 21.140
+milyon SEK (1.910,3 Mn EUR) amortisman ve değer düşüklüğüyle birlikte 39.535 milyon SEK
+(3.572,6 Mn EUR) FAVÖK ve 12.085 milyon SEK (1.092,1 Mn EUR) net kâr elde etmiştir.
+H&M'nin EBIT marjının Inditex'in yarısının altında (%8,1 vs. %20,1) kalması yapısal
+olarak daha yüksek bir Personel / Kâr oranına işaret etse de, Annual and Sustainability
+Report 2025 Note 8 (s. 156) tablosuna erişilemediğinden kesin oran hesaplanmamıştır.
+
+
+4.7 İLAÇ VE KİMYA (NACE C21 & C20):
+    YÜKSEK KATMA DEĞERLİ İNOVASYON İLE DAVA KARŞILIKLARININ BİLANÇO ETKİSİ
+
+Avrupa temel eczacılık ve ilaç imalatı (NACE C21), 2024'te 222,4 milyar EUR'ya yükselen
+katma değeri, 316.880 EUR'luk kişi başı görünür işgücü verimliliği ve %362,05'lik WALP
+skoru ile kıtanın en yüksek kâr yoğunluğuna sahip sanayi dalıdır. Sektörde 80.200
+EUR'luk yüksek ortalama ücrete rağmen katma değer içindeki işgücü payı üst sınırı
+<=%27,6, ima edilen Personel / Brüt İşletme Artığı oranı ise <=0,38x düzeyindedir.
+
+Bununla birlikte, ilaç-tarım kimyası grubu Bayer AG'nin 2025 sonuçları, hukuki dava
+yükümlülüklerinin raporlanan IFRS kâr oranlarını operasyonel çekirdekten nasıl
+kopardığını ortaya koymaktadır. Bayer, 2025'te çalışan sayısını %5,1 azaltarak 88.078
+FTE'ye, emeklilik ve yeniden yapılandırma dahil toplam personel giderlerini ise %5,8
+düşürerek 12.451 Mn EUR'dan 11.725 milyon EUR'ya (FTE başına 133.121 EUR - eksiksiz
+verisi bulunan şirketler içindeki en yüksek birim maliyet) indirmiştir. Ancak büyük
+ölçüde dava kaynaklı giderlerin (litigation-related expenses) diğer faaliyet giderlerini
+2024'teki 5.039 Mn EUR'dan 2025'te 9.179 milyon EUR'ya çıkarması nedeniyle raporlanan
+IFRS EBIT -1.077 milyon EUR, vergi sonrası sonuç ise -3.595 milyon EUR zarar olmuştur.
+Operasyonel çekirdeği yansıtan özel kalemler öncesi FAVÖK (9.669 Mn EUR; İlaç 4.525 Mn
+EUR, Tarım Bilimleri 4.188 Mn EUR, Tüketici Sağlığı 1.341 Mn EUR, Mutabakat -385 Mn EUR)
+esas alındığında ise Bayer'in Personel / FAVÖK oranı 1,21x (2024: 1,23x) olarak
+istikrarlı bir düzeyde kalmaktadır.
+
+Yenilikçi ilaç devi Novartis AG (İsviçre) ise Eurostat C21 profiline paralel olarak
+2025'te %40,1 çekirdek faaliyet marjıyla 21,9 milyar USD (19.380,5 Mn EUR) Core Operating
+Income ve 13.967 milyon USD (12.360,2 Mn EUR) IFRS Net Kâr (vergi öncesi kâr 16.352 Mn
+USD) kaydetmiştir. Novartis'in Annual Report 2025 ve Form 20-F dokümanlarında personel
+giderleri fonksiyonlara dağıtıldığından toplam personel dipnotu tablosuna
+erişilememiştir. Fransız ilaç devi Sanofi S.A. için ise yalnızca 2025 ilk yarı (H1 2025)
+SEC 6-K mali tabloları (19.889 Mn EUR net satış, 3.759 Mn EUR EBIT, 5.837 Mn EUR net kâr)
+erişilebilir olup tam mali yıl personel dipnotu mevcut olmadığından ana tabloya
+alınmamıştır.
+
+
+--------------------------------------------------------------------------------
+5. DİNAMİK DUYARLILIK VE YAPISAL SONUÇLAR:
+   ÜCRET KATILIĞI, OPERASYONEL KALDIRAÇ VE KİŞİ BAŞI MALİYETLER
+--------------------------------------------------------------------------------
+
+2024 ve 2025 mali yıllarının her ikisi için de eksiksiz denetlenmiş IFRS personel gideri
+ve esas faaliyet kârı verisine sahip beş Avrupa devi (Volkswagen Group, BMW Group, BASF
+SE, Carrefour S.A. ve Inditex S.A.) birlikte değerlendirildiğinde, Personel Maliyeti /
+Kâr oranının kısa vadeli hareketini belirleyen ana gücün ücret artışları değil, kâr
+oynaklığı karşısındaki ücret katılığı olduğu görülmektedir.
+
+Bulgular bir bütün olarak değerlendirildiğinde, Avrupa'nın büyük ölçekli şirketleri ve
+makro sektörleri için üç temel yapısal sonuç ortaya çıkmaktadır.
+
+BİRİNCİSİ: Ücret katılığı yüksek sabit maliyetli sanayi devlerinde asimetrik bir
+operasyonel kaldıraç yaratmaktadır. Volkswagen Group 2025 yılında toplam personel
+maliyetini %1,4 düşürmesine karşın esas faaliyet kârındaki %53,5'lik gerileme nedeniyle
+Personel / EBIT oranının 2,61x'ten 5,53x'e çıkmasını önleyememiştir. Benzer biçimde
+Robert Bosch GmbH'de personel gideri yalnızca %1,1 artarken faaliyet marjının %2,0 bandına
+sıkışması oranı 21,36x'e ve net sonucu zarara çekmiştir. Almanya ve Batı Avrupa merkezli
+büyük sanayi işletmelerinde toplu iş sözleşmeleri, Ar-Ge kadrolarının korunması ve yüksek
+yeniden yapılandırma yükleri nedeniyle personel giderleri kısa vadede büyük ölçüde sabit
+kalmakta; talep, enerji maliyeti veya gümrük tarifesi kaynaklı her kâr daralması doğrudan
+Personel / Kâr çarpanında katlanarak yansımaktadır.
+
+İKİNCİSİ: Çalışan başına yüksek ücret ödeyen şirketler her zaman en yüksek Personel /
+Kâr oranına sahip değildir; temel belirleyici değer zinciri konumu ile sermaye ve patent
+yoğunluğudur. BMW Group çalışan başına 101.411 EUR ödeyerek AB-27 iş ekonomisi
+ortalamasının (44.880 EUR) 2,3 katı üzerinde bir birim maliyetle çalışmasına rağmen 1,54x
+EBIT ve 0,83x FAVÖK oranı yakalarken, çalışan başına 24.521 EUR ödeyen Carrefour S.A.'da
+personel giderleri EBIT'in 3,43 katına ve FAVÖK'ün 1,62 katına ulaşmaktadır. Aynı örüntü
+makro düzeyde de gözlenmektedir: AB'de en yüksek ortalama ücretin ödendiği rafineri
+(C19: 81.400 EUR) ve ilaç (C21: 80.200 EUR) sektörleri en düşük Personel / Brüt İşletme
+Artığı oranlarına (<=0,38x-0,39x) sahipken, yüksek hacimli ve düşük marjlı perakende
+ticaret (G47) 1,88x ile çok daha ağır bir işgücü-kâr dengesi taşımaktadır.
+
+ÜÇÜNCÜSÜ: Uluslararası ve sektörler arası sağlıklı kıyaslama için en tutarlı baz Eurostat
+Brüt İşletme Artığı (GOS) ile şirket düzeyinde FAVÖK (EBITDA)'tür. Net kâr bazındaki
+oranlar, 2025 mali yılında görüldüğü üzere durdurulan faaliyet zararlarından (Carrefour:
+devam eden faaliyetlerde 7,02x, toplam net kârda 19,02x), hukuki dava giderlerinden
+(Bayer: -3.595 Mn EUR zarar), ertelenmiş vergi yeniden ölçümlerinden (Volkswagen'de
+Almanya kurumlar vergisi yasası kaynaklı +0,9 Mr EUR vergi etkisi) ve finansman
+yapılarından ağır biçimde etkilenmektedir.
+
+FAVÖK / GOS bazında Avrupa'nın büyük ölçekli ekonomisi üç belirgin katmana ayrılmaktadır:
+
+  KATMAN 1 - <0,85x bandı
+    Sermaye/kaynak yoğun enerji (TotalEnergies; Eurostat B/C19/D), fikri mülkiyet yoğun
+    ilaç (Eurostat C21), yüksek marjlı dış kaynaklı hazır giyim (Inditex 0,52x) ve
+    premium otomotiv (BMW 0,83x).
+
+  KATMAN 2 - 1,0x - 2,2x bandı
+    Avrupa imalat sanayii genel ortalaması (~1,43x), kitle otomotiv (VW 1,06x-1,53x),
+    gıda perakendeciliği (Carrefour 1,62x; Eurostat G47 1,88x) ve baskı altındaki temel
+    kimya (BASF 2,03x-2,19x).
+
+  KATMAN 3 - >2,5x bandı
+    Derin döngüsel marj daralması yaşayan yüksek mühendislik yoğunluklu imalat devleri
+    (Bosch 4,47x).
+
+
+================================================================================
+TÜRKİYE SANAYİ VE BÜYÜK ŞİRKETLERİNDE
+YILLIK PERSONEL GİDERLERİNİN KÂRLILIĞA ORANI
+2025 Makro ve Şirket Bazlı Finansal Analiz
+================================================================================
+
+Türkiye ekonomisinde 2025 yılı birincil resmi istatistikleri ve bağımsız denetimden
+geçmiş Kamuyu Aydınlatma Platformu (KAP) konsolide finansal raporları, yıllık toplam
+personel giderlerinin şirket kârlılığına oranının tek bir ortalamayla özetlenemeyecek
+ölçüde sermaye yoğunluğuna, finansman yüküne ve enflasyon muhasebesi (TMS 29) etkisine
+bağlı olarak ayrıştığını ortaya koymaktadır.
+
+TÜİK 2025 Yıllık Sanayi ve Hizmet İstatistikleri geçici sonuçlarına göre Türkiye imalat
+sanayiinde (NACE C) toplam personel maliyeti 3.620,55 milyar TL (yaklaşık 80,97 milyar
+EUR) iken, makro ölçekte FAVÖK'ün doğrudan karşılığı olan brüt işletme artığı 3.740,99
+milyar TL (83,66 milyar EUR) düzeyinde gerçekleşmiş ve Personel Maliyeti / Makro FAVÖK
+oranı 0,97x (%96,8) olmuştur.
+
+Aynı yıl TCMB-TÜİK 2025 Sektör Bilançoları kapsamında imalat sanayiinin toplam esas
+faaliyet kârının 2.242,54 milyar TL (50,15 milyar EUR), faaliyet kârının %69,13'ünü
+tüketen finansman giderleri (1.550,33 milyar TL) sonrasında dönem net kârının ise 873,99
+milyar TL (19,55 milyar EUR) düzeyinde kalması, imalat genelinde gösterge niteliğindeki
+Personel / Esas Faaliyet Kârı oranını ~1,61x (%161,4), Personel / Net Kâr oranını ise
+~4,14x (%414,3) seviyesine taşımıştır.
+
+Bağımsız denetimden geçmiş 2025 yılı KAP finansal tablolarında toplam konsolide personel
+gideri dipnotlardan eksiksiz biçimde doğrulanan beş büyük şirket (Ford Otosan, Vestel
+Elektronik, Tüpraş, Ülker Bisküvi ve Migros Ticaret), bu makro ayrışmayı şirket ölçeğinde
+somutlaştırmaktadır:
+
+  - Sermaye yoğun rafinaj lideri TÜPRAŞ'ta Personel / EBIT 0,63x (%63,2) ve
+    Personel / Net Kâr 0,88x (%88,1).
+  - Yüksek ölçekli otomotiv üreticisi FORD OTOSAN'da Personel / FAVÖK 0,75x (%75,3),
+    Personel / EBIT 1,06x (%105,8), Personel / Net Kâr 1,33x (%132,6).
+  - Gıda imalatçısı ÜLKER BİSKÜVİ'de operasyonel oranlar güçlü (Personel / FAVÖK 0,71x,
+    Personel / EBIT 0,81x); esas faaliyet sonrası giderler ve vergi yükü nedeniyle
+    Personel / Net Kâr 2,60x (%259,7).
+  - Emek yoğun organize perakende devi MİGROS'ta negatif esas faaliyet sonucu nedeniyle
+    Personel / EBIT anlamsızlaşırken, Personel / FAVÖK 5,57x (%557,1) ve Personel / Net
+    Kâr 6,41x (%641,0).
+  - VESTEL ELEKTRONİK'te negatif EBIT, negatif FAVÖK ve net dönem zararı nedeniyle her
+    üç kârlılık oranı da matematiksel olarak anlamsız kalmıştır.
+
+Bu analiz yalnızca birincil resmi veri setlerine (TÜİK Yıllık Sanayi ve Hizmet
+İstatistikleri 2024-2025, TCMB-TÜİK Sektör Bilançoları 2025, İSO 500 / İSO İkinci 500
+resmi verileri ve BIST şirketlerinin bağımsız denetimden geçmiş 2025 yıllık KAP/SPK
+finansal raporları ile dipnotları) dayanmaktadır; siyasi yorumlar, sendika veya işveren
+örgütü açıklamaları ve doğrulanmamış yayınlar dışarıda bırakılmıştır. Tahmin yürütmeme
+kuralı gereği, hedeflenen yedi sektörün tamamı makro düzeyde resmi TÜİK/TCMB verileriyle
+kapsanmış; şirket bazlı ana karşılaştırma tablosuna ise yalnızca "Niteliklerine Göre
+Giderler" dipnotundan toplam konsolide personel gideri tereddütsüz doğrulanan beş şirket
+alınmıştır.
+
+Bağımsız denetimden geçmiş 2025 kârlılık verileri doğrulanan ancak toplam konsolide
+personel gideri incelenen finansal tablo ve dipnot bölümlerinde ayrıca ayrıştırılmamış
+bulunan on bir sektör lideri ve holding (Ereğli Demir ve Çelik, Arçelik, Vestel Beyaz
+Eşya, Petkim, Şok Marketler, Mavi Giyim, Kordsa, Çimsa, Sasa Polyester, Aksa Akrilik ve
+Koç Holding), hiçbir tahmine başvurulmadan "Dipnotta ayrıştırılmamış" kaydıyla ayrı bir
+şeffaflık tablosunda sunulmuştur. Tofaş, TürkTraktör, Kardemir, BİM, Akçansa ve Oyak
+Çimento'nun 2025 tam yıl "Niteliklerine Göre Giderler" dipnotlarının tamamına
+ulaşılamadığından bu kuruluşlar için oran hesaplaması yapılmamıştır.
+
+
+--------------------------------------------------------------------------------
+6. METODOLOJİ, VERİ KAYNAĞI DİSİPLİNİ VE ENFLASYON MUHASEBESİ (TMS 29) ÇERÇEVESİ
+--------------------------------------------------------------------------------
+
+Türkiye'de 2025 mali yılı verileri üzerinden personel gideri-kâr ilişkisi incelenirken üç
+temel muhasebe ve istatistik kuralı sonuçları doğrudan şekillendirmektedir: enflasyon
+muhasebesi (TMS 29), döviz kuru çevrimi seçimi ve makro veri setleri arasındaki kapsama
+farkı.
+
+BİRİNCİSİ, Borsa İstanbul'da işlem gören şirketlerin 2025 yılı bağımsız denetimden geçmiş
+konsolide finansal tabloları SPK ve KGK düzenlemeleri uyarınca TMS 29 Yüksek Enflasyonlu
+Ekonomilerde Finansal Raporlama standardına göre, 31 Aralık 2025 tarihindeki Türk Lirası
+satın alma gücüyle endekslenerek hazırlanmıştır (özel hesap dönemine sahip Mavi Giyim için
+31 Ocak 2026 satın alma gücü). Buna karşılık TÜİK Yıllık Sanayi ve Hizmet İstatistikleri
+ile TCMB-TÜİK Sektör Bilançoları cari dönem yasal kayıtlarına ve kurumlar vergisi
+beyannamelerine dayanmaktadır. Ayrıca şirket kârları yüksek borçlanma maliyetlerinden ve
+TMS 29 net parasal pozisyon kazanç veya kayıplarından farklı yönlerde etkilendiği için,
+tek bir oran yerine her şirket ve makro katman için şu üç oran ayrı ayrı izlenmiştir:
+
+  (1) Yıllık Toplam Personel Gideri / Yıllık Esas Faaliyet Kârı (EBIT):
+      Finansman giderleri ve vergi öncesi ana faaliyet kârlılığının işgücü maliyetine
+      karşı dayanıklılığını ölçer.
+
+  (2) Yıllık Toplam Personel Gideri / Yıllık FAVÖK (EBITDA):
+      Esas faaliyet kârına amortisman ve itfa paylarının eklenmesiyle (EBIT + Amortisman
+      ve İtfa) hesaplanır; ağır sanayi tesislerinin yüksek amortismanlarını ve perakende
+      sektöründeki mağaza kiralama amortismanlarını arındırarak saf nakit üretim
+      kapasitesiyle personel giderini kıyaslar.
+
+  (3) Yıllık Toplam Personel Gideri / Yıllık Net Dönem Kârı:
+      Finansman gideri, kur farkı, net parasal pozisyon kazanç/kaybı ve kurumlar vergisi
+      sonrasında pay sahiplerine kalan nihai kâr karşısında işgücü maliyetinin ağırlığını
+      gösterir.
+
+İKİNCİSİ, parasal tutarların yaklaşık Euro karşılıkları hesaplanırken TCMB EVDS resmi
+gösterge serisi (TP.DK.EUR.A.YTL, ikincil kur derleyicileri üzerinden aktarılan yıllık
+ortalama) olan 2025 yılı ortalama Euro döviz alış kuru (44,7141 TL/EUR) esas alınmıştır.
+Karşılaştırmalı 2024 verileri için TCMB 2024 yıllık ortalama döviz alış kuru 35,5043
+TL/EUR olarak kaydedilmiştir. TMS 29 uyarınca 31 Aralık 2025 satın alma gücüyle ifade
+edilen BIST şirket verilerinin dönem sonu TCMB döviz satış kuru olan 50,3765 TL/EUR ile
+çevrilmesi hâlinde Euro tutarlarının ortalama kur bazlı tutarlara kıyasla yaklaşık %11,2
+daha düşük görüneceği, buna karşın TL/TL bazındaki kârlılık oranlarının döviz kurundan
+tamamen bağımsız olduğu teknik bir not olarak dikkate alınmalıdır.
+
+ÜÇÜNCÜSÜ, makro tarafta TÜİK Yıllık Sanayi ve Hizmet İstatistikleri personel maliyetini
+(personele yapılan brüt ödemeler ve işveren sosyal güvenlik payları) ve Faktör Maliyetiyle
+Katma Değeri (FKD) doğrudan NACE alt kırılımlarında yayımlamaktadır. Ulusal hesaplar ve
+Avrupa Birliği Yapısal İşletme İstatistikleri metodolojisinde Brüt İşletme Artığı (GOS) =
+Faktör Maliyetiyle Katma Değer - Personel Maliyeti eşitliği, makro düzeyde FAVÖK'ün
+(EBITDA) tam karşılığıdır ve aynı veri seti içinde hesaplandığından kapsama tutarlılığı
+tamdır. Ayrıca TÜİK 2024 sonuçlarını NACE Rev. 2, 2025 geçici sonuçlarını ise NACE Rev.
+2.1 sınıflamasıyla yayımladığından (geriye dönük seri revizyonu ve 2025 kesin sonuçları
+Aralık 2026'da yayımlanacaktır), 2024-2025 alt sektör karşılaştırmaları bu sınıflama
+geçişi şerhiyle değerlendirilmelidir.
+
+Buna karşılık TCMB-TÜİK Sektör Bilançoları, Tekdüzen Gelir Tablosu formatı gereği
+personel giderlerini ayrı bir kalem olarak raporlamaz; işçilik ve personel maliyetleri
+satışların maliyeti, pazarlama ve genel yönetim hesapları içinde yer alır. Kapsam
+açısından 2025 yılında TÜİK Yıllık Sanayi ve Hizmet İstatistikleri 4.016.059 aktif
+girişimi (şahıs işletmeleri dâhil, 124,82 trilyon TL ciro) kapsarken, TCMB-TÜİK Sektör
+Bilançoları 1.150.191 kurumlar vergisi mükellefini (107,72 trilyon TL net satış)
+kapsamaktadır. İmalat sanayiinde (C) iki veri seti arasındaki ciro örtüşmesi %95,3 (28,40
+trilyon TL / 29,80 trilyon TL), Türkiye genelinde ise %86,3 düzeyindedir. Bu nedenle TÜİK
+personel maliyetinin TCMB-TÜİK Sektör Bilançoları faaliyet kârı ve net kârına
+bölünmesiyle elde edilen çapraz makro oranlar, kapsam farkından kaynaklanan hafif yukarı
+yönlü sapma payıyla gösterge niteliğinde referans oranlar olarak okunmalıdır. Sektör
+Bilançoları 2025 bülteninin net satış, faaliyet kârı ve imalat finansman gideri verileri
+doğrudan TÜİK Veri Portalı'ndan doğrulanmış; doğrudan portal indiriminin kesildiği
+toplulaştırılmış net kâr ve firma sayısı kalemleri ise aynı 58019 sayılı TÜİK bültenini
+birebir aktaran yerleşik ekonomi basını kaynaklarından teyit edilerek şerhle
+sunulmuştur.
+
+
+--------------------------------------------------------------------------------
+7. TÜRKİYE GENELİ MAKRO SEKTÖR ORTALAMALARI (2025)
+   TÜİK Yıllık Sanayi ve Hizmet İstatistikleri (NACE Rev. 2.1, Geçici Sonuçlar)
+--------------------------------------------------------------------------------
+
+TÜİK tarafından Ağustos 2026'da yayımlanan 2025 yılı geçici NACE Rev. 2.1 verileri,
+hedeflenen yedi sektörün tamamında (istatistiki gizlilik uygulanan NACE 19 rafinaj hariç)
+personel maliyetinin makro FAVÖK'e (Brüt İşletme Artığı) oranını ve çalışan başına yıllık
+işgücü maliyetini aynı resmi veri tabanı içinde net biçimde ölçmeye imkân tanımaktadır.
+
+Her satırda sırasıyla: çalışan sayısı | personel maliyeti (Milyar TL / Milyar EUR) |
+faktör maliyetiyle katma değer (Milyar TL) | brüt işletme artığı (Milyar TL / Milyar EUR) |
+Personel/Makro FAVÖK | emek payı | kişi başı yıllık maliyet (Bin TL / EUR)
+
+TÜRKİYE GENEL TOPLAM (Sanayi + Ticaret + Hizmet)
+  20.122.817 | 11.357,82 TL (254,01 EUR) | 22.201,28 | 10.843,45 TL (242,51 EUR)
+  | 1,05x (%104,7) | %51,2 | 564,4 TL (12.623 EUR)
+
+C - İMALAT SANAYİİ TOPLAMI
+  4.895.361 | 3.620,55 TL (80,97 EUR) | 7.361,54 | 3.740,99 TL (83,66 EUR)
+  | 0,97x (%96,8) | %49,2 | 739,6 TL (16.540 EUR)
+
+29 - OTOMOTİV (Motorlu Kara Taşıtları İmalatı)
+  253.038 | 283,91 TL (6,35 EUR) | 575,93 | 292,01 TL (6,53 EUR)
+  | 0,97x (%97,2) | %49,3 | 1.122,0 TL (25.093 EUR)
+
+27 - BEYAZ EŞYA VE ELEKTRİKLİ TEÇHİZAT
+  223.430 | 213,32 TL (4,77 EUR) | 433,53 | 220,20 TL (4,92 EUR)
+  | 0,97x (%96,9) | %49,2 | 954,8 TL (21.353 EUR)
+
+24 - ANA METAL SANAYİİ (Demir-Çelik)
+  190.125 | 203,62 TL (4,55 EUR) | 489,04 | 285,42 TL (6,38 EUR)
+  | 0,71x (%71,3) | %41,6 | 1.071,0 TL (23.951 EUR)
+
+19 - KOK VE RAFİNE PETROL ÜRÜNLERİ
+  9.765 | Gizli veri (c) | Gizli veri (c) | Gizli veri (c) | Gizli veri (c)
+  | Gizli veri (c) | Gizli veri (c)
+
+20 - KİMYASALLARIN İMALATI
+  131.081 | 140,44 TL (3,14 EUR) | 379,39 | 238,95 TL (5,34 EUR)
+  | 0,59x (%58,8) | %37,0 | 1.071,4 TL (23.962 EUR)
+
+10 - GIDA ÜRÜNLERİNİN İMALATI
+  630.741 | 456,12 TL (10,20 EUR) | 952,71 | 496,59 TL (11,11 EUR)
+  | 0,92x (%91,9) | %47,9 | 723,2 TL (16.173 EUR)
+
+G - TOPTAN VE PERAKENDE TİCARET TOPLAMI
+  4.455.131 | 2.035,60 TL (45,52 EUR) | 4.233,21 | 2.197,61 TL (49,15 EUR)
+  | 0,93x (%92,6) | %48,1 | 456,9 TL (10.219 EUR)
+
+47 - PERAKENDE TİCARET (Motorlu Taşıt Hariç)
+  2.820.118 | 1.047,87 TL (23,43 EUR) | 1.836,39 | 788,52 TL (17,63 EUR)
+  | 1,33x (%132,9) | %57,1 | 371,6 TL (8.310 EUR)
+
+13 - TEKSTİL ÜRÜNLERİNİN İMALATI
+  458.347 | 272,70 TL (6,10 EUR) | 504,24 | 231,53 TL (5,18 EUR)
+  | 1,18x (%117,8) | %54,1 | 595,0 TL (13.306 EUR)
+
+14 - GİYİM EŞYALARININ İMALATI
+  599.073 | 240,60 TL (5,38 EUR) | 328,28 | 87,68 TL (1,96 EUR)
+  | 2,74x (%274,4) | %73,3 | 401,6 TL (8.982 EUR)
+
+23 - METALİK OLMAYAN MİNERALLER (Çimento/Cam)
+  287.033 | 218,98 TL (4,90 EUR) | 505,06 | 286,08 TL (6,40 EUR)
+  | 0,77x (%76,6) | %43,4 | 762,9 TL (17.062 EUR)
+
+Kaynak ve teknik notlar: TÜİK Yıllık Sanayi ve Hizmet İstatistikleri 2025 (NACE Rev.
+2.1, Geçici Sonuçlar, Sayı: 58132); EUR karşılıkları TCMB EVDS 2025 ortalama döviz alış
+kuru olan 44,7141 TL ile hesaplanmıştır. NACE 19 rafinaj sektöründe az sayıda baskın
+kuruluş bulunması nedeniyle parasal göstergeler TÜİK tarafından istatistiki gizlilik (c)
+kapsamına alınmıştır (2024 yılında NACE 19 katma değeri 83,39 milyar TL olarak
+yayımlanmış, personel maliyeti yine gizli tutulmuştur).
+
+
+--------------------------------------------------------------------------------
+8. TCMB-TÜİK SEKTÖR BİLANÇOLARI (2025) VE İSO 500 (2025)
+   KÂRLILIK-FİNANSMAN KATMANI
+--------------------------------------------------------------------------------
+
+Brüt işletme artığından (Makro FAVÖK) esas faaliyet kârına (EBIT) ve dönem net kârına
+inildikçe, Türkiye reel sektöründeki amortisman, finansman gideri ve vergi yükünün
+işgücü/kâr oranlarını nasıl katladığı TCMB-TÜİK 2025 Sektör Bilançoları ve İSO 500 2025
+verileriyle somutlaşmaktadır.
+
+Her satırda sırasıyla: firma/çalışan sayısı | net satışlar (Milyar TL / Milyar EUR) |
+esas faaliyet kârı EBIT (Milyar TL / Milyar EUR) | finansman gideri/EBIT |
+dönem net kârı (Milyar TL / Milyar EUR) | gösterge Personel/Makro FAVÖK |
+gösterge Personel/EBIT | gösterge Personel/Net Kâr
+
+TCMB-TÜİK SEKTÖR BİLANÇOLARI: TÜM SEKTÖRLER
+  1.150.191 firma | 107.724,70 TL (2.409,19 EUR) | 5.571,36 TL (124,60 EUR)
+  | Veri kesitinde ayrıştırılmamış | 2.237,61 TL (50,04 EUR)
+  | 1,05x (%104,7) | ~2,04x (%203,9)*** | ~5,08x (%507,6)***
+
+TCMB-TÜİK SEKTÖR BİLANÇOLARI: C - İMALAT
+  185.933 firma | 28.401,06 TL (635,17 EUR) | 2.242,54 TL (50,15 EUR)
+  | %69,13 (1.550,33 Mr TL) | 873,99 TL (19,55 EUR)
+  | 0,97x (%96,8) | ~1,61x (%161,4)*** | ~4,14x (%414,3)***
+
+TCMB-TÜİK SEKTÖR BİLANÇOLARI: G - TİCARET
+  356.973 firma | Veri kesitinde ayrıştırılmamış | Veri kesitinde ayrıştırılmamış
+  | Veri kesitinde ayrıştırılmamış | 676,72 TL (15,13 EUR)
+  | 0,93x (%92,6) | Veri kesitinde ayrıştırılmamış | ~3,01x (%300,8)***
+
+İSO 500 BÜYÜK SANAYİ KURULUŞU (2025)
+  500 kuruluş / 804.000 çalışan | Resmi İSO özetinde ayrıştırılmamış
+  (FAVÖK marjı %13,9) | ~1.000,00 TL (22,36 EUR) | %84,90 (2024: %96,6)
+  | 441,00 TL (9,86 EUR)* | Resmi İSO özetinde ayrıştırılmamış
+  | Resmi İSO özetinde ayrıştırılmamış**** | Resmi İSO özetinde ayrıştırılmamış****
+
+İSO İKİNCİ 500 SANAYİ KURULUŞU (2025)
+  500 kuruluş | 1.750,00 TL (üretimden satış) | 160,00 TL (3,58 EUR)
+  | %86,25 (138,00 Mr TL) | 46,00 TL (1,03 EUR)*
+  | Resmi İSO özetinde ayrıştırılmamış | Resmi İSO özetinde ayrıştırılmamış
+  | Resmi İSO özetinde ayrıştırılmamış
+
+Tablo notları:
+(*) İSO 500 ve İSO İkinci 500 satırlarındaki kâr tutarı, İSO resmi metodolojisi gereği
+Vergi Öncesi Dönem Kâr ve Zarar Toplamı'dır; 2025'te İSO 500'de 152 firma vergi öncesi
+zarar, 18 firma ise FAVÖK zararı kaydetmiştir.
+(**) Sektör Bilançoları 2025 toplam net satış, faaliyet kârı ve imalat finansman gideri
+doğrudan TÜİK Veri Portalı'ndan doğrulanmış; doğrudan indirilen tabloda kesilen firma
+sayısı ve toplulaştırılmış dönem net kârı satırları, aynı 58019 sayılı TÜİK bültenini
+birebir aktaran ekonomi basını raporlamasından teyit edilmiştir.
+(***) Çapraz makro göstergeler, TÜİK 2025 Personel Maliyeti verisinin TCMB-TÜİK 2025
+Sektör Bilançoları kâr verilerine bölünmesiyle elde edilmiştir (İmalat ciro örtüşmesi
+%95,3, Türkiye geneli %86,3).
+(****) İSO resmi web sayfasındaki 2025 basın özetinde faaliyet kârı (~1 trilyon TL) ve
+vergi öncesi kâr (441 milyar TL) doğrudan doğrulanmakla birlikte "ödenen maaş ve ücretler"
+mutlak toplamı metin özetinde tam yer almadığından birincil tabloda oran yazılmamıştır;
+aynı İSO 500 bültenini aktaran basın özetlerinde %39,3 artışla yaklaşık 1,1 trilyon TL
+olarak paylaşılan ücret tutarı dikkate alındığında, gösterge niteliğindeki oranlar
+faaliyet kârına göre ~1,1x ve vergi öncesi kâra göre ~2,5x düzeyine işaret etmektedir.
+
+Makro tabloların ortaya koyduğu en önemli yapısal bulgu, Türkiye sanayiinde kârlılık
+sıkışmasının temel belirleyicisinin yalnızca işgücü maliyeti değil, esas faaliyet kârı ile
+net kâr arasına giren yüksek finansman yükü olmasıdır. TCMB-TÜİK 2025 Sektör
+Bilançoları'na göre imalat sanayii genelinde net satışlar 28,40 trilyon TL'ye, esas
+faaliyet kârı ise 2,24 trilyon TL'ye (%7,90 faaliyet kâr marjı) ulaşmasına karşın, 1,55
+trilyon TL'lik finansman gideri faaliyet kârının %69,13'ünü tüketmiş ve sektörün net kâr
+marjını %3,08 seviyesinde sınırlamıştır. Büyük ölçekli sanayi işletmelerini temsil eden
+İSO 500'de finansman baskısı daha da belirgindir: 2024'te %96,6 ile tarihi zirve gören
+finansman giderlerinin faaliyet kârına oranı 2025'te %84,9'a gerilese de, 2015-2024 uzun
+dönem ortalaması olan %64,5'in 20,4 puan üzerinde kalmıştır. Benzer biçimde İSO İkinci
+500'de de 160 milyar TL'lik faaliyet kârının 138 milyar TL'si (%86,25) finansman
+giderlerine gitmiş ve vergi öncesi dönem kârı 46 milyar TL ile sınırlı kalmıştır.
+
+İkinci kritik makro bulgu ise çalışan başına ücret düzeyi ile Personel / Kâr oranı
+arasındaki ters ilişkidir. Çalışan başına en yüksek yıllık maaş ve sosyal güvenlik
+maliyetini üstlenen sektörler, personel gideri / kâr oranı en yüksek sektörler değildir.
+TÜİK 2025 verilerinde çalışan başına ortalama yıllık personel maliyetinin en yüksek olduğu
+imalat kolları Otomotiv (1.122,0 bin TL / 25.093 EUR), Kimya (1.071,4 bin TL / 23.962 EUR)
+ve Ana Metal (1.071,0 bin TL / 23.951 EUR) olmasına karşın, bu sektörler yüksek sermaye
+yoğunluğu ve çalışan başına yüksek katma değer üretimi sayesinde Personel / Makro FAVÖK
+sıralamasında en düşük ve dengeli bölgede (%58,8-%97,2) yer almaktadır. Buna karşılık
+çalışan başına maliyetin en düşük olduğu Perakende Ticaret (371,6 bin TL / 8.310 EUR) ve
+Giyim Eşyası İmalatı (401,6 bin TL / 8.982 EUR) kollarında, ince kâr marjları ve yüksek
+işgücü yoğunluğu nedeniyle personel gideri brüt işletme artığının sırasıyla 1,33 katına
+(%132,9) ve 2,74 katına (%274,4) çıkmaktadır.
+
+TÜİK'in 2024 (NACE Rev. 2) ve 2025 (NACE Rev. 2.1 geçici) serileri sınıflama geçişi
+şerhiyle karşılaştırıldığında, bu baskının son bir yılda sektörler arasında asimetrik
+hareket ettiği görülmektedir. İmalat sanayii genelinde istihdam %2,8 daralırken (5,04
+milyon kişiden 4,90 milyon kişiye), Personel / Makro FAVÖK oranı +3,77 puan artarak
+%93,01'den %96,78'e yükselmiştir. Alt sektörlerde ise belirgin bir ayrışma oluşmuştur:
+
+  - 2024'te brüt işletme artığını aşan Otomotiv (-19,36 puan: %116,58 -> %97,23) ve
+    Elektrikli Teçhizat (-5,85 puan: %102,73 -> %96,87) kolları 2025'te katma değer
+    artışıyla oranlarını aşağı çekmiştir.
+  - Buna karşılık Gıda İmalatı (+25,66 puan: %66,19 -> %91,85), Tekstil (+13,03 puan:
+    %104,75 -> %117,78), Kimya (+7,49 puan: %51,28 -> %58,78) ve Metalik Olmayan
+    Mineraller (+7,07 puan: %69,48 -> %76,55) kollarında işgücü maliyetinin makro FAVÖK'e
+    oranı kayda değer biçimde artmıştır.
+  - Giyim Eşyası İmalatı ise 70 bini aşkın istihdam kaybına (-%10,6) rağmen %274,40 ile
+    aşırı sıkışmış düzeyde kalmaya devam etmiştir.
+
+
+--------------------------------------------------------------------------------
+9. BÜYÜK ÖLÇEKLİ BIST ŞİRKETLERİ BAZINDA KARŞILAŞTIRMALI ANALİZ (2025)
+--------------------------------------------------------------------------------
+
+9.1 TAM DOĞRULANMIŞ BAĞIMSIZ DENETİMDEN GEÇMİŞ ŞİRKET KARŞILAŞTIRMA TABLOSU
+
+Aşağıdaki ana karşılaştırma tablosunda yalnızca 2025 yılı bağımsız denetimden geçmiş
+konsolide KAP/SPK finansal raporlarında toplam konsolide personel giderleri "Niteliklerine
+Göre Giderler" dipnotundan doğrudan ve eksiksiz biçimde doğrulanan beş büyük şirket yer
+almaktadır. Tüm parasal tutarlar TMS 29 kapsamında 31 Aralık 2025 satın alma gücüyle
+Milyon TL cinsinden sunulmuş ve TCMB EVDS 2025 yıllık ortalama döviz alış kuru (44,7141
+TL/EUR) ile yaklaşık Milyon EUR karşılıkları eklenmiştir.
+
+1) FORD OTOSAN (FROTO) - Otomotiv ve Yan Sanayi - 2025
+   Çalışan: 25.002
+   Personel Gideri: 45.057,39 Mn TL (1.007,68 Mn EUR)
+   EBIT: 42.603,20 Mn TL (952,79 Mn EUR)
+   FAVÖK: 59.808,60 Mn TL (1.337,58 Mn EUR)
+   Net Kâr: 33.986,14 Mn TL (760,08 Mn EUR)
+   Personel / EBIT: 1,06x (%105,8)
+   Personel / FAVÖK: 0,75x (%75,3)
+   Personel / Net Kâr: 1,33x (%132,6)
+   Kaynak: KAP 31.12.2025 Kons. Fin. Tab., Not 18, 19, 20
+
+2) VESTEL ELEKTRONİK (VESTL) - Beyaz Eşya ve Elektronik - 2025
+   Çalışan: 12.677
+   Personel Gideri: 21.010,63 Mn TL (469,89 Mn EUR)
+   EBIT: -23.390,60 Mn TL (-523,11 Mn EUR)
+   FAVÖK: -14.901,07 Mn TL (-333,25 Mn EUR)
+   Net Kâr: -29.681,10 Mn TL (-663,80 Mn EUR)
+   Oranlar: Anlamsız (negatif EBIT, negatif FAVÖK, net zarar)
+   Kaynak: SPK/KAP 31.12.2025 Kons. Fin. Tab. ve Niteliklerine Göre Giderler dipnotu
+
+3) TÜPRAŞ (TUPRS) - Enerji ve Petrokimya - 2025
+   Çalışan: 6.376
+   Personel Gideri: 26.318,84 Mn TL (588,60 Mn EUR)
+   EBIT: 41.646,90 Mn TL (931,40 Mn EUR)
+   FAVÖK: Dipnotta ayrıştırılmamış***
+   Net Kâr: 29.872,67 Mn TL (668,08 Mn EUR)***
+   Personel / EBIT: 0,63x (%63,2)
+   Personel / FAVÖK: Dipnotta ayrıştırılmamış*
+   Personel / Net Kâr: 0,88x (%88,1)
+   Kaynak: Tüpraş 2025 Entegre Faal. Rap. içi Kons. Fin. Tab., Not 21 (s. 315)
+
+4) ÜLKER BİSKÜVİ (ULKER) - Gıda - 2025
+   Çalışan: 10.285
+   Personel Gideri: 13.521,24 Mn TL (302,39 Mn EUR)
+   EBIT: 16.735,61 Mn TL (374,28 Mn EUR)
+   FAVÖK: 19.177,99 Mn TL (428,90 Mn EUR)
+   Net Kâr: 5.206,21 Mn TL (116,43 Mn EUR)*
+   Personel / EBIT: 0,81x (%80,8)
+   Personel / FAVÖK: 0,71x (%70,5)
+   Personel / Net Kâr: 2,60x (%259,7)*
+   Kaynak: KAP 31.12.2025 Kons. Fin. Tab., Not 1, Not 23.b, Not 25
+
+5) MİGROS TİCARET (MGROS) - Gıda ve Organize Perakende - 2025
+   Çalışan: 55.434
+   Personel Gideri: 43.547,70 Mn TL (973,91 Mn EUR)
+   EBIT: -8.252,60 Mn TL (-184,56 Mn EUR)
+   FAVÖK: 7.817,48 Mn TL (174,83 Mn EUR)
+   Net Kâr: 6.793,53 Mn TL (151,93 Mn EUR)*
+   Personel / EBIT: Anlamsız (negatif EBIT)
+   Personel / FAVÖK: 5,57x (%557,1)
+   Personel / Net Kâr: 6,41x (%641,0)*
+   Kaynak: KAP 31.12.2025 Kons. Fin. Tab., Not 16, Not 17
+
+Hesaplama ve dipnot açıklamaları:
+(*) Konsolide toplam personel gideriyle kapsam tutarlılığı sağlamak amacıyla Net Dönem
+Kârı sütununda Toplam Dönem Kârı (kontrol gücü olmayan paylar dâhil) esas alınmıştır; ana
+ortaklık payına düşen net dönem kârı üzerinden oranlar Ülker Bisküvi için 4.874,52 milyon
+TL bazında 2,77x (%277,4), Migros için 6.467,13 milyon TL bazında 6,73x (%673,4)
+olmaktadır.
+(**) Vestel Elektronik için KAP genel kurul/finansal bildiriminden doğrudan doğrulanan
+tutar ana ortaklığa ait net dönem zararıdır (-29.681,10 milyon TL).
+(***) Tüpraş'ın incelenen 2025 konsolide gelir tablosunda vergi öncesi kâr 43.768,72
+milyon TL ve vergi gideri 13.896,05 milyon TL olup, durdurulan faaliyet bulunmaksızın bu
+iki kalemden türetilen toplam dönem kârı 29.872,67 milyon TL'dir (ana ortaklık/azınlık
+ayrımı ile amortisman ve itfa tutarı incelenen rapor bölümlerinde yer almadığından FAVÖK
+için tahmin yürütülmemiştir).
+Standart FAVÖK hesaplamaları (EBIT + Amortisman ve İtfa): Ford Otosan 42.603,20 + 17.205,39
+= 59.808,60 milyon TL; Ülker 16.735,61 + 2.442,39 = 19.177,99 milyon TL; Migros -8.252,60
++ 16.070,08 = 7.817,48 milyon TL; Vestel Elektronik -23.390,60 + 8.489,53 = -14.901,07
+milyon TL'dir.
+Dönem sonu 31 Aralık 2025 TCMB satış kuru (50,3765 TL/EUR) ile yaklaşık personel
+giderleri: Ford Otosan 894,41 Mn EUR, Vestel Elektronik 417,07 Mn EUR, Tüpraş 522,44 Mn
+EUR, Ülker Bisküvi 268,40 Mn EUR ve Migros 864,44 Mn EUR.
+
+
+9.2 SEKTÖR LİDERLERİ KÂRLILIK VE DİPNOT ŞEFFAFLIK TABLOSU
+    ("Dipnotta ayrıştırılmamış" kaydıyla)
+
+Yedi sektörün tamamındaki büyük şirketlerin 2025 mali performans bağlamını eksiksiz
+yansıtmak ancak tahmin yürütme yasağına sıkı biçimde bağlı kalmak amacıyla, bağımsız
+denetimden geçmiş 2025 kârlılık verileri doğrulanan fakat toplam konsolide personel
+gideri incelenen finansal tablo dipnotlarında net biçimde ayrıştırılmamış bulunan on bir
+sektör lideri ve holding şirketi aşağıda ayrıca belgelenmiştir.
+
+ARÇELİK (ARCLK) - Beyaz Eşya ve Elektronik - 2025
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: 10.494,11 Mn TL (234,69 Mn EUR)
+  FAVÖK: Dipnotta ayrıştırılmamış
+  Net Kâr: -9.799,31 Mn TL (-219,15 Mn EUR)
+  Şerh: Not 26 (Niteliklerine Göre Giderler) toplam personel dökümü incelenen bölümlerde
+  yer almıyor; net zarar nedeniyle Pers./Net Kâr anlamsız.
+  Kaynak: 31.12.2025 Kons. Fin. Tab., Kâr/Zarar Tablosu
+
+VESTEL BEYAZ EŞYA (VESBE) - Beyaz Eşya ve Elektronik - 2025
+  Çalışan: 6.698
+  Personel Gideri / EBIT / FAVÖK: Dipnotta ayrıştırılmamış
+  Net Kâr: -6.321,58 Mn TL (-141,38 Mn EUR)
+  Şerh: Not 21 incelenen bölümlerde yok; konsolide ana ortaklık Vestel Elektronik ana
+  tabloda yer almaktadır.
+
+EREĞLİ DEMİR VE ÇELİK (EREGL) - Demir-Çelik ve Ağır Sanayi - 2025
+  Çalışan: 12.824
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: 9.951,87 Mn TL (222,57 Mn EUR)
+  FAVÖK: 19.733,18 Mn TL (441,32 Mn EUR)
+  Net Kâr: 694,35 Mn TL (15,53 Mn EUR)*
+  Şerh: Niteliklerine Göre Giderler toplam personel tutarı incelenen 2025 rapor
+  bölümlerinde yer almıyor.
+
+PETKİM (PETKM) - Enerji ve Petrokimya - 2025
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: -13.090,04 Mn TL (-292,75 Mn EUR)
+  FAVÖK: Dipnotta ayrıştırılmamış
+  Net Kâr: -10.259,75 Mn TL (-229,45 Mn EUR)
+  Şerh: Toplam personel gideri ayrıştırılmamış; negatif EBIT ve net zarar nedeniyle
+  oranlar anlamsızdır.
+
+ŞOK MARKETLER (SOKM) - Organize Perakende - 2025
+  Çalışan: 51.212
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: -6.516,29 Mn TL (-145,73 Mn EUR)
+  FAVÖK: 5.017,94 Mn TL (112,22 Mn EUR)
+  Net Kâr: -1.928,21 Mn TL (-43,12 Mn EUR)
+  Şerh: Not 21 detay metni incelenen bölümlerde yer almıyor; negatif EBIT ve net zarar
+  (yalnızca FAVÖK pozitif).
+
+MAVİ GİYİM (MAVI) - Tekstil ve Hazır Giyim - 2025/26
+  Çalışan: 5.536***
+  Personel Gideri: Dipnotta ayrıştırılmamış (yalnızca GYG: 2.016,97 Mn TL)
+  EBIT: 5.644,77 Mn TL (126,24 Mn EUR)
+  FAVÖK: 9.009,02 Mn TL (201,48 Mn EUR)
+  Net Kâr: 2.058,36 Mn TL (46,03 Mn EUR)*
+  Şerh: İncelenen dipnot bölümlerinde yalnızca Genel Yönetim personel gideri
+  (2.016,97 Mn TL) mevcut olup mağaza/satış-pazarlama personeli ayrıştırılmamıştır.
+
+KORDSA (KORDS) - Tekstil (Teknik Tekstil) - 2025
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: -62,61 Mn TL (-1,40 Mn EUR)
+  FAVÖK: Dipnotta ayrıştırılmamış
+  Net Kâr: -1.491,85 Mn TL (-33,36 Mn EUR)
+  Şerh: Niteliklerine Göre Giderler dipnotu incelenen bölümlerde yok; negatif EBIT ve net
+  zarar nedeniyle oranlar anlamsız.
+
+ÇİMSA (CIMSA) - Çimento / İnşaat Malzemeleri - 2025
+  Personel Gideri: Dipnotta ayrıştırılmamış (yalnızca SMM İşçilik: 2.956,55 Mn TL)
+  EBIT: 4.927,02 Mn TL (110,19 Mn EUR)
+  FAVÖK: 9.100,67 Mn TL (203,53 Mn EUR)****
+  Net Kâr: 3.806,13 Mn TL (85,12 Mn EUR)*
+  Şerh: Yalnızca SMM Direkt İşçilik (2.956,55 Mn TL / 66,12 Mn EUR) doğrulanmış olup
+  GYG ve Pazarlama personeli ayrıştırılmamıştır. Salt direkt işçilik alt sınırı: EBIT'in
+  %60,0'ı, FAVÖK'ün %32,5'i.
+
+SASA POLYESTER (SASA) - Kimya - 2025
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: 1.057,48 Mn TL (23,65 Mn EUR)
+  FAVÖK: 7.602,30 Mn TL (170,02 Mn EUR)
+  Net Kâr: -21.985,56 Mn TL (-491,69 Mn EUR)
+  Şerh: Raporda ayrı Niteliklerine Göre Giderler dipnotu bulunmamaktadır; net dönem
+  zararı nedeniyle Pers./Net Kâr anlamsız.
+
+AKSA AKRİLİK (AKSA) - Kimya - 2025
+  Çalışan: 2.579
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: 4.686,60 Mn TL (104,81 Mn EUR)
+  FAVÖK: Dipnotta ayrıştırılmamış
+  Net Kâr: 3.905,62 Mn TL (87,35 Mn EUR)
+  Şerh: Yıllık personel gideri incelenen bölümlerde ayrıştırılmamış; çalışan sayısı 9A26
+  SPK raporundan teyit edilmiştir.
+
+KOÇ HOLDİNG (KCHOL) - Lider Holding (Konsolide) - 2025
+  Personel Gideri: Dipnotta ayrıştırılmamış
+  EBIT: 117.608,00 Mn TL (2.630,22 Mn EUR)
+  FAVÖK: 192.000,00 Mn TL (4.293,95 Mn EUR)
+  Net Kâr: 34.628,00 Mn TL (774,43 Mn EUR)*
+  Şerh: Not 26 (Niteliklerine Göre Giderler) incelenen bölümlerde yok (Konsolide D&A
+  Not 4.c: 74.392 Mn TL; Ana Ortaklık Net Kârı: 22.001 Mn TL).
+
+Tablo notları:
+(*) Ana ortaklık payı net kârları: Erdemir 511,80 Mn TL; Mavi Giyim 2.293,53 Mn TL;
+Çimsa 3.102,16 Mn TL; Koç Holding 22.001,00 Mn TL.
+(**) Mavi Giyim'in mali yılı 1 Şubat 2025 - 31 Ocak 2026 özel hesap dönemidir; EUR
+karşılıkları karşılaştırılabilirlik amacıyla 2025 ortalama kuru (44,7141 TL) ile
+verilmiştir (Ocak 2026 ortalama EUR satış kuru 50,65 TL'dir).
+(***) Mavi Giyim 2025 Faaliyet Raporu'nda yer alan çalışan sayısı tablosundan alınan
+değer (Türkiye/toplam grup kapsam ayrımı rapor tablosunda ayrıca teyit edilmelidir).
+(****) Çimsa'da standart EBIT (4.927,02 Mn TL) + Nakit Akış/Not 5 D&A (4.173,64 Mn TL) =
+9.100,67 Mn TL hesaplanmıştır; şirketin Entegre Faaliyet Raporu'nda kendi tanımıyla
+raporladığı FAVÖK 8,2 milyar TL'dir.
+
+
+--------------------------------------------------------------------------------
+10. YEDİ SEKTÖR BAZINDA DERİNLEMESİNE DEĞERLENDİRME VE YAPISAL BULGULAR
+--------------------------------------------------------------------------------
+
+10.1 OTOMOTİV VE YAN SANAYİ
+
+Otomotiv imalatı (NACE 29), Türkiye imalat sanayiinde çalışan başına en yüksek ortalama
+yıllık işgücü maliyetine (1.122,0 bin TL / 25.093 EUR) sahip olan imalat koludur. 2025
+yılında sektör genelinde personel maliyeti 283,91 milyar TL (6,35 milyar EUR), brüt
+işletme artığı (Makro FAVÖK) ise 292,01 milyar TL (6,53 milyar EUR) olarak gerçekleşmiş;
+böylece 2024'te %116,58 seviyesinde olan Personel / Makro FAVÖK oranı 2025'te 19,36 puan
+gerileyerek 0,97x (%97,2) ile imalat sanayii ortalamasına (%96,8) yakınsamıştır.
+
+Sektör lideri Ford Otosan (FROTO)'ın 2025 konsolide sonuçları (Romanya operasyonları dâhil
+25.002 çalışan: 5.039 aylık ücretli, 19.963 saat ücretli), makro verilerle
+karşılaştırıldığında güçlü bir ölçek avantajını yansıtmaktadır. Şirket 45.057,39 milyon TL
+(1.007,68 milyon EUR) toplam personel gideriyle çalışan başına yıllık 1.802,2 bin TL
+(40.304 EUR) -yani NACE 29 Türkiye ortalamasının 1,6 katı- işgücü maliyeti üstlenmesine
+karşın, 830,83 milyar TL'lik hasılatı ve 59,81 milyar TL'lik standart FAVÖK üretimi
+sayesinde Personel / FAVÖK oranını 0,75x (%75,3) düzeyinde tutabilmiştir. Otomotiv
+üretimindeki yüksek amortisman (17,21 milyar TL) nedeniyle Personel / EBIT 1,06x (%105,8),
+finansman ve vergi sonrasında Personel / Net Kâr ise 1,33x (%132,6) olarak
+gerçekleşmiştir.
+
+Sektördeki diğer iki büyük üreticiden Tofaş (TOASO) 2025'te 8.353,93 milyon TL net dönem
+kârı açıklamış, TürkTraktör (TTRAK) ise 2.361 ortalama çalışanla faaliyet göstermiştir;
+ancak her iki şirketin tam yıl "Niteliklerine Göre Giderler" dipnot tabloları incelenen
+kamuya açık belgelerde yer almadığından oran hesaplamasına dâhil edilmemiştir.
+
+
+10.2 BEYAZ EŞYA VE ELEKTRONİK
+
+Elektrikli teçhizat imalatı (NACE 27), 2025 yılında 223.430 çalışan, 213,32 milyar TL
+(4,77 milyar EUR) personel maliyeti ve 220,20 milyar TL (4,92 milyar EUR) brüt işletme
+artığıyla 0,97x (%96,9) Personel / Makro FAVÖK oranına ulaşmış; 2024'teki %102,73
+düzeyine göre 5,85 puanlık bir gerileme kaydetmiştir. Buna karşın bu makro ortalama, 2025
+yılında büyük halka açık beyaz eşya ve tüketici elektroniği şirketlerinin gelir daralması
+ve maliyet baskısı altında yaşadığı belirgin kârlılık sıkışmasını gizlemektedir.
+
+Vestel Elektronik (VESTL)'in 2025 SPK konsolide finansal tabloları bu sıkışmanın en keskin
+örneğidir: grup yıl içinde çalışan sayısını %35,0 oranında azaltarak 19.509'dan 12.677'ye
+çekmesine karşın, yıllık işçi ve personel gideri 21.010,63 milyon TL (469,89 milyon EUR)
+düzeyinde gerçekleşmiştir (2024: 22.097,44 milyon TL). Burada önemli bir teknik nüans
+dikkate alınmalıdır: yıl içi personel azalışı yüksek olduğundan, tüm yılın toplam personel
+giderinin dönem sonu çalışan sayısına (12.677) bölünmesiyle elde edilen kişi başı 1.657,4
+bin TL (37.066 EUR) tutarı, yılın ilk bölümünde çalışanların ücretlerini ve işten çıkış
+maliyetlerini barındırdığı için ortalama çalışan başı maliyetten mekanik olarak daha
+yüksek görünmektedir.
+
+Aynı dönemde Vestel Elektronik'te esas faaliyet zararı -23.390,60 milyon TL'ye, FAVÖK
+-14.901,07 milyon TL'ye ve ana ortaklık net dönem zararı -29.681,10 milyon TL'ye ulaştığı
+için personel giderinin kâra oranı tüm kademelerde anlamsızlaşmıştır. Vestel
+Elektronik'in bağlı ortaklığı Vestel Beyaz Eşya (VESBE) da hasılatının 98,60 milyar TL'den
+74,36 milyar TL'ye gerilediği 2025 yılını 6.698 çalışan ve -6.321,58 milyon TL net zararla
+kapatmıştır.
+
+Sektörün küresel ölçekli lideri Arçelik (ARCLK) ise hasılatının 560,94 milyar TL'den
+523,93 milyar TL'ye gerilediği yılda 10.494,11 milyon TL (234,69 milyon EUR) pozitif esas
+faaliyet kârı üretmeyi başarmış (2024: 9.322,71 milyon TL), ancak esas faaliyet sonrası
+kalemler neticesinde yılı -9.799,31 milyon TL net dönem zararıyla tamamlamıştır.
+Arçelik'in Not 26 personel gideri dökümü incelenen bölümlerde yer almadığından oran
+hesaplanmamıştır.
+
+
+10.3 DEMİR-ÇELİK VE AĞIR SANAYİ
+
+Ana metal sanayii (NACE 24), Türkiye imalat sanayiinde sermaye yoğunluğu en yüksek ikinci
+ana koldur. TÜİK 2025 verilerine göre 190.125 kişinin istihdam edildiği sektörde çalışan
+başına yıllık personel maliyeti 1.071,0 bin TL (23.951 EUR) ile imalat ortalamasının %44,8
+üzerinde olmasına rağmen, 203,62 milyar TL'lik (4,55 milyar EUR) toplam personel maliyeti
+285,42 milyar TL'lik (6,38 milyar EUR) brüt işletme artığının oldukça altında kalmış ve
+Personel / Makro FAVÖK oranı 0,71x (%71,3) olarak gerçekleşmiştir. 2024 yılındaki %68,24
+düzeyine kıyasla +3,10 puanlık sınırlı yükseliş, ağır sanayide maliyet yapısının ağırlıklı
+olarak ilk madde, malzeme ve enerjide toplandığını teyit etmektedir.
+
+Sektörün lider entegre yassı çelik üreticisi Ereğli Demir ve Çelik (EREGL)'in 2025
+bağımsız denetimden geçmiş konsolide tabloları, demir-çelikte amortisman ile finansman ve
+vergi makasının boyutunu net biçimde göstermektedir. 31 Aralık 2025 itibarıyla 12.824
+çalışanı bulunan Erdemir, 208,91 milyar TL hasılat üzerinden 19.733,18 milyon TL (441,32
+milyon EUR) FAVÖK, 9.951,87 milyon TL (222,57 milyon EUR) esas faaliyet kârı ve 3.680,46
+milyon TL vergi öncesi kâr üretmiş; vergi giderleri sonrasında toplam net dönem kârı
+yalnızca 694,35 milyon TL (15,53 milyon EUR; ana ortaklık payı 511,80 milyon TL) düzeyinde
+kalmıştır.
+
+Erdemir ve Kardemir'in 2025 tam yıl toplam personel gideri dipnotları incelenen kamuya
+açık rapor bölümlerinde ayrıştırılmamış olmakla birlikte, Erdemir'in FAVÖK (19,73 milyar
+TL) ile Net Kâr (0,69 milyar TL) arasındaki 28,4 katlık fark, döngüsel ağır sanayide
+Personel / Net Kâr oranının neden tek başına operasyonel değerlendirme aracı olamayacağını
+somut biçimde ortaya koymaktadır.
+
+
+10.4 ENERJİ VE PETROKİMYA
+
+Enerji ve petrokimya ekseninde rafinaj (NACE 19) ve petrokimya (NACE 20 alt kümesi)
+yapısal olarak en sermaye yoğun alanlardır. TÜİK'te NACE 19 (9.765 çalışan) istatistiki
+gizlilik (c) altında tutulsa da, sektörün Türkiye'deki en büyük sanayi kuruluşu olan
+Tüpraş (TUPRS)'ın 2025 bağımsız denetimden geçmiş konsolide raporları rafinaj ekonomisinin
+net resmini sunmaktadır. 6.376 çalışanla %93,6 kapasite kullanımına, 26,8 milyon ton
+üretime, 29,4 milyon ton satış hacmine ve 830,36 milyar TL hasılata ulaşan Tüpraş,
+26.318,84 milyon TL (588,60 milyon EUR) toplam personel gideriyle incelenen tüm şirketler
+içinde çalışan başına en yüksek yıllık işgücü maliyetine (4.127,8 bin TL / 92.315 EUR;
+dönem sonu kuruyla 81.939 EUR) sahiptir. Buna rağmen devasa tesis ölçeği ve operasyonel
+kârlılığı sayesinde 41.646,90 milyon TL (931,40 milyon EUR) esas faaliyet kârı ve
+29.872,67 milyon TL (668,08 milyon EUR) toplam dönem kârı elde ederek, incelenen tüm büyük
+şirketler arasında en düşük Personel / EBIT (0,63x / %63,2) ve Personel / Net Kâr
+(0,88x / %88,1) oranlarını kaydetmiştir.
+
+Petrokimya cephesinde ise tablo tersine dönmüştür: Petkim (PETKM), 2024'teki -14.356,84
+milyon TL'lik esas faaliyet zararının ardından 2025 yılını da -13.090,04 milyon TL
+(-292,75 milyon EUR) esas faaliyet zararı ve -10.259,75 milyon TL (-229,45 milyon EUR)
+toplam net dönem zararıyla kapatmıştır. Petkim'in yıllık personel gideri incelenen 2025
+finansal tablo bölümlerinde ayrıştırılmamış olup, her iki kârlılık göstergesi de negatif
+olduğundan kâra oranlama anlamsızdır.
+
+
+10.5 GIDA VE ORGANİZE PERAKENDE
+
+Bu başlık, üretim (Gıda İmalatı - NACE 10) ile dağıtım (Perakende Ticaret - NACE 47)
+arasındaki temel iş modeli farkı nedeniyle iki ayrı dinamik sergilemektedir.
+
+Gıda imalatı (NACE 10), TÜİK 2025 verilerinde 630.741 çalışanıyla imalat sanayiinin en
+büyük işvereni konumundadır; sektörde personel maliyeti 456,12 milyar TL (10,20 milyar
+EUR), brüt işletme artığı 496,59 milyar TL (11,11 milyar EUR) ve Personel / Makro FAVÖK
+oranı 0,92x (%91,9) olmuştur. 2024'teki %66,19 seviyesinden 2025'te kaydedilen +25,66
+puanlık yükseliş, incelenen tüm imalat kolları içinde bir yılda yaşanan en sert işgücü/kâr
+artışıdır.
+
+Sektör lideri Ülker Bisküvi (ULKER), 2025'te 10.285 çalışanla 13.521,24 milyon TL (302,39
+milyon EUR; kişi başı 29.401 EUR) toplam personel giderine karşılık 19.177,99 milyon TL
+FAVÖK ve 16.735,61 milyon TL EBIT üreterek hem Personel / FAVÖK (0,71x / %70,5) hem de
+Personel / EBIT (0,81x / %80,8) açısından makro gıda ortalamasından daha verimli bir
+operasyonel tablo sergilemiştir. Ancak esas faaliyet sonrası giderler ve vergi kalemleri
+toplam net kârı 5.206,21 milyon TL'ye indirince Personel / Net Kâr oranı 2,60x (%259,7)
+düzeyine (ana ortaklık payına göre 2,77x) yükselmiştir.
+
+Organize perakende tarafında ise 2,82 milyon kişilik istihdamıyla Türkiye ekonomisinin en
+emek yoğun kitle sektörlerinden biri olan perakende ticarette (NACE 47) kişi başı yıllık
+maliyet 371,6 bin TL (8.310 EUR) ile en düşük seviyede olmasına karşın, dar brüt ticari
+marjlar nedeniyle Personel / Makro FAVÖK oranı 1,33x (%132,9) düzeyindedir.
+
+Migros Ticaret (MGROS)'un 2025 denetlenmiş tabloları, organize gıda perakendeciliğinde
+yüksek amortisman ve enflasyon muhasebesinin kâr kademelerini nasıl ayrıştırdığını açıkça
+göstermektedir: 55.434 çalışan için pazarlama (37,92 milyar TL) ve genel yönetim (5,63
+milyar TL) altında kaydedilen 43.547,70 milyon TL'lik (973,91 milyon EUR; kişi başı 17.569
+EUR) personel gideri ile 16.070,08 milyon TL'lik amortisman ve itfa gideri sonrasında
+şirket -8.252,60 milyon TL esas faaliyet zararı yazmıştır. Amortisman ve itfa payı
+eklendiğinde +7.817,48 milyon TL pozitif FAVÖK oluşmakta (Personel / FAVÖK = 5,57x /
+%557,1); esas faaliyet sonrası kalemlerin (gıda perakendeciliğinde yapısal negatif işletme
+sermayesinin TMS 29 altında ürettiği parasal pozisyon kazancı ile finansman/yatırım
+kalemlerinin katkısıyla; ilgili ara satırlar incelenen rapor bölümünde ayrıştırılmamıştır)
+etkisiyle şirket +6.793,53 milyon TL pozitif toplam net dönem kârına geçmektedir
+(Personel / Net Kâr = 6,41x / %641,0).
+
+Sektörün bir diğer büyük oyuncusu Şok Marketler (SOKM)'de de (51.212 çalışan) benzer bir
+operasyonel örüntü görülmektedir: -6.516,29 milyon TL esas faaliyet zararına karşılık
+11.534,22 milyon TL amortisman ve itfa payıyla +5.017,94 milyon TL pozitif FAVÖK üretilmiş,
+ancak yıl -1.928,21 milyon TL net zararla kapanmıştır (personel gideri incelenen
+bölümlerde ayrıştırılmamıştır).
+
+
+10.6 TEKSTİL VE HAZIR GİYİM
+
+Tekstil (NACE 13) ve giyim eşyası imalatı (NACE 14), 2025 yılı TÜİK verilerinde emek-kâr
+dengesinin en fazla zorlandığı imalat segmentleridir. Tekstil imalatında (458.347 çalışan)
+272,70 milyar TL (6,10 milyar EUR) personel maliyeti, 231,53 milyar TL'lik (5,18 milyar
+EUR) brüt işletme artığını aşarak Personel / Makro FAVÖK oranını 1,18x (%117,8) düzeyine
+(2024: %104,75; +13,03 puan) taşımıştır. Giyim eşyası imalatında (599.073 çalışan) ise
+yaratılan faktör maliyetiyle katma değerin %73,3'ü personel maliyetine gitmiş (240,60
+milyar TL personel maliyetine karşılık yalnızca 87,68 milyar TL brüt işletme artığı) ve
+Personel / Makro FAVÖK oranı 2,74x (%274,4) ile tüm ekonomideki en yüksek baskı düzeyinde
+kalmıştır.
+
+Halka açık şirketler tarafında, teknik tekstil üreticisi Kordsa (KORDS) 31,04 milyar TL
+hasılat elde ettiği 2025 yılında -62,61 milyon TL esas faaliyet zararı ve -1.491,85 milyon
+TL net dönem zararı açıklamıştır (personel gideri incelenen rapor bölümlerinde
+ayrıştırılmamıştır).
+
+Markalı hazır giyim perakendecisi Mavi Giyim (MAVI) ise 1 Şubat 2025 - 31 Ocak 2026 özel
+hesap döneminde 47,73 milyar TL hasılat üzerinden 5.644,77 milyon TL (126,24 milyon EUR)
+EBIT, 9.009,02 milyon TL (201,48 milyon EUR) FAVÖK ve 2.058,36 milyon TL toplam net kâr
+(ana ortaklık 2.293,53 milyon TL) elde ederek yüksek katma değerli marka/perakende iş
+modeliyle NACE 14 giyim imalatı makro ortalamasından operasyonel kârlılık bakımından
+belirgin biçimde ayrışmıştır. Mavi'nin incelenen dipnot bölümlerinde yalnızca genel yönetim
+giderleri içindeki personel kalemi (2.016,97 milyon TL) görünmekte olup, 14,79 milyar
+TL'lik satış-pazarlama giderleri içindeki mağaza personel gideri ayrıştırılmadığı için
+toplam oran hesaplanmamıştır.
+
+
+10.7 ÇİMENTO / İNŞAAT MALZEMELERİ VE KİMYA
+
+Bu gruptaki iki ana sanayi kolu, Türkiye imalat sanayiinin en yüksek sermaye verimliliğine
+ve en düşük makro emek-kâr oranlarına sahip alanlarıdır.
+
+KİMYA (NACE 20): TÜİK 2025 verilerine göre 131.081 kişinin çalıştığı kimya sanayiinde
+140,44 milyar TL'lik (3,14 milyar EUR) personel maliyeti, 238,95 milyar TL'lik (5,34
+milyar EUR) brüt işletme artığının yalnızca 0,59 katı (%58,8) düzeyindedir; bu oran
+incelenen 11 resmi faaliyet kolu arasındaki en düşük değerdir. Şirket bazında ise esas
+faaliyet sonrası bilanço kalemleri keskin ayrışma yaratmıştır: Aksa Akrilik (AKSA) (2.579
+çalışan) 2025'te 4.686,60 milyon TL EBIT ve 3.905,62 milyon TL net dönem kârıyla güçlü
+kârlılığını korurken, Sasa Polyester (SASA) 7.602,30 milyon TL pozitif FAVÖK ve 1.057,48
+milyon TL pozitif EBIT üretmesine rağmen esas faaliyet sonrası giderler ve vergi/parasal
+kalemler neticesinde -21.985,56 milyon TL (-491,69 milyon EUR) net dönem zararı
+kaydetmiştir. Her iki şirketin yıllık konsolide personel giderleri incelenen 2025 finansal
+rapor bölümlerinde ayrıştırılmamıştır.
+
+ÇİMENTO VE METALİK OLMAYAN MİNERALLER (NACE 23): Çimento, cam ve seramik üreticilerini
+kapsayan NACE 23 kolunda (287.033 çalışan) 2025 yılı personel maliyeti 218,98 milyar TL
+(4,90 milyar EUR), brüt işletme artığı 286,08 milyar TL (6,40 milyar EUR) ve Personel /
+Makro FAVÖK oranı 0,77x (%76,6) olarak gerçekleşmiştir (2024: %69,48; +7,07 puan).
+Sektörün büyük üreticilerinden Çimsa (CIMSA) 2025'te 45,91 milyar TL hasılat, 4.927,02
+milyon TL (110,19 milyon EUR) EBIT, 9.100,67 milyon TL standart FAVÖK (şirketin Entegre
+Faaliyet Raporu tanımıyla 8,2 milyar TL) ve 3.806,13 milyon TL toplam net kâr elde
+etmiştir. Çimsa'nın konsolide dipnotlarında yalnızca satışların maliyeti içindeki direkt
+işçilik giderinin 2.956,55 milyon TL (66,12 milyon EUR) olduğu doğrulanmıştır. Tek başına
+direkt işçilik giderinin standart FAVÖK'ün %32,5'ine ve EBIT'in %60,0'ına karşılık gelmesi
+şirket için kesin bir alt sınır sunmakta; ancak genel yönetim (toplam 4.363,78 milyon TL)
+ve pazarlama (515,54 milyon TL) giderleri içindeki personel payı incelenen bölümlerde
+ayrıştırılmadığı için toplam oran hesaplanmamaktadır. Benzer biçimde Akçansa (AKCNS) 2025
+Entegre Faaliyet Raporu'nda 1.629,27 milyon TL esas faaliyet kârı açıklamış, ancak tüm
+gider fonksiyonlarını kapsayan konsolide toplam personel tutarı incelenen bölümlerde
+ayrıştırılmamıştır.
+
+
+--------------------------------------------------------------------------------
+11. ANALİTİK SENTEZ VE DEĞERLENDİRME ÇERÇEVESİ
+--------------------------------------------------------------------------------
+
+Birincil resmi makro istatistikler ile bağımsız denetimden geçmiş 2025 KAP finansal
+tablolarının birlikte değerlendirilmesi, Türkiye sanayiinde personel gideri-kâr oranının
+sağlıklı okunabilmesi için tek bir göstergeye dayanmanın yanıltıcı olduğunu
+göstermektedir. İmalat sanayii genelinde 2025 yılında faaliyet kârının %69,1'inin (İSO
+500'de %84,9'unun) finansman giderlerine gitmesi, şirketlerin net dönem kârlarını
+operasyonel nakit üretim güçlerinden belirgin biçimde koparmıştır. Ülker Bisküvi'de 0,81x
+olan Personel / EBIT oranının net kârda 2,60x'e çıkması veya Arçelik, Sasa ve Erdemir'de
+güçlü pozitif EBIT/FAVÖK performansına karşın net kârın sıfıra yaklaşması ya da negatife
+dönmesi, salt Personel / Net Kâr oranının işgücü verimliliğinden çok sermaye yapısını ve
+borçlanma maliyetini yansıttığını ortaya koymaktadır. Buna karşılık Migros örneğinde
+olduğu gibi, negatif EBIT'e rağmen pozitif net dönem kârı oluşan yapılarda enflasyon
+muhasebesi (TMS 29) etkisini dışlayan FAVÖK ve EBIT katmanlarının birlikte izlenmesi
+zorunludur.
+
+Sektörler arası büyük farklılıkları belirleyen temel etken ise ücret düzeyi değil, sermaye
+derinliği ve çalışan başına yaratılan katma değerdir. Çalışan başına en yüksek yıllık
+işgücü maliyetini ödeyen Tüpraş (92.315 EUR), Ford Otosan (40.304 EUR) ve NACE 20 Kimya /
+NACE 24 Ana Metal (~24.000 EUR) kolları en düşük Personel / Kâr oranlarıyla (0,59x-0,75x
+FAVÖK; 0,63x-1,06x EBIT) çalışırken; kişi başı maliyeti en düşük olan Giyim İmalatı (8.982
+EUR) ve Perakende Ticaret (8.310 EUR; Migros 17.569 EUR) en yüksek oran baskısıyla
+(1,33x-5,57x FAVÖK) karşı karşıyadır. Türkiye imalat sanayiinin geneli 2025 yılında
+yaratılan faktör maliyetiyle katma değerin neredeyse yarı yarıya paylaşıldığı bir
+operasyonel denge noktasındadır (%49,2 personel maliyeti, %50,8 brüt işletme artığı;
+Personel / Makro FAVÖK = 0,97x); ancak bu 1:1 operasyonel parite, yüksek finansman
+maliyetleri ve vergiler sonrasında net kâr katmanında ~4:1 oranına sıkışmaktadır.
+
+Son olarak, kamuya açık finansal raporlama standartları açısından belirgin bir dipnot
+şeffaflığı farkı göze çarpmaktadır. TMS 1 ve SPK düzenlemeleri giderlerin niteliklerine
+göre (personel giderleri ile amortisman ve itfa payları dâhil) dipnotlarda açıklanmasını
+gerektirmesine karşın, halka açık büyük sanayi şirketlerinin bir bölümünde personel
+giderlerinin satışların maliyeti, genel yönetim ve pazarlama kalemleri arasında parçalı
+sunulması veya tek bir özet tabloda toplanmaması karşılaştırılabilirliği
+kısıtlamaktadır. Ford Otosan (Not 20), Tüpraş (Not 21), Ülker Bisküvi (Not 23.b-25) ve
+Migros (Not 17) tarafından uygulanan bütüncül fonksiyonel-niteliksel mutabakat tabloları,
+kurumsal yatırımcılar ve makroekonomik analizler açısından şeffaf raporlama standardı
+niteliği taşımaktadır.
+
+================================================================================
+SON
+================================================================================

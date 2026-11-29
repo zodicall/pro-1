@@ -1,0 +1,6 @@
+{
+  "name": "ARTI DEĞER — 2025 Emek, Kâr ve Sömürü Dosyası",
+  "description": "Eurostat SBS, TÜİK 2025, TCMB Sektör Bilançoları ve denetlenmiş 2025 IFRS/KAP mali tablolarına dayanan interaktif emek payı, kârlılık ve çalışma süresi analizi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

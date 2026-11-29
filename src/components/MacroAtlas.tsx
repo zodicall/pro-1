@@ -1,0 +1,613 @@
+import { useState } from 'react';
+import { ExternalLink } from 'lucide-react';
+import { AUDITED_COMPANIES, MACRO_SECTORS, type MacroSector, type RegionCode } from '../data/reportData';
+import { getSourceUrl } from '../data/sourceLinks';
+import { filterAndSortMacroSectors, formatTrNumber, type MacroSortKey } from '../lib/surplusMath';
+
+interface ScatterPoint {
+  id: string;
+  label: string;
+  region: RegionCode;
+  kind: 'İş Kolu' | 'Şirket';
+  costEur: number;
+  ratio: number;
+  note: string;
+  source: string;
+}
+
+const SCATTER_POINTS: ScatterPoint[] = [
+  ...MACRO_SECTORS.filter((s) => s.avgCostEur !== null && s.id !== 'eu-c' && s.id !== 'tr-all').map(
+    (s) => ({
+      id: s.id,
+      label: s.shortName,
+      region: s.region,
+      kind: 'İş Kolu' as const,
+      costEur: s.avgCostEur!,
+      ratio: s.payrollToGos,
+      note: s.propagandaNote,
+      source: s.source,
+    })
+  ),
+  ...AUDITED_COMPANIES.filter(
+    (c) =>
+      c.costPerEmployeeEur !== null &&
+      (c.payrollToEbitda !== null || c.payrollToEbit !== null) &&
+      c.id !== 'bosch' &&
+      c.id !== 'migros'
+  ).map((c) => ({
+    id: `co-${c.id}`,
+    label: c.name.split(' ')[0],
+    region: c.region,
+    kind: 'Şirket' as const,
+    costEur: c.costPerEmployeeEur!,
+    ratio: c.payrollToEbitda ?? c.payrollToEbit!,
+    note: c.critiqueBody,
+    source: c.source,
+  })),
+];
+
+export function MacroAtlas() {
+  const [activeTab, setActiveTab] = useState<'shares' | 'paradox'>('shares');
+  const [regionFilter, setRegionFilter] = useState<'ALL' | RegionCode>('ALL');
+  const [sortBy, setSortBy] = useState<MacroSortKey>('capital-desc');
+  const [selectedSector, setSelectedSector] = useState<MacroSector>(MACRO_SECTORS[0]);
+  const [selectedPoint, setSelectedPoint] = useState<ScatterPoint>(
+    SCATTER_POINTS.find((p) => p.id === 'co-tupras') ?? SCATTER_POINTS[0]
+  );
+
+  const visibleSectors = filterAndSortMacroSectors(MACRO_SECTORS, regionFilter, sortBy);
+
+  const svgW = 760;
+  const svgH = 400;
+  const padL = 62;
+  const padR = 28;
+  const padT = 26;
+  const padB = 48;
+  const maxCost = 140000;
+  const maxRatio = 2.9;
+
+  const mapX = (cost: number) => padL + (Math.min(cost, maxCost) / maxCost) * (svgW - padL - padR);
+  const mapY = (ratio: number) =>
+    svgH - padB - (Math.min(ratio, maxRatio) / maxRatio) * (svgH - padT - padB);
+
+  const selectedBossPer1Tl = 1 / selectedSector.payrollToGos;
+
+  return (
+    <section
+      id="makro-atlas"
+      className="scroll-mt-16 py-14 lg:py-20 border-b-2 border-[#0F0D0C] bg-[#F4EFE6]"
+    >
+      <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
+        {/* Section Header */}
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 pb-6 border-b-2 border-[#0F0D0C]">
+          <div className="max-w-2xl">
+            <p className="text-xs font-mono text-[#CC1414] font-bold mb-2">
+              03 · TÜRKİYE VE AVRUPA KARŞILAŞTIRMASI (RESMİ DEVLET VERİLERİ)
+            </p>
+            <h2 className="font-poster text-4xl sm:text-5xl font-bold text-[#0F0D0C] leading-[0.98] mb-3">
+              Üretilen her 100 TL kimin cebine gidiyor?
+            </h2>
+            <p className="text-sm sm:text-base text-[#3E3A35] leading-relaxed">
+              Avrupa fabrikalarında üretilen her 100 TL’nin <strong>59 TL’si işçiye</strong> giderken
+              Türkiye fabrikalarında sadece <strong>49 TL’si işçiye</strong> kalıyor. Üstelik
+              Türkiye’deki işçinin maliyeti Avrupa’nın üçte birinden bile ucuz!
+            </p>
+          </div>
+
+          {/* Segmented Tab Switcher */}
+          <div
+            role="tablist"
+            aria-label="Karşılaştırma görünümleri"
+            className="inline-flex border-2 border-[#0F0D0C] bg-[#E9E2D4] self-start lg:self-auto"
+          >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'shares'}
+              onClick={() => setActiveTab('shares')}
+              className={`px-4 py-2.5 text-xs sm:text-sm font-bold transition-colors whitespace-nowrap ${
+                activeTab === 'shares'
+                  ? 'bg-[#0F0D0C] text-[#F4EFE6]'
+                  : 'text-[#0F0D0C] hover:bg-[#DDD4C3]'
+              }`}
+            >
+              100 TL Kime Gidiyor?
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'paradox'}
+              onClick={() => setActiveTab('paradox')}
+              className={`px-4 py-2.5 text-xs sm:text-sm font-bold transition-colors whitespace-nowrap ${
+                activeTab === 'paradox'
+                  ? 'bg-[#0F0D0C] text-[#F4EFE6]'
+                  : 'text-[#0F0D0C] hover:bg-[#DDD4C3]'
+              }`}
+            >
+              “Yüksek Maaş Batırır” Yalanı
+            </button>
+          </div>
+        </div>
+
+        {activeTab === 'shares' ? (
+          <div>
+            {/* Filter & Sort Controls */}
+            <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+              <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Bölge filtresi">
+                {(
+                  [
+                    { id: 'ALL', label: `Hepsi (${MACRO_SECTORS.length})` },
+                    { id: 'TR', label: 'Sadece Türkiye (TÜİK 2025)' },
+                    { id: 'EU', label: 'Sadece Avrupa (Eurostat)' },
+                  ] as const
+                ).map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    aria-pressed={regionFilter === item.id}
+                    onClick={() => setRegionFilter(item.id)}
+                    className={`px-3.5 py-2 text-xs font-bold border-2 transition-colors whitespace-nowrap ${
+                      regionFilter === item.id
+                        ? 'bg-[#CC1414] border-[#CC1414] text-[#F4EFE6]'
+                        : 'bg-[#F4EFE6] border-[#0F0D0C] text-[#0F0D0C] hover:bg-[#E9E2D4]'
+                    }`}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="flex items-center gap-2">
+                <label htmlFor="macro-sort" className="text-xs font-bold text-[#0F0D0C]">
+                  Sırala:
+                </label>
+                <select
+                  id="macro-sort"
+                  value={sortBy}
+                  onChange={(e) => setSortBy(e.target.value as MacroSortKey)}
+                  className="px-3 py-2 text-xs font-semibold bg-[#F4EFE6] border-2 border-[#0F0D0C] text-[#0F0D0C]"
+                >
+                  <option value="capital-desc">Patronun Payı (En Yüksek Önce)</option>
+                  <option value="wage-desc">İşçi Maaşı (En Yüksek Önce)</option>
+                  <option value="ratio-asc">Patronun Kâr Katı (En Sert Önce)</option>
+                </select>
+              </div>
+            </div>
+
+            {/* 2-Column Interactive Bar List + Selected Dossier Inspector */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div className="lg:col-span-8 space-y-2.5">
+                {/* Legend */}
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#4D4842] pb-2 border-b-2 border-[#0F0D0C]">
+                  <span className="font-semibold text-[#0F0D0C]">
+                    Ayrıntısını görmek için herhangi bir iş koluna tıkla
+                  </span>
+                  <div className="flex items-center gap-4 font-mono">
+                    <span className="inline-flex items-center gap-1.5">
+                      <span className="w-3 h-3 bg-[#0F0D0C] inline-block" aria-hidden="true" />
+                      İşçiye Kalan (TL)
+                    </span>
+                    <span className="inline-flex items-center gap-1.5">
+                      <span className="w-3 h-3 bg-[#CC1414] inline-block" aria-hidden="true" />
+                      Patrona Kalan (TL)
+                    </span>
+                  </div>
+                </div>
+
+                {visibleSectors.map((sector) => {
+                  const isSelected = selectedSector.id === sector.id;
+                  return (
+                    <button
+                      key={sector.id}
+                      type="button"
+                      onClick={() => setSelectedSector(sector)}
+                      aria-pressed={isSelected}
+                      className={`w-full text-left p-3.5 border-2 transition-colors ${
+                        isSelected
+                          ? 'bg-[#E9E2D4] border-[#0F0D0C]'
+                          : 'bg-[#F4EFE6] border-[#C9C0B0] hover:border-[#0F0D0C]'
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+                        <div className="flex items-baseline gap-2">
+                          <span className="font-mono text-xs font-bold text-[#CC1414]">
+                            {sector.region === 'TR' ? 'TÜRKİYE' : 'AVRUPA'}
+                          </span>
+                          <span className="text-sm font-bold text-[#0F0D0C]">{sector.name}</span>
+                        </div>
+                        <div className="flex items-center gap-3 font-mono text-xs tabular-nums">
+                          <span className="text-[#4D4842]">
+                            {sector.avgCostTl
+                              ? `Aylık ~${formatTrNumber(Math.round((sector.avgCostTl * 1000) / 12))} TL`
+                              : sector.avgCostEur
+                                ? `Yıllık ${formatTrNumber(sector.avgCostEur)} €`
+                                : 'Ortalama maliyet açıklanmadı'}
+                          </span>
+                          <span className="font-bold text-[#CC1414]">
+                            Patrona {sector.isUpperBound ? 'en az ' : ''}
+                            {formatTrNumber(sector.capitalSharePct, 0)} TL
+                          </span>
+                        </div>
+                      </div>
+
+                      {/* 100 TL Split Bar */}
+                      <div className="w-full h-6 flex overflow-hidden border border-[#0F0D0C]">
+                        <div
+                          className="h-full bg-[#0F0D0C] text-[#F4EFE6] text-[11px] font-mono font-semibold flex items-center pl-2 tabular-nums overflow-hidden"
+                          style={{ width: `${sector.laborSharePct}%` }}
+                        >
+                          <span className="truncate">
+                            İşçi: {sector.isUpperBound ? '<=' : ''}%
+                            {formatTrNumber(sector.laborSharePct, 1)}
+                          </span>
+                        </div>
+                        <div
+                          className="h-full bg-[#CC1414] text-[#F4EFE6] text-[11px] font-mono font-bold flex items-center justify-end pr-2 tabular-nums overflow-hidden"
+                          style={{ width: `${sector.capitalSharePct}%` }}
+                        >
+                          <span className="truncate">
+                            Patron: {sector.isUpperBound ? '>=' : ''}%
+                            {formatTrNumber(sector.capitalSharePct, 1)}
+                          </span>
+                        </div>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Sticky Right Sector Inspector */}
+              <aside
+                aria-label="Seçili iş kolu açıklaması"
+                className="lg:col-span-4 lg:sticky lg:top-20 bg-[#0F0D0C] text-[#F4EFE6] border-2 border-[#0F0D0C] p-6"
+              >
+                <p className="text-xs font-mono text-[#F87171] font-bold mb-1">
+                  {selectedSector.region === 'TR' ? 'TÜRKİYE · TÜİK 2025' : 'AVRUPA BİRLİĞİ · EUROSTAT'}
+                </p>
+                <h3 className="font-poster text-2xl font-bold text-[#F4EFE6] mb-4">
+                  {selectedSector.name}
+                </h3>
+
+                {/* Plain 100 TL highlight box */}
+                <div className="bg-[#CC1414] text-[#F4EFE6] p-4 mb-5">
+                  <p className="text-[11px] font-mono text-[#FEE2E2] mb-1">
+                    BU İŞ KOLUNDA HER 100 TL’NİN DAĞILIMI
+                  </p>
+                  <p className="font-poster text-2xl font-bold tabular-nums">
+                    İşçiye {selectedSector.isUpperBound ? 'en fazla ' : ''}
+                    {formatTrNumber(selectedSector.laborSharePct, 1)} TL · Patrona{' '}
+                    {selectedSector.isUpperBound ? 'en az ' : ''}
+                    {formatTrNumber(selectedSector.capitalSharePct, 1)} TL
+                  </p>
+                </div>
+
+                <dl className="divide-y divide-[#2E2926] text-sm mb-5">
+                  <div className="py-2.5 flex justify-between gap-4">
+                    <dt className="text-[#C8C0B4]">İşçi 1 TL alırken patrona kalan</dt>
+                    <dd className="font-mono font-bold text-[#EF4444] tabular-nums">
+                      {selectedSector.isUpperBound ? 'en az ' : ''}
+                      {formatTrNumber(selectedBossPer1Tl, 2)} TL
+                    </dd>
+                  </div>
+                  <div className="py-2.5 flex justify-between gap-4">
+                    <dt className="text-[#C8C0B4]">1 işçinin ortalama maliyeti</dt>
+                    <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums text-right">
+                      {selectedSector.avgCostTl ? (
+                        <>
+                          {formatTrNumber(Math.round((selectedSector.avgCostTl * 1000) / 12))} TL/ay
+                          <span className="block text-xs text-[#A89F93]">
+                            (Yıllık {formatTrNumber(selectedSector.avgCostEur ?? 0)} €)
+                          </span>
+                        </>
+                      ) : selectedSector.avgCostEur ? (
+                        `${formatTrNumber(selectedSector.avgCostEur)} € / yıl`
+                      ) : (
+                        'Açıklanmadı'
+                      )}
+                    </dd>
+                  </div>
+                  {selectedSector.employees && (
+                    <div className="py-2.5 flex justify-between gap-4">
+                      <dt className="text-[#C8C0B4]">Toplam çalışan sayısı</dt>
+                      <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums">
+                        {formatTrNumber(selectedSector.employees)} kişi
+                      </dd>
+                    </div>
+                  )}
+                  {selectedSector.gosTlBn && (
+                    <div className="py-2.5 flex justify-between gap-4">
+                      <dt className="text-[#C8C0B4]">Patronların toplam ham kârı</dt>
+                      <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums">
+                        {formatTrNumber(selectedSector.gosTlBn, 1)} Milyar TL
+                      </dd>
+                    </div>
+                  )}
+                  {selectedSector.gosEurBn && !selectedSector.gosTlBn && (
+                    <div className="py-2.5 flex justify-between gap-4">
+                      <dt className="text-[#C8C0B4]">Patronların toplam ham kârı</dt>
+                      <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums">
+                        {formatTrNumber(selectedSector.gosEurBn, 1)} Milyar €
+                      </dd>
+                    </div>
+                  )}
+                </dl>
+
+                <div className="pt-4 border-t border-[#2E2926]">
+                  <p className="text-xs font-bold text-[#F87171] mb-1.5">Bu Ne Anlama Geliyor?</p>
+                  <p className="text-sm leading-relaxed text-[#DCD5C9] mb-3">
+                    {selectedSector.propagandaNote}
+                  </p>
+                  <p className="text-[11px] font-mono text-[#A89F93]">
+                    Kaynak:{' '}
+                    <a
+                      href={getSourceUrl(selectedSector.id, selectedSector.region)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 text-[#F4EFE6] hover:text-[#F87171] inline-flex items-center gap-1"
+                    >
+                      <span>
+                        {selectedSector.source} ({selectedSector.refYear})
+                      </span>
+                      <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                    </a>
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </div>
+        ) : (
+          /* Tab 2: High-Wage Myth Buster Chart in Plain Language */
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-8 bg-[#E9E2D4] border-2 border-[#0F0D0C] p-4 sm:p-6">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+                <div>
+                  <h3 className="font-poster text-2xl font-bold text-[#0F0D0C]">
+                    ÇOK MAAŞ VEREN ŞİRKETLER BATIYOR MU? GRAFİĞE BAK!
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#3E3A35] mt-1">
+                    Sağa gittikçe işçinin maaşı artıyor; aşağı indikçe patronun aldığı kâr payı
+                    büyüyor. Noktalara tıkla: <strong>En yüksek maaş verenler (Tüpraş, BMW, İlaç)</strong>{' '}
+                    en çok kâr toplayan kırmızı alt bölgede!
+                  </p>
+                </div>
+                <div className="flex items-center gap-4 text-xs font-mono text-[#0F0D0C]">
+                  <span className="inline-flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded-full bg-[#CC1414] inline-block" aria-hidden="true" />
+                    Türkiye
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded-full bg-[#0F0D0C] inline-block" aria-hidden="true" />
+                    Avrupa
+                  </span>
+                </div>
+              </div>
+
+              <div className="w-full overflow-x-auto">
+                <svg
+                  viewBox={`0 0 ${svgW} ${svgH}`}
+                  className="w-full h-auto min-w-[540px]"
+                  role="img"
+                  aria-label="Yüksek maaş ödeyen şirketlerin bile patrona çok büyük kâr bıraktığını gösteren grafik"
+                >
+                  {/* Quadrant background highlight */}
+                  <rect
+                    x={mapX(50000)}
+                    y={mapY(1.0)}
+                    width={svgW - padR - mapX(50000)}
+                    height={svgH - padB - mapY(1.0)}
+                    fill="#CC1414"
+                    fillOpacity="0.1"
+                  />
+                  <text
+                    x={svgW - padR - 8}
+                    y={svgH - padB - 10}
+                    textAnchor="end"
+                    className="fill-[#A00F0F] text-[10px] font-mono font-bold"
+                  >
+                    HEM YÜKSEK MAAŞ HEM DEV PATRON KÂRI
+                  </text>
+
+                  {/* Horizontal parity line at 1.0x */}
+                  <line
+                    x1={padL}
+                    x2={svgW - padR}
+                    y1={mapY(1.0)}
+                    y2={mapY(1.0)}
+                    stroke="#CC1414"
+                    strokeDasharray="4 4"
+                    strokeWidth="1.5"
+                  />
+                  <text
+                    x={svgW - padR - 6}
+                    y={mapY(1.0) - 7}
+                    textAnchor="end"
+                    className="fill-[#CC1414] text-[10px] font-mono font-bold"
+                  >
+                    BU ÇİZGİNİN ALTI: PATRON İŞÇİDEN FAZLA ALIYOR
+                  </text>
+
+                  {/* Y-axis gridlines & labels */}
+                  {[0, 0.5, 1.0, 1.5, 2.0, 2.5].map((tick) => (
+                    <g key={tick}>
+                      <line
+                        x1={padL}
+                        x2={svgW - padR}
+                        y1={mapY(tick)}
+                        y2={mapY(tick)}
+                        stroke="#C9C0B0"
+                        strokeWidth="1"
+                      />
+                      <text
+                        x={padL - 8}
+                        y={mapY(tick) + 4}
+                        textAnchor="end"
+                        className="fill-[#4D4842] text-[11px] font-mono"
+                      >
+                        {formatTrNumber(tick, 1)}x
+                      </text>
+                    </g>
+                  ))}
+
+                  {/* X-axis gridlines & labels */}
+                  {[0, 30000, 60000, 90000, 120000].map((tick) => (
+                    <g key={tick}>
+                      <line
+                        x1={mapX(tick)}
+                        x2={mapX(tick)}
+                        y1={padT}
+                        y2={svgH - padB}
+                        stroke="#C9C0B0"
+                        strokeWidth="1"
+                      />
+                      <text
+                        x={mapX(tick)}
+                        y={svgH - padB + 18}
+                        textAnchor="middle"
+                        className="fill-[#4D4842] text-[11px] font-mono"
+                      >
+                        {tick === 0 ? '0 €' : `${tick / 1000} Bin €`}
+                      </text>
+                    </g>
+                  ))}
+
+                  <text
+                    x={(padL + svgW - padR) / 2}
+                    y={svgH - 8}
+                    textAnchor="middle"
+                    className="fill-[#0F0D0C] text-[11px] font-sans font-bold"
+                  >
+                    1 İşçinin Yıllık Maliyeti (Euro) — Sağa Gittikçe Maaş Artar →
+                  </text>
+
+                  {/* Data points */}
+                  {SCATTER_POINTS.map((point) => {
+                    const cx = mapX(point.costEur);
+                    const cy = mapY(point.ratio);
+                    const isSelected = selectedPoint.id === point.id;
+                    const fillColor = point.region === 'TR' ? '#CC1414' : '#0F0D0C';
+                    const showLabel =
+                      isSelected ||
+                      ['co-tupras', 'co-bmw', 'co-inditex', 'eu-c21', 'tr-14', 'tr-47', 'co-bayer', 'tr-20'].includes(
+                        point.id
+                      );
+                    return (
+                      <g
+                        key={point.id}
+                        role="button"
+                        tabIndex={0}
+                        aria-label={`${point.label}: yıllık ${formatTrNumber(point.costEur)} Euro`}
+                        onClick={() => setSelectedPoint(point)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            setSelectedPoint(point);
+                          }
+                        }}
+                        className="cursor-pointer focus:outline-none"
+                      >
+                        {isSelected && (
+                          <circle
+                            cx={cx}
+                            cy={cy}
+                            r={13}
+                            fill="none"
+                            stroke="#CC1414"
+                            strokeWidth="2"
+                          />
+                        )}
+                        <circle
+                          cx={cx}
+                          cy={cy}
+                          r={isSelected ? 7.5 : 5.5}
+                          fill={fillColor}
+                          stroke="#F4EFE6"
+                          strokeWidth="1.5"
+                        />
+                        {showLabel && (
+                          <text
+                            x={cx > svgW - 130 ? cx - 10 : cx + 9}
+                            y={cy + 4}
+                            textAnchor={cx > svgW - 130 ? 'end' : 'start'}
+                            className={`text-[11px] font-sans ${
+                              isSelected ? 'fill-[#CC1414] font-bold' : 'fill-[#0F0D0C] font-semibold'
+                            }`}
+                          >
+                            {point.label}
+                          </text>
+                        )}
+                      </g>
+                    );
+                  })}
+                </svg>
+              </div>
+            </div>
+
+            {/* Selected Scatter Point Detail Panel */}
+            <aside className="lg:col-span-4 bg-[#0F0D0C] text-[#F4EFE6] p-6 border-2 border-[#0F0D0C]">
+              <p className="text-xs font-mono text-[#F87171] font-bold mb-1">
+                {selectedPoint.region === 'TR' ? 'TÜRKİYE' : 'AVRUPA'} · {selectedPoint.kind}
+              </p>
+              <h3 className="font-poster text-2xl font-bold text-[#F4EFE6] mb-4">
+                {selectedPoint.label}
+              </h3>
+
+              <div className="grid grid-cols-2 gap-4 py-4 border-y border-[#3A3430] mb-4">
+                <div>
+                  <p className="text-xs text-[#C8C0B4]">1 İşçiye Yıllık Maliyet</p>
+                  <p className="font-mono text-xl font-bold text-[#F4EFE6] tabular-nums mt-1">
+                    {formatTrNumber(selectedPoint.costEur)} €
+                  </p>
+                </div>
+                <div>
+                  <p className="text-xs text-[#C8C0B4]">1 TL Maaşa Patron Kârı</p>
+                  <p className="font-mono text-xl font-bold text-[#EF4444] tabular-nums mt-1">
+                    {formatTrNumber(1 / selectedPoint.ratio, 2)} TL
+                  </p>
+                </div>
+              </div>
+
+              <p className="text-sm leading-relaxed text-[#DCD5C9] mb-4">{selectedPoint.note}</p>
+
+              <p className="text-xs font-mono text-[#A89F93] pt-3 border-t border-[#3A3430]">
+                Kaynak:{' '}
+                <a
+                  href={getSourceUrl(selectedPoint.id, selectedPoint.region)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-2 text-[#F4EFE6] hover:text-[#F87171] inline-flex items-center gap-1"
+                >
+                  <span>{selectedPoint.source}</span>
+                  <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
+                </a>
+              </p>
+
+              <div className="mt-5 pt-4 border-t border-[#3A3430]">
+                <p className="text-xs text-[#C8C0B4] mb-2">Hızlı Karşılaştır:</p>
+                <div className="flex flex-wrap gap-1.5">
+                  {['co-tupras', 'co-bmw', 'eu-c21', 'co-inditex', 'tr-47', 'tr-14'].map((pid) => {
+                    const pt = SCATTER_POINTS.find((x) => x.id === pid);
+                    if (!pt) return null;
+                    return (
+                      <button
+                        key={pid}
+                        type="button"
+                        onClick={() => setSelectedPoint(pt)}
+                        className={`px-2.5 py-1 text-xs font-mono border transition-colors ${
+                          selectedPoint.id === pid
+                            ? 'bg-[#CC1414] border-[#CC1414] text-[#F4EFE6]'
+                            : 'border-[#4A443D] text-[#D6CFC3] hover:border-[#F4EFE6]'
+                        }`}
+                      >
+                        {pt.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            </aside>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
