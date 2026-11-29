@@ -9,6 +9,7 @@ import { MacroAtlas } from './components/MacroAtlas';
 import { CorporateDossier } from './components/CorporateDossier';
 import { FinanceDrainSection } from './components/FinanceDrainSection';
 import { MythBusterAndBlackout } from './components/MythBusterAndBlackout';
+import { ProtestActionSection } from './components/ProtestActionSection';
 import { MethodologyFooter } from './components/MethodologyFooter';
 
 export default function App() {
@@ -32,7 +33,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#F4EFE6] text-[#0F0D0C]">
+    <div className="min-h-screen bg-[#F5F2EB] text-[#181715]">
       <Header scrollProgress={scrollProgress} />
 
       <main>
@@ -49,9 +50,10 @@ export default function App() {
 
         <PosterBanner
           variant="crimson"
-          kicker="GERÇEK 01 · TÜRKİYE VE AVRUPA FARKI"
-          statement="TÜRKİYE İŞÇİSİ AVRUPA’NIN ÜÇTE BİRİ MALİYETLE ÇALIŞIYOR — AMA ÜRETTİĞİ 100 TL’DEN DAHA AZ PAY ALIYOR."
-          subline="Türkiye fabrikalarında 100 TL’nin 49 TL’si işçiye, 51 TL’si patrona kalıyor. Avrupa’da ise 59 TL işçiye, 41 TL patrona."
+          kicker="Gerçek 01 · Türkiye ve Avrupa farkı"
+          statement="Türkiye işçisi Avrupa’nın üçte biri maliyetle çalışıyor — ama ürettiği her 100 TL’den daha az pay alıyor."
+          subline="Türkiye fabrikalarında ürettiğin her 100 TL’nin 49 TL’si işçiye (maaş ve sigorta), 51 TL’si şirketin ilk kârına kalıyor. Avrupa’da ise 59 TL işçiye, 41 TL şirkete."
+          question="Soru: İşçilik 3 kat ucuzsa, aradaki bu fark kimin cebinde kalıyor?"
         />
 
         <MacroAtlas />
@@ -60,14 +62,17 @@ export default function App() {
 
         <PosterBanner
           variant="ink"
-          kicker="GERÇEK 02 · ZAM YAPAMAYIZ YALANI"
-          statement="“ZAM YAPARSAK BATARIZ” DİYENLER, KAZANDIKLARI HER 100 TL KÂRIN 85 TL’SİNİ BANKALARA FAİZ DİYE VERDİ."
-          subline="Türkiye’nin en büyük 500 fabrikası (İSO 500, 2025): Kazanılan kârın %84,9’u işçiye değil, bankalara faiz olarak gitti."
+          kicker="Gerçek 02 · “Zam yaparsak batarız” sözü"
+          statement="“İşçiye zam verecek para yok” denilen 2025’te, en büyük 500 fabrikanın kârının %85’i bankalara faiz diye gitti."
+          subline="İSO 500 resmi kayıtlarına göre 500 dev fabrikanın üretimden kazandığı her 100 TL kârın 85 TL’sini işçiler değil, bankalar faiz olarak aldı."
+          question="Soru: Bankalara 85 TL ödenirken, kemer sıkma faturası neden hep çalışana kesiliyor?"
         />
 
         <FinanceDrainSection />
 
         <MythBusterAndBlackout />
+
+        <ProtestActionSection />
       </main>
 
       <MethodologyFooter />

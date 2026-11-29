@@ -76,7 +76,7 @@ function drawWrappedText(
 }
 
 /**
- * Generates a high-contrast Constructivist poster PNG (data URL) matching the site's visual identity.
+ * Generates a refined matte charcoal, newsprint, and oxblood protest poster PNG (data URL).
  * Supports Instagram Story (1080x1920) and X/Twitter Landscape (1200x675).
  */
 export function renderSharePosterDataUrl(payload: SharePosterPayload): string {
@@ -90,36 +90,23 @@ export function renderSharePosterDataUrl(payload: SharePosterPayload): string {
   const ctx = canvas.getContext('2d');
   if (!ctx) return '';
 
-  // Base stark ink background
-  ctx.fillStyle = '#0F0D0C';
+  // Base matte charcoal background
+  ctx.fillStyle = '#171615';
   ctx.fillRect(0, 0, width, height);
 
-  // Subtle Constructivist diagonal red wedge
-  ctx.fillStyle = 'rgba(204, 20, 20, 0.14)';
-  ctx.beginPath();
-  if (isStory) {
-    ctx.moveTo(460, 0);
-    ctx.lineTo(width, 0);
-    ctx.lineTo(width, 960);
-    ctx.lineTo(140, 1280);
-  } else {
-    ctx.moveTo(740, 0);
-    ctx.lineTo(width, 0);
-    ctx.lineTo(width, height);
-    ctx.lineTo(540, height);
-  }
-  ctx.closePath();
-  ctx.fill();
-
-  // Outer red poster frame
-  ctx.strokeStyle = '#CC1414';
-  ctx.lineWidth = isStory ? 10 : 6;
+  // Subtle matte oxblood print frame
+  ctx.strokeStyle = '#383430';
+  ctx.lineWidth = isStory ? 4 : 3;
   ctx.strokeRect(
-    isStory ? 36 : 24,
-    isStory ? 36 : 24,
-    width - (isStory ? 72 : 48),
-    height - (isStory ? 72 : 48)
+    isStory ? 40 : 28,
+    isStory ? 40 : 28,
+    width - (isStory ? 80 : 56),
+    height - (isStory ? 80 : 56)
   );
+
+  // Thin top accent bar
+  ctx.fillStyle = '#9E2A2B';
+  ctx.fillRect(isStory ? 40 : 28, isStory ? 40 : 28, width - (isStory ? 80 : 56), isStory ? 10 : 6);
 
   const pad = isStory ? 84 : 64;
   const innerW = width - pad * 2;
@@ -128,110 +115,112 @@ export function renderSharePosterDataUrl(payload: SharePosterPayload): string {
 
   if (isStory) {
     // --- INSTAGRAM STORY (1080 x 1920) ---
-    // Top Masthead
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 44px "Oswald", Impact, sans-serif';
-    ctx.fillText('ARTI DEĞER', pad, 130);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 42px "Oswald", Impact, sans-serif';
+    ctx.fillText('ARTI DEĞER', pad, 134);
 
-    ctx.fillStyle = '#C8C0B4';
+    ctx.fillStyle = '#A69F95';
     ctx.font = '500 22px "IBM Plex Mono", monospace';
-    ctx.fillText('2025 RESMİ BİLANÇO HESABI', pad, 168);
+    ctx.fillText('2025 RESMİ KAYITLARLA ÖMÜR HESABI', pad, 172);
 
-    ctx.strokeStyle = '#3A3430';
+    ctx.strokeStyle = '#34302C';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.moveTo(pad, 198);
-    ctx.lineTo(width - pad, 198);
+    ctx.moveTo(pad, 202);
+    ctx.lineTo(width - pad, 202);
     ctx.stroke();
 
-    // Benchmark badge line
-    ctx.fillStyle = '#F87171';
-    ctx.font = '700 26px "IBM Plex Mono", monospace';
+    ctx.fillStyle = '#D47A72';
+    ctx.font = '600 24px "IBM Plex Mono", monospace';
     ctx.fillText(
-      `${payload.benchmarkLabel.toUpperCase()} · ${payload.profitModeLabel.toUpperCase()}`,
+      `${payload.benchmarkLabel} · ${payload.profitModeLabel}`,
       pad,
-      258
+      260,
+      innerW
     );
 
     // Towering Hero Statement
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 94px "Oswald", Impact, sans-serif';
-    let nextY = drawWrappedText(ctx, 'BEN SAAT', pad, 390, innerW, 102);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 88px "Oswald", Impact, sans-serif';
+    let nextY = drawWrappedText(ctx, 'BEN SAAT', pad, 386, innerW, 96);
 
-    ctx.fillStyle = '#EF4444';
-    ctx.font = '700 148px "Oswald", Impact, sans-serif';
+    ctx.fillStyle = '#D47A72';
+    ctx.font = '700 144px "Oswald", Impact, sans-serif';
     ctx.fillText(
       `${payload.bossStartTime}’${getTurkishClockAblative(payload.bossStartTime, true)}`,
       pad,
       nextY + 42
     );
 
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 94px "Oswald", Impact, sans-serif';
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 88px "Oswald", Impact, sans-serif';
     nextY = drawWrappedText(
       ctx,
       'SONRA PATRONA ÇALIŞIYORUM.',
       pad,
-      nextY + 148,
+      nextY + 146,
       innerW,
-      104
+      98
     );
 
-    // Big Red Stamp Box
-    const stampY = nextY + 34;
-    ctx.fillStyle = '#CC1414';
-    ctx.fillRect(pad, stampY, innerW, 210);
+    // Matte Oxblood Callout Box
+    const stampY = nextY + 36;
+    ctx.fillStyle = '#9E2A2B';
+    ctx.fillRect(pad, stampY, innerW, 204);
 
-    ctx.fillStyle = '#FEE2E2';
-    ctx.font = '600 24px "IBM Plex Mono", monospace';
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '500 23px "IBM Plex Mono", monospace';
     ctx.fillText(
       `GÜNDE ${payload.shiftHours} SAAT · ${payload.careerYears} YILLIK ÇALIŞMA HAYATIMDA`,
       pad + 34,
-      stampY + 58
+      stampY + 58,
+      innerW - 68
     );
 
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 72px "Oswald", Impact, sans-serif';
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 68px "Oswald", Impact, sans-serif';
     ctx.fillText(
-      `${formatTrNumber(payload.stolenYears, 1)} TAM YIL PATRONA`,
+      `${formatTrNumber(payload.stolenYears, 1)} TAM YIL ŞİRKET KÂRINA`,
       pad + 34,
-      stampY + 150
+      stampY + 148,
+      innerW - 68
     );
 
     // 100 TL Split Bar
-    const barY = stampY + 266;
-    ctx.fillStyle = '#C8C0B4';
-    ctx.font = '600 24px "IBM Plex Mono", monospace';
-    ctx.fillText('ÜRETTİĞİM HER 100 BİRİMİN DAĞILIMI:', pad, barY);
+    const barY = stampY + 260;
+    ctx.fillStyle = '#C4BEB3';
+    ctx.font = '500 23px "IBM Plex Mono", monospace';
+    ctx.fillText('ÜRETTİĞİM HER 100 TL’NİN DAĞILIMI:', pad, barY);
 
-    const barH = 76;
+    const barH = 74;
     const wWidth = Math.max(120, Math.round((innerW * payload.laborSharePct) / 100));
     const bWidth = innerW - wWidth;
 
-    ctx.fillStyle = '#F4EFE6';
+    ctx.fillStyle = '#F3EFE7';
     ctx.fillRect(pad, barY + 24, wWidth, barH);
-    ctx.fillStyle = '#CC1414';
+    ctx.fillStyle = '#9E2A2B';
     ctx.fillRect(pad + wWidth, barY + 24, bWidth, barH);
 
-    ctx.strokeStyle = '#F4EFE6';
-    ctx.lineWidth = 3;
+    ctx.strokeStyle = '#383430';
+    ctx.lineWidth = 2;
     ctx.strokeRect(pad, barY + 24, innerW, barH);
 
-    ctx.fillStyle = '#0F0D0C';
+    ctx.fillStyle = '#181715';
     ctx.font = '700 28px "Oswald", sans-serif';
-    ctx.fillText(`BEN: ${workerPer100}`, pad + 20, barY + 73);
+    ctx.fillText(`BEN: %${workerPer100}`, pad + 20, barY + 72);
 
-    ctx.fillStyle = '#F4EFE6';
-    ctx.fillText(`PATRON: ${bossPer100}`, pad + wWidth + 20, barY + 73);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.fillText(`ŞİRKET KÂRI: %${bossPer100}`, pad + wWidth + 20, barY + 72);
 
     // Waffle Year Matrix
-    const gridY = barY + 156;
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '600 22px "IBM Plex Mono", monospace';
+    const gridY = barY + 152;
+    ctx.fillStyle = '#E6E0D6';
+    ctx.font = '500 21px "IBM Plex Mono", monospace';
     ctx.fillText(
-      `HER KUTU = 1 YILIM (BEYAZ: ${payload.selfYearBlocks} YIL · KIRMIZI: ${payload.stolenYearBlocks} YIL)`,
+      `HER KUTU = 1 YILIM (AÇIK: ${payload.selfYearBlocks} YIL · KOYU KIRMIZI: ${payload.stolenYearBlocks} YIL)`,
       pad,
-      gridY
+      gridY,
+      innerW
     );
 
     const cols = 10;
@@ -243,124 +232,128 @@ export function renderSharePosterDataUrl(payload: SharePosterPayload): string {
       const row = Math.floor(i / cols);
       const cx = pad + col * (cellSize + gap);
       const cy = gridY + 24 + row * (cellSize * 0.65 + gap);
-      ctx.fillStyle = i < payload.selfYearBlocks ? '#F4EFE6' : '#CC1414';
+      ctx.fillStyle = i < payload.selfYearBlocks ? '#F3EFE7' : '#9E2A2B';
       ctx.fillRect(cx, cy, cellSize, Math.round(cellSize * 0.65));
     }
 
     // Bottom Shorter Week Callout & Source
     const footerY = height - 210;
-    ctx.strokeStyle = '#3A3430';
+    ctx.strokeStyle = '#34302C';
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(pad, footerY);
     ctx.lineTo(width - pad, footerY);
     ctx.stroke();
 
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '600 28px "Public Sans", sans-serif';
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '600 27px "Public Sans", sans-serif';
     ctx.fillText(
-      `Patronun payının yarısı izin olsa: Haftada ${formatTrNumber(payload.shorterWeekDays, 1)} gün yeterdi.`,
+      `Bu kârın yarısı izin olsa: Haftada ${formatTrNumber(payload.shorterWeekDays, 1)} gün çalışmak yeterdi.`,
       pad,
-      footerY + 56
+      footerY + 56,
+      innerW
     );
 
-    ctx.fillStyle = '#A89F93';
+    ctx.fillStyle = '#A69F95';
     ctx.font = '500 20px "IBM Plex Mono", monospace';
     drawWrappedText(ctx, `Kaynak: ${payload.source}`, pad, footerY + 106, innerW, 28);
   } else {
     // --- X / LANDSCAPE CARD (1200 x 675) ---
-    // Top Masthead Row
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 32px "Oswald", Impact, sans-serif';
-    ctx.fillText('ARTI DEĞER', pad, 84);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 30px "Oswald", Impact, sans-serif';
+    ctx.fillText('ARTI DEĞER', pad, 86);
 
-    ctx.fillStyle = '#F87171';
-    ctx.font = '700 18px "IBM Plex Mono", monospace';
+    ctx.fillStyle = '#D47A72';
+    ctx.font = '600 17px "IBM Plex Mono", monospace';
     ctx.fillText(
-      `${payload.benchmarkLabel.toUpperCase()} · ${payload.profitModeLabel.toUpperCase()}`,
-      pad + 178,
-      82
+      `${payload.benchmarkLabel} · ${payload.profitModeLabel}`,
+      pad + 174,
+      84,
+      innerW - 174
     );
 
-    ctx.strokeStyle = '#3A3430';
+    ctx.strokeStyle = '#34302C';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.moveTo(pad, 106);
-    ctx.lineTo(width - pad, 106);
+    ctx.moveTo(pad, 108);
+    ctx.lineTo(width - pad, 108);
     ctx.stroke();
 
     // Left 60%: Main Headline + 100 TL Bar
     const leftW = 630;
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 66px "Oswald", Impact, sans-serif';
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 62px "Oswald", Impact, sans-serif';
     ctx.fillText('BEN SAAT', pad, 186);
 
-    ctx.fillStyle = '#EF4444';
-    ctx.font = '700 90px "Oswald", Impact, sans-serif';
+    ctx.fillStyle = '#D47A72';
+    ctx.font = '700 86px "Oswald", Impact, sans-serif';
     ctx.fillText(
       `${payload.bossStartTime}’${getTurkishClockAblative(payload.bossStartTime, true)} SONRA`,
       pad,
-      282
+      280,
+      leftW
     );
 
-    ctx.fillStyle = '#F4EFE6';
-    ctx.font = '700 64px "Oswald", Impact, sans-serif';
-    ctx.fillText('PATRONA ÇALIŞIYORUM.', pad, 358);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '700 60px "Oswald", Impact, sans-serif';
+    ctx.fillText('PATRONA ÇALIŞIYORUM.', pad, 354, leftW);
 
     // Split bar
-    const barY = 404;
+    const barY = 402;
     const barH = 54;
-    const wWidth = Math.max(96, Math.round((leftW * payload.laborSharePct) / 100));
+    const wWidth = Math.max(104, Math.round((leftW * payload.laborSharePct) / 100));
     const bWidth = leftW - wWidth;
 
-    ctx.fillStyle = '#F4EFE6';
+    ctx.fillStyle = '#F3EFE7';
     ctx.fillRect(pad, barY, wWidth, barH);
-    ctx.fillStyle = '#CC1414';
+    ctx.fillStyle = '#9E2A2B';
     ctx.fillRect(pad + wWidth, barY, bWidth, barH);
-    ctx.strokeStyle = '#F4EFE6';
+    ctx.strokeStyle = '#383430';
     ctx.lineWidth = 2;
     ctx.strokeRect(pad, barY, leftW, barH);
 
-    ctx.fillStyle = '#0F0D0C';
+    ctx.fillStyle = '#181715';
     ctx.font = '700 22px "Oswald", sans-serif';
     ctx.fillText(`BEN: %${workerPer100}`, pad + 14, barY + 35);
-    ctx.fillStyle = '#F4EFE6';
-    ctx.fillText(`PATRON: %${bossPer100}`, pad + wWidth + 14, barY + 35);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.fillText(`ŞİRKET KÂRI: %${bossPer100}`, pad + wWidth + 14, barY + 35);
 
-    ctx.fillStyle = '#DCD5C9';
-    ctx.font = '600 20px "Public Sans", sans-serif';
+    ctx.fillStyle = '#D6CFC3';
+    ctx.font = '500 19px "Public Sans", sans-serif';
     ctx.fillText(
-      `Patronun payının yarısı izin olsa: Haftada ${formatTrNumber(payload.shorterWeekDays, 1)} gün çalışmak yeterdi.`,
+      `Bu kârın yarısı izin olsa: Haftada ${formatTrNumber(payload.shorterWeekDays, 1)} gün çalışmak yeterdi.`,
       pad,
-      504
+      504,
+      leftW
     );
 
-    // Right 40%: Red Stamp + Mini Waffle Matrix
+    // Right 40%: Matte Oxblood Stamp + Mini Waffle Matrix
     const rightX = pad + leftW + 44;
     const rightW = width - rightX - pad;
 
-    ctx.fillStyle = '#CC1414';
-    ctx.fillRect(rightX, 134, rightW, 146);
+    ctx.fillStyle = '#9E2A2B';
+    ctx.fillRect(rightX, 134, rightW, 144);
 
-    ctx.fillStyle = '#FEE2E2';
-    ctx.font = '600 16px "IBM Plex Mono", monospace';
-    ctx.fillText(`${payload.careerYears} YILLIK ÖMÜRDE`, rightX + 22, 174);
+    ctx.fillStyle = '#F3EFE7';
+    ctx.font = '500 16px "IBM Plex Mono", monospace';
+    ctx.fillText(`${payload.careerYears} YILLIK ÖMÜRDE`, rightX + 22, 174, rightW - 44);
 
-    ctx.fillStyle = '#F4EFE6';
+    ctx.fillStyle = '#F3EFE7';
     ctx.font = '700 44px "Oswald", Impact, sans-serif';
     ctx.fillText(
-      `${formatTrNumber(payload.stolenYears, 1)} YIL PATRONA`,
+      `${formatTrNumber(payload.stolenYears, 1)} YIL KÂRA`,
       rightX + 22,
-      240,
+      238,
       rightW - 44
     );
 
-    ctx.fillStyle = '#C8C0B4';
-    ctx.font = '600 15px "IBM Plex Mono", monospace';
+    ctx.fillStyle = '#C4BEB3';
+    ctx.font = '500 15px "IBM Plex Mono", monospace';
     ctx.fillText(
-      `HER KUTU = 1 YIL (${payload.selfYearBlocks} BEN / ${payload.stolenYearBlocks} PATRON)`,
+      `HER KUTU = 1 YIL (${payload.selfYearBlocks} BEN / ${payload.stolenYearBlocks} KÂR)`,
       rightX,
-      316
+      316,
+      rightW
     );
 
     const cols = 7;
@@ -374,21 +367,21 @@ export function renderSharePosterDataUrl(payload: SharePosterPayload): string {
       const cx = rightX + col * (cellW + gap);
       const cy = 332 + row * (cellH + gap);
       if (cy + cellH > 555) break;
-      ctx.fillStyle = i < payload.selfYearBlocks ? '#F4EFE6' : '#CC1414';
+      ctx.fillStyle = i < payload.selfYearBlocks ? '#F3EFE7' : '#9E2A2B';
       ctx.fillRect(cx, cy, cellW, cellH);
     }
 
     // Bottom source bar
-    ctx.strokeStyle = '#3A3430';
+    ctx.strokeStyle = '#34302C';
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.moveTo(pad, 580);
     ctx.lineTo(width - pad, 580);
     ctx.stroke();
 
-    ctx.fillStyle = '#A89F93';
+    ctx.fillStyle = '#A69F95';
     ctx.font = '500 16px "IBM Plex Mono", monospace';
-    ctx.fillText(`Kaynak: ${payload.source} · ARTI DEĞER 2025`, pad, 616);
+    ctx.fillText(`Kaynak: ${payload.source} · ARTI DEĞER 2025`, pad, 616, innerW);
   }
 
   return canvas.toDataURL('image/png');

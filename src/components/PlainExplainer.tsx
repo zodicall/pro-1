@@ -24,8 +24,8 @@ const BILL_EXAMPLES: BillExample[] = [
     bossTl: 66,
     bossStartTime: '11:44',
     plainStory:
-      'Bir çalışan kasaya net 100 TL yeni değer kazandırdığında, bunun 34 TL’si çalışana (maaş+sigorta), 66 TL’si şirketin kasasına ham kâr olarak gider. 8 saatlik iş gününün ilk 2 saat 44 dakikasında kendi maaşını çıkarır; saat 11:44’ten 17:00’ye kadar patrona çalışır. Vergi ve faiz çıktıktan sonraki Net Kâr bile maaşlardan büyüktür.',
-    source: 'Inditex 2025 Resmi Raporu (5,91 Mr € maaş · 11,27 Mr € ham kâr · 6,22 Mr € net kâr)',
+      'Masraflar çıktıktan sonra bir çalışanın emeğiyle kasaya giren her 100 TL’nin 34 TL’si çalışana (maaş + sigorta), 66 TL’si şirketin ilk kârına ayrılır. 8 saatlik iş gününün ilk 2 saat 44 dakikasında maaşın çıkar; saat 11:44’ten 17:00’ye kadar şirket kârı için çalışırsın. Vergi ve faiz düştükten sonraki Net Kâr bile tüm maaşlardan büyüktür.',
+    source: 'Inditex 2025 Resmi Raporu (5,91 Mr € maaş · 11,27 Mr € ilk kâr · 6,22 Mr € net kâr)',
   },
   {
     id: 'tr-fabrika',
@@ -36,7 +36,7 @@ const BILL_EXAMPLES: BillExample[] = [
     bossTl: 51,
     bossStartTime: '12:56',
     plainStory:
-      'Türkiye’deki 4,9 milyon fabrika işçisi ürettiği her 100 TL’nin 49 TL’sini (maaş+sigorta) alıyor, 51 TL’si patronun kasasına ham kâr olarak kalıyor. Yani öğle yemeği biter bitmez saat 12:56’dan akşam çıkışına kadar sadece şirket kârı için çalışılıyor.',
+      'Türkiye’deki 4,9 milyon fabrika işçisi ürettiği her 100 TL’nin 49 TL’sini (maaş + sigorta) alıyor, 51 TL’si şirketin ilk kârına kalıyor. Yani öğle yemeği biter bitmez saat 12:56’dan akşam çıkışına kadar sadece şirket kârı için çalışılıyor.',
     source: 'TÜİK 2025 Resmi Sanayi İstatistikleri (4,90 milyon çalışan)',
   },
   {
@@ -48,36 +48,36 @@ const BILL_EXAMPLES: BillExample[] = [
     bossTl: 41,
     bossStartTime: '13:42',
     plainStory:
-      'Avrupa’daki bir fabrika işçisi hem Türkiye işçisinin 3 katından fazla maaş alıyor hem de ürettiği her 100 TL’nin 59 TL’sini geri alabiliyor. Türkiye’de işçilik 3 kat ucuz olduğu halde patronun aldığı pay Avrupa’dan 10 TL daha fazla!',
+      'Avrupa’daki bir fabrika işçisi hem Türkiye’deki işçinin 3 katından fazla maaş alıyor hem de ürettiği her 100 TL’nin 59 TL’sini geri alabiliyor. Türkiye’de işçilik 3 kat ucuz olduğu halde şirketin aldığı pay Avrupa’dan 10 TL daha fazla.',
     source: 'Avrupa İstatistik Kurumu (Eurostat SBS 2023–2024)',
   },
 ];
 
 const PLAIN_GLOSSARY = [
   {
-    term: 'Ürettiğin Yeni Değer (Katma Değer)',
+    term: 'Emeğinle Oluşan 100 TL (Katma Değer)',
     meaning:
-      'Dükkânda veya fabrikada ham madde, elektrik ve malzeme parası çıktıktan sonra, senin elinin emeğiyle ortaya çıkan temiz paradır. Bu para sadece iki yere gider: İşçinin maaşına ve şirketin ham kârına.',
+      'Bir dükkanın ya da fabrikanın sattığı maldan kumaş, elektrik, kira ve ham madde parasını düş. Geriye sadece çalışanların emeğiyle yaratılan yeni para kalır. Bu para yalnızca iki yere gider: İşçinin maaşına ve şirketin ilk kârına.',
   },
   {
-    term: 'Ham Kâr (FAVÖK / Brüt İşletme Artığı)',
+    term: 'İlk Kâr (Muhasebe adı: FAVÖK)',
     meaning:
-      'Çalışanların maaşı ve ham madde ödendikten sonra kasada kalan ilk gerçek kârdır. Bu tutarın tamamı patronun kişisel cebi değildir; içinden makine yıpranma payı, banka faizi ve devlet vergisi de ödenir.',
+      'Ham madde ve işçi maaşları ödendikten sonra kasada kalan ilk büyük kârdır. Bunun tamamı patronun cebi değildir; şirket içinden makine yıpranması, banka faizi ve devlet vergisi de öder.',
   },
   {
-    term: 'İşletme Kârı (EBIT)',
+    term: 'Fabrika Kârı (Muhasebe adı: EBIT)',
     meaning:
-      'Ham kârdan sadece makinelerin ve binaların eskime payı (amortisman) düşüldükten sonra kalan kârdır. Fabrikanın gerçekten ne kadar kazandırdığını gösterir.',
+      'İlk kârdan sadece makinelerin ve binaların eskime (yenileme) payı düşüldükten sonra kalan tutardır. İşyerinin kendi işinden gerçekte ne kadar kazandığını gösterir.',
   },
   {
-    term: 'Temiz Kâr (Net Kâr)',
+    term: 'Son Kâr (Muhasebe adı: Net Kâr)',
     meaning:
-      'Şirketin banka faizlerini, devlet vergisini ve varsa ceza/dava paralarını ödedikten sonra en sonda kasada kalan saf kârdır. Yukarıdaki ve aşağıdaki hesaplayıcıda “Temiz Kâr (Net)” moduna geçip bu oranı da tek tıkla görebilirsin.',
+      'Banka faizleri, devlet vergisi ve tüm kesintiler ödendikten sonra en sonda kalan temiz kârdır. Yukarıdaki ve aşağıdaki hesaplayıcıda “Son Kâr (Net)” seçeneğine tıklayıp vergi sonrası tabloyu da kendin görebilirsin.',
   },
   {
-    term: 'İşveren Maliyeti (Maaş + Sigorta)',
+    term: 'Maaş + Sigorta (İşveren Maliyeti)',
     meaning:
-      'Sadece işçinin cebine giren net maaş değil; SGK primi ve gelir vergisi dâhil işverenin bir işçi için ödediği toplam brüt maliyettir. Çalışanın eline geçen net maaş bunun da altındadır.',
+      'Sadece işçinin banka hesabına yatan net maaş değil; SGK primi ve gelir vergisi dâhil işverenin bir çalışan için ödediği toplam tutardır. Çalışanın cebine giren net maaş bunun da altındadır.',
   },
 ];
 
@@ -92,77 +92,75 @@ export function PlainExplainer() {
   return (
     <section
       id="basit-ozet"
-      className="scroll-mt-16 py-12 lg:py-16 bg-[#E9E2D4] border-b-2 border-[#0F0D0C]"
+      className="scroll-mt-16 py-14 lg:py-20 bg-[#EAE5DB] border-b border-[#D4CEC2]"
     >
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-5 mb-8 border-b-2 border-[#0F0D0C]">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 mb-8 border-b border-[#C9C2B5]">
           <div className="max-w-3xl">
-            <p className="text-xs font-mono text-[#CC1414] font-bold mb-1.5">
-              BAŞLAMADAN ÖNCE · 30 SANİYEDE SADE TÜRKÇE
+            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-1.5">
+              Başlamadan önce · 1 dakikada en sade anlatım
             </p>
-            <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#0F0D0C] leading-[0.98]">
-              Ekonomi bilmene gerek yok: 100 TL nasıl bölünüyor?
+            <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#181715] leading-[1.02]">
+              Ekonomi bilmene gerek yok: Çalıştığın gün nasıl bölünüyor?
             </h2>
           </div>
-          <p className="text-sm text-[#3E3A35] max-w-md leading-relaxed">
-            Bilançolardaki karmaşık kelimeleri bir kenara bırak. İşyerinde dönen düzen aslında
-            ilkokul matematiği kadar basit:
+          <p className="text-sm text-[#4F4B45] max-w-md leading-relaxed">
+            Bilanço kelimelerini unut. Bir mağazada ya da fabrikada dönen hesap, aslında bir
+            bakkalın akşam kasa sayması kadar basittir:
           </p>
         </div>
 
-        {/* 3 Plain-Language Step Cards */}
+        {/* 3 Everyday-Language Step Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
-          <div className="bg-[#F4EFE6] border-2 border-[#0F0D0C] p-5">
-            <p className="font-poster text-2xl font-bold text-[#CC1414] mb-1">1. SEN ÜRETİRSİN</p>
-            <p className="text-sm font-bold text-[#0F0D0C] mb-2">
-              Masraflar çıkınca ortada 100 TL kalır
-            </p>
-            <p className="text-sm leading-relaxed text-[#3E3A35]">
-              Bir ayakkabı diktin, araba topladın ya da kasadan satış yaptın. Kumaş, elektrik ve
-              malzeme parası çıktıktan sonra senin emeğinle ortaya temiz <strong>100 TL</strong>{' '}
-              yeni değer çıkar.
-            </p>
-          </div>
-
-          <div className="bg-[#F4EFE6] border-2 border-[#0F0D0C] p-5">
-            <p className="font-poster text-2xl font-bold text-[#CC1414] mb-1">
-              2. PARA İKİYE BÖLÜNÜR
-            </p>
-            <p className="text-sm font-bold text-[#0F0D0C] mb-2">
-              Bir kısmı maaşın, kalanı şirketin ham kârı
-            </p>
-            <p className="text-sm leading-relaxed text-[#3E3A35]">
-              O 100 TL’nin bir kısmı sana <strong>maaş + sigorta</strong> olarak ayrılır. Geri
-              kalanı şirket kasasına <strong>ham kâr (FAVÖK)</strong> diye yazılır; makine yıpranma
-              payı, banka faizi ve kurumlar vergisi daha sonra bu paydan ödenir. Yine de dev
-              şirketlerde vergi sonrası <strong>Temiz Net Kâr</strong> bile devasa kalır.
+          <div className="bg-[#FAF8F3] border border-[#D4CEC2] p-6">
+            <p className="font-mono text-xs font-semibold text-[#9E2A2B] mb-1.5">Adım 01</p>
+            <h3 className="font-poster text-2xl font-bold text-[#181715] mb-2">
+              Önce dükkanın masrafı çıkar
+            </h3>
+            <p className="text-sm leading-relaxed text-[#3F3C37]">
+              Bir pantolon diktin, bir parça ürettin ya da kasada satış yaptın. Kumaş, elektrik,
+              malzeme ve kira parasını düştüğünde geriye sadece senin emeğinle ortaya çıkan{' '}
+              <strong className="text-[#181715]">100 TL</strong> kalır.
             </p>
           </div>
 
-          <div className="bg-[#F4EFE6] border-2 border-[#0F0D0C] p-5">
-            <p className="font-poster text-2xl font-bold text-[#CC1414] mb-1">
-              3. ZAMANIN ÇALINIR
+          <div className="bg-[#FAF8F3] border border-[#D4CEC2] p-6">
+            <p className="font-mono text-xs font-semibold text-[#9E2A2B] mb-1.5">Adım 02</p>
+            <h3 className="font-poster text-2xl font-bold text-[#181715] mb-2">
+              Bu 100 TL ikiye bölünür
+            </h3>
+            <p className="text-sm leading-relaxed text-[#3F3C37]">
+              Bir bölümü senin <strong className="text-[#181715]">maaşın ve sigortan</strong> olur.
+              Kalanı şirkete <strong className="text-[#181715]">ilk kâr</strong> olarak yazılır.
+              Şirket bunun içinden makine yenileme, banka faizi ve vergi de öder — ama dev
+              şirketlerde vergi sonrası <strong className="text-[#181715]">son kâr (Net Kâr)</strong>{' '}
+              bile devasa kalır.
             </p>
-            <p className="text-sm font-bold text-[#0F0D0C] mb-2">
-              Maaşını öğleden önce çıkarırsın
-            </p>
-            <p className="text-sm leading-relaxed text-[#3E3A35]">
-              Örneğin aşağıda seçili olan <strong>Zara (Inditex)</strong> örneğinde 100 TL’nin
-              sadece <strong>34 TL</strong>’sini alıyorsan, 8 saatlik mesainin ilk{' '}
-              <strong>2 saat 44 dakikasında</strong> (11:44’te) kendi maaşını zaten çıkardın.
-              Akşama kadar kalan 5 saat 16 dakika şirketin kârıdır.
+          </div>
+
+          <div className="bg-[#FAF8F3] border border-[#D4CEC2] p-6">
+            <p className="font-mono text-xs font-semibold text-[#9E2A2B] mb-1.5">Adım 03</p>
+            <h3 className="font-poster text-2xl font-bold text-[#181715] mb-2">
+              Saat hesabı buradan çıkar
+            </h3>
+            <p className="text-sm leading-relaxed text-[#3F3C37]">
+              Örneğin aşağıdaki <strong className="text-[#181715]">Zara (Inditex)</strong> örneğinde
+              100 TL’nin <strong className="text-[#181715]">34 TL</strong>’si işçiye gidiyor. 8
+              saatlik mesainin %34’ü <strong className="text-[#181715]">2 saat 44 dakika</strong>{' '}
+              eder: 09:00’da başlayınca saat <strong className="text-[#9E2A2B]">11:44</strong>’te
+              kendi maaşını çoktan çıkardın.
             </p>
           </div>
         </div>
 
         {/* Interactive 100 TL Visual Split Box */}
-        <div className="bg-[#0F0D0C] text-[#F4EFE6] border-2 border-[#0F0D0C] p-5 sm:p-7 mb-6">
+        <div className="bg-[#171615] text-[#F3EFE7] border border-[#302D2A] p-5 sm:p-7 mb-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
             <div>
-              <p className="text-xs font-mono text-[#F87171] font-semibold">
-                CANLI ÖRNEK · ÜRETTİĞİN HER 100 TL’Yİ GÖZÜNLE GÖR
+              <p className="text-xs font-mono text-[#D47A72] font-medium">
+                Canlı örnek · Ürettiğin her 100 TL’yi gözünle gör
               </p>
-              <h3 className="font-poster text-2xl sm:text-3xl font-bold text-[#F4EFE6] mt-0.5">
+              <h3 className="font-poster text-2xl sm:text-3xl font-bold text-[#F3EFE7] mt-0.5">
                 {activeExample.label}: 100 TL nasıl bölünüyor?
               </h3>
             </div>
@@ -181,8 +179,8 @@ export function PlainExplainer() {
                     onClick={() => setSelectedExampleId(item.id)}
                     className={`px-3.5 py-2 text-xs font-semibold border transition-colors whitespace-nowrap ${
                       isActive
-                        ? 'bg-[#CC1414] border-[#CC1414] text-[#F4EFE6]'
-                        : 'bg-[#1A1614] border-[#4A443D] text-[#D6CFC3] hover:border-[#F4EFE6]'
+                        ? 'bg-[#9E2A2B] border-[#9E2A2B] text-[#F3EFE7]'
+                        : 'bg-[#201E1C] border-[#3F3B36] text-[#D2CCC2] hover:border-[#F3EFE7]'
                     }`}
                   >
                     {item.label}
@@ -195,21 +193,21 @@ export function PlainExplainer() {
           {/* 100 TL Split Visual Bar */}
           <div
             data-testid="explainer-100tl-bar"
-            className="w-full h-14 flex border-2 border-[#F4EFE6] overflow-hidden mb-3"
+            className="w-full h-14 flex border border-[#3F3B36] overflow-hidden mb-3"
             role="img"
-            aria-label={`${activeExample.label}: 100 TL'nin ${activeExample.workerTl} TL'si işçiye (maaş ve sigorta), ${activeExample.bossTl} TL'si şirketin ham kârına gider`}
+            aria-label={`${activeExample.label}: 100 TL'nin ${activeExample.workerTl} TL'si işçiye (maaş ve sigorta), ${activeExample.bossTl} TL'si şirketin ilk kârına gider`}
           >
             <div
-              className="h-full bg-[#F4EFE6] text-[#0F0D0C] flex items-center justify-center px-3 font-poster text-lg sm:text-xl font-bold tabular-nums transition-all duration-200 overflow-hidden"
+              className="h-full bg-[#F3EFE7] text-[#181715] flex items-center justify-center px-3 font-poster text-lg sm:text-xl font-bold tabular-nums transition-all duration-200 overflow-hidden"
               style={{ width: `${activeExample.workerTl}%` }}
             >
               <span className="truncate">İŞÇİYE: {activeExample.workerTl} TL</span>
             </div>
             <div
-              className="h-full bg-[#CC1414] text-[#F4EFE6] flex items-center justify-center px-3 font-poster text-lg sm:text-xl font-bold tabular-nums transition-all duration-200 overflow-hidden"
+              className="h-full bg-[#9E2A2B] text-[#F3EFE7] flex items-center justify-center px-3 font-poster text-lg sm:text-xl font-bold tabular-nums transition-all duration-200 overflow-hidden"
               style={{ width: `${activeExample.bossTl}%` }}
             >
-              <span className="truncate">HAM KÂR: {activeExample.bossTl} TL</span>
+              <span className="truncate">ŞİRKET KÂRI: {activeExample.bossTl} TL</span>
             </div>
           </div>
 
@@ -219,55 +217,60 @@ export function PlainExplainer() {
               type="button"
               aria-expanded={showCostTooltip}
               onClick={() => setShowCostTooltip((prev) => !prev)}
-              className="inline-flex items-center gap-1.5 text-xs font-mono text-[#FCA5A5] hover:text-[#F4EFE6] underline underline-offset-2 transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-mono text-[#D47A72] hover:text-[#F3EFE7] underline underline-offset-2 transition-colors"
             >
               <HelpCircle className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>“İşçiye” yazan pay net maaş mı, sigorta dâhil mi?</span>
+              <span>“İşçiye” yazan pay elime geçen net maaş mı, sigorta dâhil mi?</span>
             </button>
             {showCostTooltip && (
-              <p className="mt-2 p-3 bg-[#1A1614] border border-[#3A3430] text-xs text-[#DCD5C9] leading-relaxed">
+              <p className="mt-2 p-3 bg-[#201E1C] border border-[#322E2A] text-xs text-[#D2CCC2] leading-relaxed">
                 Bu tutar işverenin ödediği <strong>toplam brüt personel maliyetidir</strong> (SGK
-                işveren/işçi primi ve gelir vergisi dâhil). Çalışanın eline geçen net maaş kesintiler
-                sonrası bunun da altındadır; yani gerçek net pay daha da küçüktür.
+                primi ve gelir vergisi dâhil). Banka hesabına yatan net maaş kesintiler sonrası
+                bunun da altındadır; yani gerçek net payın daha da küçüktür.
               </p>
             )}
           </div>
 
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-sm text-[#DCD5C9]">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 text-sm text-[#D2CCC2]">
             <p className="leading-relaxed max-w-3xl">{activeExample.plainStory}</p>
-            <p className="text-xs font-mono text-[#A89F93] shrink-0">
+            <p className="text-xs font-mono text-[#969086] shrink-0">
               Kaynak:{' '}
               <a
                 href={getSourceUrl(activeExample.sourceId, activeExample.region)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="underline underline-offset-2 text-[#F4EFE6] hover:text-[#F87171] inline-flex items-center gap-1"
+                className="underline underline-offset-2 text-[#F3EFE7] hover:text-[#D47A72] inline-flex items-center gap-1"
               >
                 <span>{activeExample.source}</span>
                 <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
               </a>
             </p>
           </div>
+
+          {/* Reflective Protest Prompt */}
+          <p className="mt-4 pt-3.5 border-t border-[#2F2C29] text-xs sm:text-sm text-[#D47A72] font-medium">
+            Kendine sor: Akşam eve yorgun döndüğünde, o yorgunluğun kaç saati senin cebine, kaç
+            saati şirketin kasasına yazıldı?
+          </p>
         </div>
 
         {/* Collapsible Plain-Turkish Mini Glossary */}
-        <div className="bg-[#F4EFE6] border-2 border-[#0F0D0C]">
+        <div className="bg-[#FAF8F3] border border-[#D4CEC2]">
           <button
             type="button"
             aria-expanded={glossaryOpen}
             onClick={() => setGlossaryOpen((prev) => !prev)}
-            className="w-full px-5 py-4 flex items-center justify-between gap-4 text-left hover:bg-[#DDD4C3]/60 transition-colors"
+            className="w-full px-5 py-4 flex items-center justify-between gap-4 text-left hover:bg-[#F5F2EB] transition-colors"
           >
             <div>
-              <p className="text-xs font-mono text-[#CC1414] font-bold">
-                KISA SÖZLÜK · 5 KAVRAM
+              <p className="text-xs font-mono text-[#9E2A2B] font-semibold">
+                Kısa sözlük · 5 temel kelime
               </p>
-              <p className="font-poster text-xl font-bold text-[#0F0D0C]">
-                Aşağıda göreceğin “FAVÖK, EBIT, Net Kâr, İşveren Maliyeti” ne demek? Tıkla, 1
-                dakikada öğren
+              <p className="font-poster text-xl font-bold text-[#181715]">
+                Raporda geçen “FAVÖK, EBIT, Net Kâr, İşveren Maliyeti” tam olarak ne demek?
               </p>
             </div>
-            <span className="text-[#0F0D0C] shrink-0" aria-hidden="true">
+            <span className="text-[#181715] shrink-0" aria-hidden="true">
               {glossaryOpen ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
             </span>
           </button>
@@ -275,12 +278,12 @@ export function PlainExplainer() {
           {glossaryOpen && (
             <div
               data-testid="plain-glossary-panel"
-              className="px-5 pb-6 pt-4 border-t-2 border-[#0F0D0C] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+              className="px-5 pb-6 pt-4 border-t border-[#D4CEC2] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
             >
               {PLAIN_GLOSSARY.map((entry) => (
-                <div key={entry.term} className="bg-[#E9E2D4] border border-[#0F0D0C] p-4">
-                  <p className="font-bold text-sm text-[#0F0D0C] mb-1.5">{entry.term}</p>
-                  <p className="text-xs sm:text-sm leading-relaxed text-[#3E3A35]">
+                <div key={entry.term} className="bg-[#F5F2EB] border border-[#DDD7CB] p-4">
+                  <p className="font-bold text-sm text-[#181715] mb-1.5">{entry.term}</p>
+                  <p className="text-xs sm:text-sm leading-relaxed text-[#3F3C37]">
                     {entry.meaning}
                   </p>
                 </div>

@@ -24,80 +24,80 @@ export function MythBusterAndBlackout() {
   return (
     <>
       {/* Section 06: 5 Big Boss Excuses vs. Audited Reality */}
-      <section className="py-14 lg:py-20 border-b-2 border-[#0F0D0C] bg-[#E9E2D4]">
-        <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <section className="py-16 lg:py-22 border-b border-[#D4CEC2] bg-[#EAE5DB]">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
           <div className="max-w-3xl mb-8">
-            <p className="text-xs font-mono text-[#CC1414] font-bold mb-2">
-              06 · HER GÜN DUYDUĞUN 5 BAHANE VE GERÇEK CEVABI
+            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
+              06 · Her Gün Duyduğun 5 Bahane ve Gerçek Cevabı
             </p>
-            <h2 className="font-poster text-4xl sm:text-5xl font-bold text-[#0F0D0C] leading-[0.98] mb-3">
+            <h2 className="font-poster text-3xl sm:text-4xl lg:text-5xl font-bold text-[#181715] leading-[1.06] mb-3">
               Patronların 5 büyük sözü — ve kendi raporlarındaki gerçek
             </h2>
-            <p className="text-sm sm:text-base text-[#3E3A35]">
-              İstediğin bahaneye tıkla, 2025’in resmi rakamlarıyla verilen cevabı oku.
+            <p className="text-sm sm:text-base text-[#3F3C37] leading-relaxed">
+              İstediğin bahaneye tıkla, 2025’in resmi rakamlarıyla verilen cevabı sade bir dille oku.
             </p>
           </div>
 
-          <div className="divide-y-2 divide-[#0F0D0C]/20 border-y-2 border-[#0F0D0C]">
+          <div className="divide-y divide-[#D4CEC2] border-y border-[#C9C2B5]">
             {MYTH_CARDS.map((card) => {
               const isOpen = openMythId === card.id;
               return (
-                <div key={card.id} className="bg-[#F4EFE6]">
+                <div key={card.id} className="bg-[#FAF8F3]">
                   <button
                     type="button"
                     aria-expanded={isOpen}
                     onClick={() => setOpenMythId(isOpen ? '' : card.id)}
-                    className="w-full text-left px-5 sm:px-6 py-5 flex items-start justify-between gap-6 hover:bg-[#E9E2D4] transition-colors"
+                    className="w-full text-left px-5 sm:px-6 py-5 flex items-start justify-between gap-6 hover:bg-[#F1EDE4] transition-colors"
                   >
                     <div className="flex items-start gap-4 sm:gap-6">
-                      <span className="font-poster text-2xl font-bold text-[#CC1414] leading-none pt-0.5 shrink-0 tabular-nums">
+                      <span className="font-poster text-2xl font-bold text-[#9E2A2B] leading-none pt-0.5 shrink-0 tabular-nums">
                         {card.number}
                       </span>
                       <div>
-                        <p className="font-poster text-xl sm:text-2xl font-bold text-[#0F0D0C] leading-snug">
+                        <p className="font-poster text-xl sm:text-2xl font-bold text-[#181715] leading-snug">
                           {card.myth}
                         </p>
-                        <p className="text-xs text-[#4D4842] mt-1">
+                        <p className="text-xs text-[#6E6962] mt-1">
                           Kim söylüyor: {card.whoSaysIt} · Gerçek:{' '}
-                          <span className="font-mono font-bold text-[#CC1414]">
+                          <span className="font-mono font-semibold text-[#9E2A2B]">
                             {card.proofMetric}
                           </span>
                         </p>
                       </div>
                     </div>
-                    <span className="text-[#0F0D0C] pt-1 shrink-0" aria-hidden="true">
+                    <span className="text-[#4F4B45] pt-1 shrink-0" aria-hidden="true">
                       {isOpen ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
                     </span>
                   </button>
 
                   {isOpen && (
-                    <div className="px-5 sm:px-6 pb-6 pt-4 border-t border-[#C9C0B0] bg-[#F4EFE6]">
+                    <div className="px-5 sm:px-6 pb-6 pt-4 border-t border-[#E0DACF] bg-[#FAF8F3]">
                       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:pl-10">
                         <div className="lg:col-span-8">
-                          <h3 className="font-poster text-xl sm:text-2xl font-bold text-[#CC1414] mb-2">
+                          <h3 className="font-poster text-xl sm:text-2xl font-bold text-[#9E2A2B] mb-2">
                             {card.headlineRebuttal}
                           </h3>
-                          <p className="text-sm sm:text-[15px] leading-relaxed text-[#262320] mb-3">
+                          <p className="text-sm sm:text-[15px] leading-relaxed text-[#2C2A27] mb-3">
                             {card.explanation}
                           </p>
-                          <p className="text-xs font-mono text-[#5C564F]">
+                          <p className="text-xs font-mono text-[#6E6962]">
                             Resmi Kaynak:{' '}
                             <a
                               href={getSourceUrl(MYTH_SOURCE_ID_MAP[card.id] ?? 'tuik')}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="underline underline-offset-2 text-[#0F0D0C] hover:text-[#CC1414] inline-flex items-center gap-1"
+                              className="underline underline-offset-2 text-[#181715] hover:text-[#9E2A2B] inline-flex items-center gap-1"
                             >
                               <span>{card.citation}</span>
                               <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
                             </a>
                           </p>
                         </div>
-                        <div className="lg:col-span-4 bg-[#0F0D0C] text-[#F4EFE6] p-5 flex flex-col justify-center">
-                          <p className="font-poster text-3xl sm:text-4xl font-bold text-[#EF4444] tabular-nums mb-1.5">
+                        <div className="lg:col-span-4 bg-[#171615] text-[#F3EFE7] border border-[#302D2A] p-5 flex flex-col justify-center">
+                          <p className="font-poster text-3xl sm:text-4xl font-bold text-[#D47A72] tabular-nums mb-1.5">
                             {card.proofMetric}
                           </p>
-                          <p className="text-xs leading-relaxed text-[#D6CFC3]">
+                          <p className="text-xs leading-relaxed text-[#C4BEB3]">
                             {card.proofLabel}
                           </p>
                         </div>
@@ -114,22 +114,22 @@ export function MythBusterAndBlackout() {
       {/* Section 07: Transparency Blackout Wall */}
       <section
         id="kara-kutu"
-        className="scroll-mt-16 py-14 lg:py-20 border-b-2 border-[#0F0D0C] bg-[#0F0D0C] text-[#F4EFE6]"
+        className="scroll-mt-16 py-16 lg:py-22 border-b border-[#2F2C29] bg-[#171615] text-[#F3EFE7]"
       >
-        <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 pb-6 border-b border-[#3A3430]">
+        <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 pb-6 border-b border-[#302D2A]">
             <div className="max-w-2xl">
-              <p className="text-xs font-mono text-[#F87171] font-bold mb-2">
-                07 · KARA KUTU · BORDROSU GİZLENEN DEVLER
+              <p className="text-xs font-mono text-[#D47A72] font-medium mb-2">
+                07 · Kara Kutu · İşçiye Ödediğini Saklayan Devler
               </p>
-              <h2 className="font-poster text-4xl sm:text-5xl font-bold text-[#F4EFE6] leading-[0.98] mb-3">
+              <h2 className="font-poster text-3xl sm:text-4xl lg:text-5xl font-bold text-[#F3EFE7] leading-[1.06] mb-3">
                 Kârını övünerek açıklayıp, işçiye ne ödediğini saklayan 17 dev
               </h2>
-              <p className="text-sm sm:text-base text-[#D6CFC3] leading-relaxed">
+              <p className="text-sm sm:text-base text-[#C4BEB3] leading-relaxed">
                 Muhasebe kuralları şirketlerin “işçilere toplam kaç para ödedik” bilgisini açıkça
-                yazmasını ister. Buna rağmen aşağıdaki 17 dev şirket, milyarlarca euroluk kârını
+                yazmasını ister. Buna rağmen aşağıdaki 17 büyük şirket, milyarlarca euroluk kârını
                 gururla duyururken toplam işçi maaşını raporlarında gizlemiş veya ulaşılamaz
-                bırakmıştır. Biz tahmin uydurmuyoruz; bu gizliliği belgeleyip teşhir ediyoruz.
+                bırakmıştır. Biz tahmin uydurmuyoruz; bu gizliliği belgeleyip gösteriyoruz.
               </p>
             </div>
 
@@ -152,10 +152,10 @@ export function MythBusterAndBlackout() {
                   type="button"
                   aria-pressed={blackoutRegion === tab.id}
                   onClick={() => setBlackoutRegion(tab.id)}
-                  className={`px-3.5 py-2 text-xs font-bold border-2 transition-colors whitespace-nowrap ${
+                  className={`px-3.5 py-2 text-xs font-semibold border transition-colors whitespace-nowrap ${
                     blackoutRegion === tab.id
-                      ? 'bg-[#CC1414] border-[#CC1414] text-[#F4EFE6]'
-                      : 'bg-[#1A1614] border-[#4A443D] text-[#D6CFC3] hover:border-[#F4EFE6]'
+                      ? 'bg-[#9E2A2B] border-[#9E2A2B] text-[#FAF8F3]'
+                      : 'bg-[#201E1C] border-[#3A3733] text-[#C4BEB3] hover:border-[#F3EFE7] hover:text-[#F3EFE7]'
                   }`}
                 >
                   {tab.label}
@@ -171,66 +171,66 @@ export function MythBusterAndBlackout() {
             {visibleBlackout.map((company) => (
               <div
                 key={company.id}
-                className="bg-[#1A1614] border border-[#3A3430] p-5 flex flex-col justify-between"
+                className="bg-[#201E1C] border border-[#302D2A] p-5 flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-2">
                     <div>
-                      <h3 className="font-poster text-xl font-bold text-[#F4EFE6]">
+                      <h3 className="font-poster text-xl font-bold text-[#F3EFE7]">
                         {company.name}
                       </h3>
-                      <p className="text-xs text-[#A89F93] mt-0.5">
+                      <p className="text-xs text-[#969086] mt-0.5">
                         {company.region === 'TR' ? 'Türkiye' : 'Avrupa'} · {company.sector} ·{' '}
                         {company.employeesLabel}
                       </p>
                     </div>
-                    <EyeOff className="w-4 h-4 text-[#EF4444] shrink-0 mt-1" aria-hidden="true" />
+                    <EyeOff className="w-4 h-4 text-[#D47A72] shrink-0 mt-1" aria-hidden="true" />
                   </div>
 
                   {/* Verified profit vs redacted payroll */}
-                  <div className="my-4 py-3 border-y border-[#3A3430] space-y-1.5 text-xs font-mono tabular-nums">
+                  <div className="my-4 py-3 border-y border-[#302D2A] space-y-1.5 text-xs font-mono tabular-nums">
                     <div className="flex justify-between gap-2">
-                      <span className="text-[#A89F93]">İşçiye Ödenen Toplam:</span>
-                      <span className="text-[#EF4444] font-bold">GİZLENMİŞ / AÇIKLANMADI</span>
+                      <span className="text-[#969086]">İşçiye Ödenen Toplam:</span>
+                      <span className="text-[#D47A72] font-semibold">Açıklanmadı / Gizli</span>
                     </div>
                     {company.ebitdaEurMn !== null && (
                       <div className="flex justify-between gap-2">
-                        <span className="text-[#A89F93]">Açıklanan Ham Kâr (FAVÖK):</span>
-                        <span className="text-[#F4EFE6]">
+                        <span className="text-[#969086]">Açıklanan İlk Kâr (FAVÖK):</span>
+                        <span className="text-[#F3EFE7]">
                           {formatTrNumber(company.ebitdaEurMn, 1)} Mn €
                         </span>
                       </div>
                     )}
                     {company.ebitEurMn !== null && (
                       <div className="flex justify-between gap-2">
-                        <span className="text-[#A89F93]">Açıklanan İş Kârı (EBIT):</span>
-                        <span className="text-[#F4EFE6]">
+                        <span className="text-[#969086]">Açıklanan Fabrika Kârı (EBIT):</span>
+                        <span className="text-[#F3EFE7]">
                           {formatTrNumber(company.ebitEurMn, 1)} Mn €
                         </span>
                       </div>
                     )}
                     {company.netIncomeEurMn !== null && (
                       <div className="flex justify-between gap-2">
-                        <span className="text-[#A89F93]">Açıklanan Net Kâr:</span>
-                        <span className="text-[#F4EFE6]">
+                        <span className="text-[#969086]">Açıklanan Son Kâr (Net):</span>
+                        <span className="text-[#F3EFE7]">
                           {formatTrNumber(company.netIncomeEurMn, 1)} Mn €
                         </span>
                       </div>
                     )}
                   </div>
 
-                  <p className="text-xs leading-relaxed text-[#D6CFC3] mb-3">
+                  <p className="text-xs leading-relaxed text-[#C4BEB3] mb-3">
                     {company.missingNote}
                   </p>
                 </div>
 
-                <p className="text-[11px] font-mono text-[#A89F93]">
+                <p className="text-[11px] font-mono text-[#969086]">
                   Kaynak:{' '}
                   <a
                     href={getSourceUrl(company.id, company.region)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="underline underline-offset-2 text-[#F4EFE6] hover:text-[#F87171] inline-flex items-center gap-1"
+                    className="underline underline-offset-2 text-[#F3EFE7] hover:text-[#D47A72] inline-flex items-center gap-1"
                   >
                     <span>{company.source}</span>
                     <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
@@ -239,6 +239,11 @@ export function MythBusterAndBlackout() {
               </div>
             ))}
           </div>
+
+          <p className="mt-8 pt-5 border-t border-[#302D2A] text-sm text-[#C4BEB3] leading-relaxed">
+            <strong className="text-[#F3EFE7]">Soru:</strong> Bir şirket yatırımcısına kârını kuruşu
+            kuruşuna gösterirken, çalışanına toplam ne ödediğini neden saklar?
+          </p>
         </div>
       </section>
     </>

@@ -75,22 +75,24 @@ export function MacroAtlas() {
   return (
     <section
       id="makro-atlas"
-      className="scroll-mt-16 py-14 lg:py-20 border-b-2 border-[#0F0D0C] bg-[#F4EFE6]"
+      className="scroll-mt-16 py-16 lg:py-22 border-b border-[#D4CEC2] bg-[#F5F2EB]"
     >
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
         {/* Section Header */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 pb-6 border-b-2 border-[#0F0D0C]">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 pb-6 border-b border-[#D4CEC2]">
           <div className="max-w-2xl">
-            <p className="text-xs font-mono text-[#CC1414] font-bold mb-2">
-              03 · TÜRKİYE VE AVRUPA KARŞILAŞTIRMASI (RESMİ DEVLET VERİLERİ)
+            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
+              03 · Türkiye ve Avrupa Karşılaştırması (Resmi Devlet Verileri)
             </p>
-            <h2 className="font-poster text-4xl sm:text-5xl font-bold text-[#0F0D0C] leading-[0.98] mb-3">
+            <h2 className="font-poster text-3xl sm:text-4xl lg:text-5xl font-bold text-[#181715] leading-[1.06] mb-3">
               Üretilen her 100 TL kimin cebine gidiyor?
             </h2>
-            <p className="text-sm sm:text-base text-[#3E3A35] leading-relaxed">
-              Avrupa fabrikalarında üretilen her 100 TL’nin <strong>59 TL’si işçiye</strong> giderken
-              Türkiye fabrikalarında sadece <strong>49 TL’si işçiye</strong> kalıyor. Üstelik
-              Türkiye’deki işçinin maliyeti Avrupa’nın üçte birinden bile ucuz!
+            <p className="text-sm sm:text-base text-[#3F3C37] leading-relaxed">
+              Elektrik, kira ve ham madde çıktıktan sonra ortada kalan her 100 TL ikiye bölünür: bir
+              kısmı <strong>çalışana maaş</strong>, geri kalanı <strong>şirkete kâr</strong> olarak
+              yazılır. Avrupa fabrikalarında bu 100 TL’nin <strong>59 TL’si işçiye</strong> giderken,
+              Türkiye’de sadece <strong>49 TL’si işçiye</strong> kalıyor — üstelik Türkiye’deki işçi
+              maliyeti Avrupa’nın üçte birinden bile düşük.
             </p>
           </div>
 
@@ -98,17 +100,17 @@ export function MacroAtlas() {
           <div
             role="tablist"
             aria-label="Karşılaştırma görünümleri"
-            className="inline-flex border-2 border-[#0F0D0C] bg-[#E9E2D4] self-start lg:self-auto"
+            className="inline-flex border border-[#C9C2B5] bg-[#EAE5DB] self-start lg:self-auto"
           >
             <button
               type="button"
               role="tab"
               aria-selected={activeTab === 'shares'}
               onClick={() => setActiveTab('shares')}
-              className={`px-4 py-2.5 text-xs sm:text-sm font-bold transition-colors whitespace-nowrap ${
+              className={`px-4 py-2.5 text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap ${
                 activeTab === 'shares'
-                  ? 'bg-[#0F0D0C] text-[#F4EFE6]'
-                  : 'text-[#0F0D0C] hover:bg-[#DDD4C3]'
+                  ? 'bg-[#171615] text-[#F3EFE7]'
+                  : 'text-[#3F3C37] hover:bg-[#DDD7CB]'
               }`}
             >
               100 TL Kime Gidiyor?
@@ -118,13 +120,13 @@ export function MacroAtlas() {
               role="tab"
               aria-selected={activeTab === 'paradox'}
               onClick={() => setActiveTab('paradox')}
-              className={`px-4 py-2.5 text-xs sm:text-sm font-bold transition-colors whitespace-nowrap ${
+              className={`px-4 py-2.5 text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap ${
                 activeTab === 'paradox'
-                  ? 'bg-[#0F0D0C] text-[#F4EFE6]'
-                  : 'text-[#0F0D0C] hover:bg-[#DDD4C3]'
+                  ? 'bg-[#171615] text-[#F3EFE7]'
+                  : 'text-[#3F3C37] hover:bg-[#DDD7CB]'
               }`}
             >
-              “Yüksek Maaş Batırır” Yalanı
+              “Yüksek Maaş Batırır” İddiası
             </button>
           </div>
         </div>
@@ -146,10 +148,10 @@ export function MacroAtlas() {
                     type="button"
                     aria-pressed={regionFilter === item.id}
                     onClick={() => setRegionFilter(item.id)}
-                    className={`px-3.5 py-2 text-xs font-bold border-2 transition-colors whitespace-nowrap ${
+                    className={`px-3.5 py-2 text-xs font-semibold border transition-colors whitespace-nowrap ${
                       regionFilter === item.id
-                        ? 'bg-[#CC1414] border-[#CC1414] text-[#F4EFE6]'
-                        : 'bg-[#F4EFE6] border-[#0F0D0C] text-[#0F0D0C] hover:bg-[#E9E2D4]'
+                        ? 'bg-[#9E2A2B] border-[#9E2A2B] text-[#FAF8F3]'
+                        : 'bg-[#FAF8F3] border-[#C9C2B5] text-[#181715] hover:border-[#181715]'
                     }`}
                   >
                     {item.label}
@@ -158,14 +160,14 @@ export function MacroAtlas() {
               </div>
 
               <div className="flex items-center gap-2">
-                <label htmlFor="macro-sort" className="text-xs font-bold text-[#0F0D0C]">
+                <label htmlFor="macro-sort" className="text-xs font-semibold text-[#3F3C37]">
                   Sırala:
                 </label>
                 <select
                   id="macro-sort"
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value as MacroSortKey)}
-                  className="px-3 py-2 text-xs font-semibold bg-[#F4EFE6] border-2 border-[#0F0D0C] text-[#0F0D0C]"
+                  className="px-3 py-2 text-xs font-medium bg-[#FAF8F3] border border-[#C9C2B5] text-[#181715] focus:outline-none focus:border-[#181715]"
                 >
                   <option value="capital-desc">Patronun Payı (En Yüksek Önce)</option>
                   <option value="wage-desc">İşçi Maaşı (En Yüksek Önce)</option>
@@ -178,17 +180,17 @@ export function MacroAtlas() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-8 space-y-2.5">
                 {/* Legend */}
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#4D4842] pb-2 border-b-2 border-[#0F0D0C]">
-                  <span className="font-semibold text-[#0F0D0C]">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#4F4B45] pb-2.5 border-b border-[#D4CEC2]">
+                  <span className="font-medium text-[#181715]">
                     Ayrıntısını görmek için herhangi bir iş koluna tıkla
                   </span>
                   <div className="flex items-center gap-4 font-mono">
                     <span className="inline-flex items-center gap-1.5">
-                      <span className="w-3 h-3 bg-[#0F0D0C] inline-block" aria-hidden="true" />
+                      <span className="w-3 h-3 bg-[#262422] inline-block" aria-hidden="true" />
                       İşçiye Kalan (TL)
                     </span>
                     <span className="inline-flex items-center gap-1.5">
-                      <span className="w-3 h-3 bg-[#CC1414] inline-block" aria-hidden="true" />
+                      <span className="w-3 h-3 bg-[#9E2A2B] inline-block" aria-hidden="true" />
                       Patrona Kalan (TL)
                     </span>
                   </div>
@@ -202,28 +204,28 @@ export function MacroAtlas() {
                       type="button"
                       onClick={() => setSelectedSector(sector)}
                       aria-pressed={isSelected}
-                      className={`w-full text-left p-3.5 border-2 transition-colors ${
+                      className={`w-full text-left p-3.5 border transition-colors ${
                         isSelected
-                          ? 'bg-[#E9E2D4] border-[#0F0D0C]'
-                          : 'bg-[#F4EFE6] border-[#C9C0B0] hover:border-[#0F0D0C]'
+                          ? 'bg-[#EAE5DB] border-[#181715]'
+                          : 'bg-[#FAF8F3] border-[#D4CEC2] hover:border-[#8C8478]'
                       }`}
                     >
                       <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
                         <div className="flex items-baseline gap-2">
-                          <span className="font-mono text-xs font-bold text-[#CC1414]">
-                            {sector.region === 'TR' ? 'TÜRKİYE' : 'AVRUPA'}
+                          <span className="font-mono text-[11px] font-semibold text-[#9E2A2B]">
+                            {sector.region === 'TR' ? 'Türkiye' : 'Avrupa'}
                           </span>
-                          <span className="text-sm font-bold text-[#0F0D0C]">{sector.name}</span>
+                          <span className="text-sm font-semibold text-[#181715]">{sector.name}</span>
                         </div>
                         <div className="flex items-center gap-3 font-mono text-xs tabular-nums">
-                          <span className="text-[#4D4842]">
+                          <span className="text-[#6E6962]">
                             {sector.avgCostTl
                               ? `Aylık ~${formatTrNumber(Math.round((sector.avgCostTl * 1000) / 12))} TL`
                               : sector.avgCostEur
                                 ? `Yıllık ${formatTrNumber(sector.avgCostEur)} €`
                                 : 'Ortalama maliyet açıklanmadı'}
                           </span>
-                          <span className="font-bold text-[#CC1414]">
+                          <span className="font-semibold text-[#9E2A2B]">
                             Patrona {sector.isUpperBound ? 'en az ' : ''}
                             {formatTrNumber(sector.capitalSharePct, 0)} TL
                           </span>
@@ -231,9 +233,9 @@ export function MacroAtlas() {
                       </div>
 
                       {/* 100 TL Split Bar */}
-                      <div className="w-full h-6 flex overflow-hidden border border-[#0F0D0C]">
+                      <div className="w-full h-6 flex overflow-hidden border border-[#C9C2B5]">
                         <div
-                          className="h-full bg-[#0F0D0C] text-[#F4EFE6] text-[11px] font-mono font-semibold flex items-center pl-2 tabular-nums overflow-hidden"
+                          className="h-full bg-[#262422] text-[#F3EFE7] text-[11px] font-mono font-medium flex items-center pl-2 tabular-nums overflow-hidden"
                           style={{ width: `${sector.laborSharePct}%` }}
                         >
                           <span className="truncate">
@@ -242,7 +244,7 @@ export function MacroAtlas() {
                           </span>
                         </div>
                         <div
-                          className="h-full bg-[#CC1414] text-[#F4EFE6] text-[11px] font-mono font-bold flex items-center justify-end pr-2 tabular-nums overflow-hidden"
+                          className="h-full bg-[#9E2A2B] text-[#FAF8F3] text-[11px] font-mono font-semibold flex items-center justify-end pr-2 tabular-nums overflow-hidden"
                           style={{ width: `${sector.capitalSharePct}%` }}
                         >
                           <span className="truncate">
@@ -259,43 +261,45 @@ export function MacroAtlas() {
               {/* Sticky Right Sector Inspector */}
               <aside
                 aria-label="Seçili iş kolu açıklaması"
-                className="lg:col-span-4 lg:sticky lg:top-20 bg-[#0F0D0C] text-[#F4EFE6] border-2 border-[#0F0D0C] p-6"
+                className="lg:col-span-4 lg:sticky lg:top-20 bg-[#171615] text-[#F3EFE7] border border-[#302D2A] p-6"
               >
-                <p className="text-xs font-mono text-[#F87171] font-bold mb-1">
-                  {selectedSector.region === 'TR' ? 'TÜRKİYE · TÜİK 2025' : 'AVRUPA BİRLİĞİ · EUROSTAT'}
+                <p className="text-xs font-mono text-[#D47A72] font-medium mb-1">
+                  {selectedSector.region === 'TR' ? 'Türkiye · TÜİK 2025' : 'Avrupa Birliği · Eurostat'}
                 </p>
-                <h3 className="font-poster text-2xl font-bold text-[#F4EFE6] mb-4">
+                <h3 className="font-poster text-2xl font-bold text-[#F3EFE7] mb-4">
                   {selectedSector.name}
                 </h3>
 
-                {/* Plain 100 TL highlight box */}
-                <div className="bg-[#CC1414] text-[#F4EFE6] p-4 mb-5">
-                  <p className="text-[11px] font-mono text-[#FEE2E2] mb-1">
-                    BU İŞ KOLUNDA HER 100 TL’NİN DAĞILIMI
+                {/* Calm Matte 100 TL Highlight Box */}
+                <div className="bg-[#201E1C] border border-[#302D2A] p-4 mb-5">
+                  <p className="text-[11px] font-mono text-[#969086] mb-1.5">
+                    Bu iş kolunda üretilen her 100 TL’nin bölüşümü
                   </p>
-                  <p className="font-poster text-2xl font-bold tabular-nums">
+                  <p className="font-poster text-xl sm:text-2xl font-bold tabular-nums text-[#F3EFE7]">
                     İşçiye {selectedSector.isUpperBound ? 'en fazla ' : ''}
-                    {formatTrNumber(selectedSector.laborSharePct, 1)} TL · Patrona{' '}
-                    {selectedSector.isUpperBound ? 'en az ' : ''}
-                    {formatTrNumber(selectedSector.capitalSharePct, 1)} TL
+                    {formatTrNumber(selectedSector.laborSharePct, 1)} TL
+                    <span className="block text-[#D47A72] mt-0.5">
+                      Patrona {selectedSector.isUpperBound ? 'en az ' : ''}
+                      {formatTrNumber(selectedSector.capitalSharePct, 1)} TL
+                    </span>
                   </p>
                 </div>
 
-                <dl className="divide-y divide-[#2E2926] text-sm mb-5">
+                <dl className="divide-y divide-[#2B2825] text-sm mb-5">
                   <div className="py-2.5 flex justify-between gap-4">
-                    <dt className="text-[#C8C0B4]">İşçi 1 TL alırken patrona kalan</dt>
-                    <dd className="font-mono font-bold text-[#EF4444] tabular-nums">
+                    <dt className="text-[#C4BEB3]">İşçi 1 TL alırken patrona kalan</dt>
+                    <dd className="font-mono font-semibold text-[#D47A72] tabular-nums">
                       {selectedSector.isUpperBound ? 'en az ' : ''}
                       {formatTrNumber(selectedBossPer1Tl, 2)} TL
                     </dd>
                   </div>
                   <div className="py-2.5 flex justify-between gap-4">
-                    <dt className="text-[#C8C0B4]">1 işçinin ortalama maliyeti</dt>
-                    <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums text-right">
+                    <dt className="text-[#C4BEB3]">1 işçinin ortalama brüt maliyeti</dt>
+                    <dd className="font-mono font-medium text-[#F3EFE7] tabular-nums text-right">
                       {selectedSector.avgCostTl ? (
                         <>
                           {formatTrNumber(Math.round((selectedSector.avgCostTl * 1000) / 12))} TL/ay
-                          <span className="block text-xs text-[#A89F93]">
+                          <span className="block text-xs text-[#969086]">
                             (Yıllık {formatTrNumber(selectedSector.avgCostEur ?? 0)} €)
                           </span>
                         </>
@@ -308,42 +312,42 @@ export function MacroAtlas() {
                   </div>
                   {selectedSector.employees && (
                     <div className="py-2.5 flex justify-between gap-4">
-                      <dt className="text-[#C8C0B4]">Toplam çalışan sayısı</dt>
-                      <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums">
+                      <dt className="text-[#C4BEB3]">Toplam çalışan sayısı</dt>
+                      <dd className="font-mono font-medium text-[#F3EFE7] tabular-nums">
                         {formatTrNumber(selectedSector.employees)} kişi
                       </dd>
                     </div>
                   )}
                   {selectedSector.gosTlBn && (
                     <div className="py-2.5 flex justify-between gap-4">
-                      <dt className="text-[#C8C0B4]">Patronların toplam ham kârı</dt>
-                      <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums">
+                      <dt className="text-[#C4BEB3]">Patronların toplam ilk kârı</dt>
+                      <dd className="font-mono font-medium text-[#F3EFE7] tabular-nums">
                         {formatTrNumber(selectedSector.gosTlBn, 1)} Milyar TL
                       </dd>
                     </div>
                   )}
                   {selectedSector.gosEurBn && !selectedSector.gosTlBn && (
                     <div className="py-2.5 flex justify-between gap-4">
-                      <dt className="text-[#C8C0B4]">Patronların toplam ham kârı</dt>
-                      <dd className="font-mono font-semibold text-[#F4EFE6] tabular-nums">
+                      <dt className="text-[#C4BEB3]">Patronların toplam ilk kârı</dt>
+                      <dd className="font-mono font-medium text-[#F3EFE7] tabular-nums">
                         {formatTrNumber(selectedSector.gosEurBn, 1)} Milyar €
                       </dd>
                     </div>
                   )}
                 </dl>
 
-                <div className="pt-4 border-t border-[#2E2926]">
-                  <p className="text-xs font-bold text-[#F87171] mb-1.5">Bu Ne Anlama Geliyor?</p>
-                  <p className="text-sm leading-relaxed text-[#DCD5C9] mb-3">
+                <div className="pt-4 border-t border-[#2B2825]">
+                  <p className="text-xs font-semibold text-[#D47A72] mb-1.5">Bu ne anlama geliyor?</p>
+                  <p className="text-sm leading-relaxed text-[#D2CCC2] mb-3">
                     {selectedSector.propagandaNote}
                   </p>
-                  <p className="text-[11px] font-mono text-[#A89F93]">
+                  <p className="text-[11px] font-mono text-[#969086]">
                     Kaynak:{' '}
                     <a
                       href={getSourceUrl(selectedSector.id, selectedSector.region)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="underline underline-offset-2 text-[#F4EFE6] hover:text-[#F87171] inline-flex items-center gap-1"
+                      className="underline underline-offset-2 text-[#F3EFE7] hover:text-[#D47A72] inline-flex items-center gap-1"
                     >
                       <span>
                         {selectedSector.source} ({selectedSector.refYear})
@@ -358,25 +362,25 @@ export function MacroAtlas() {
         ) : (
           /* Tab 2: High-Wage Myth Buster Chart in Plain Language */
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-8 bg-[#E9E2D4] border-2 border-[#0F0D0C] p-4 sm:p-6">
+            <div className="lg:col-span-8 bg-[#FAF8F3] border border-[#D4CEC2] p-4 sm:p-6">
               <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
                 <div>
-                  <h3 className="font-poster text-2xl font-bold text-[#0F0D0C]">
-                    ÇOK MAAŞ VEREN ŞİRKETLER BATIYOR MU? GRAFİĞE BAK!
+                  <h3 className="font-poster text-2xl font-bold text-[#181715]">
+                    Yüksek maaş veren şirketler gerçekten batıyor mu?
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#3E3A35] mt-1">
-                    Sağa gittikçe işçinin maaşı artıyor; aşağı indikçe patronun aldığı kâr payı
-                    büyüyor. Noktalara tıkla: <strong>En yüksek maaş verenler (Tüpraş, BMW, İlaç)</strong>{' '}
-                    en çok kâr toplayan kırmızı alt bölgede!
+                  <p className="text-xs sm:text-sm text-[#3F3C37] mt-1 leading-relaxed">
+                    Sağa gittikçe işçiye ödenen maaş artıyor; aşağı indikçe patronun aldığı kâr payı
+                    büyüyor. Noktalara tıkla: <strong>En yüksek maaş ödeyen yerler (Tüpraş, BMW, İlaç)</strong>{' '}
+                    en çok kâr toplayan alt bölgede duruyor.
                   </p>
                 </div>
-                <div className="flex items-center gap-4 text-xs font-mono text-[#0F0D0C]">
+                <div className="flex items-center gap-4 text-xs font-mono text-[#181715]">
                   <span className="inline-flex items-center gap-1.5">
-                    <span className="w-3 h-3 rounded-full bg-[#CC1414] inline-block" aria-hidden="true" />
+                    <span className="w-3 h-3 rounded-full bg-[#9E2A2B] inline-block" aria-hidden="true" />
                     Türkiye
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <span className="w-3 h-3 rounded-full bg-[#0F0D0C] inline-block" aria-hidden="true" />
+                    <span className="w-3 h-3 rounded-full bg-[#262422] inline-block" aria-hidden="true" />
                     Avrupa
                   </span>
                 </div>
@@ -395,16 +399,16 @@ export function MacroAtlas() {
                     y={mapY(1.0)}
                     width={svgW - padR - mapX(50000)}
                     height={svgH - padB - mapY(1.0)}
-                    fill="#CC1414"
-                    fillOpacity="0.1"
+                    fill="#9E2A2B"
+                    fillOpacity="0.08"
                   />
                   <text
                     x={svgW - padR - 8}
                     y={svgH - padB - 10}
                     textAnchor="end"
-                    className="fill-[#A00F0F] text-[10px] font-mono font-bold"
+                    className="fill-[#7D2021] text-[10px] font-mono font-semibold"
                   >
-                    HEM YÜKSEK MAAŞ HEM DEV PATRON KÂRI
+                    Hem yüksek maaş hem büyük patron kârı
                   </text>
 
                   {/* Horizontal parity line at 1.0x */}
@@ -413,7 +417,7 @@ export function MacroAtlas() {
                     x2={svgW - padR}
                     y1={mapY(1.0)}
                     y2={mapY(1.0)}
-                    stroke="#CC1414"
+                    stroke="#9E2A2B"
                     strokeDasharray="4 4"
                     strokeWidth="1.5"
                   />
@@ -421,9 +425,9 @@ export function MacroAtlas() {
                     x={svgW - padR - 6}
                     y={mapY(1.0) - 7}
                     textAnchor="end"
-                    className="fill-[#CC1414] text-[10px] font-mono font-bold"
+                    className="fill-[#9E2A2B] text-[10px] font-mono font-semibold"
                   >
-                    BU ÇİZGİNİN ALTI: PATRON İŞÇİDEN FAZLA ALIYOR
+                    Bu çizginin altı: Patron işçiden fazla alıyor
                   </text>
 
                   {/* Y-axis gridlines & labels */}
@@ -434,14 +438,14 @@ export function MacroAtlas() {
                         x2={svgW - padR}
                         y1={mapY(tick)}
                         y2={mapY(tick)}
-                        stroke="#C9C0B0"
+                        stroke="#DDD7CB"
                         strokeWidth="1"
                       />
                       <text
                         x={padL - 8}
                         y={mapY(tick) + 4}
                         textAnchor="end"
-                        className="fill-[#4D4842] text-[11px] font-mono"
+                        className="fill-[#6E6962] text-[11px] font-mono"
                       >
                         {formatTrNumber(tick, 1)}x
                       </text>
@@ -456,14 +460,14 @@ export function MacroAtlas() {
                         x2={mapX(tick)}
                         y1={padT}
                         y2={svgH - padB}
-                        stroke="#C9C0B0"
+                        stroke="#DDD7CB"
                         strokeWidth="1"
                       />
                       <text
                         x={mapX(tick)}
                         y={svgH - padB + 18}
                         textAnchor="middle"
-                        className="fill-[#4D4842] text-[11px] font-mono"
+                        className="fill-[#6E6962] text-[11px] font-mono"
                       >
                         {tick === 0 ? '0 €' : `${tick / 1000} Bin €`}
                       </text>
@@ -474,7 +478,7 @@ export function MacroAtlas() {
                     x={(padL + svgW - padR) / 2}
                     y={svgH - 8}
                     textAnchor="middle"
-                    className="fill-[#0F0D0C] text-[11px] font-sans font-bold"
+                    className="fill-[#3F3C37] text-[11px] font-sans font-semibold"
                   >
                     1 İşçinin Yıllık Maliyeti (Euro) — Sağa Gittikçe Maaş Artar →
                   </text>
@@ -484,7 +488,7 @@ export function MacroAtlas() {
                     const cx = mapX(point.costEur);
                     const cy = mapY(point.ratio);
                     const isSelected = selectedPoint.id === point.id;
-                    const fillColor = point.region === 'TR' ? '#CC1414' : '#0F0D0C';
+                    const fillColor = point.region === 'TR' ? '#9E2A2B' : '#262422';
                     const showLabel =
                       isSelected ||
                       ['co-tupras', 'co-bmw', 'co-inditex', 'eu-c21', 'tr-14', 'tr-47', 'co-bayer', 'tr-20'].includes(
@@ -511,8 +515,8 @@ export function MacroAtlas() {
                             cy={cy}
                             r={13}
                             fill="none"
-                            stroke="#CC1414"
-                            strokeWidth="2"
+                            stroke="#9E2A2B"
+                            strokeWidth="1.75"
                           />
                         )}
                         <circle
@@ -520,7 +524,7 @@ export function MacroAtlas() {
                           cy={cy}
                           r={isSelected ? 7.5 : 5.5}
                           fill={fillColor}
-                          stroke="#F4EFE6"
+                          stroke="#FAF8F3"
                           strokeWidth="1.5"
                         />
                         {showLabel && (
@@ -529,7 +533,7 @@ export function MacroAtlas() {
                             y={cy + 4}
                             textAnchor={cx > svgW - 130 ? 'end' : 'start'}
                             className={`text-[11px] font-sans ${
-                              isSelected ? 'fill-[#CC1414] font-bold' : 'fill-[#0F0D0C] font-semibold'
+                              isSelected ? 'fill-[#9E2A2B] font-bold' : 'fill-[#181715] font-medium'
                             }`}
                           >
                             {point.label}
@@ -543,46 +547,46 @@ export function MacroAtlas() {
             </div>
 
             {/* Selected Scatter Point Detail Panel */}
-            <aside className="lg:col-span-4 bg-[#0F0D0C] text-[#F4EFE6] p-6 border-2 border-[#0F0D0C]">
-              <p className="text-xs font-mono text-[#F87171] font-bold mb-1">
-                {selectedPoint.region === 'TR' ? 'TÜRKİYE' : 'AVRUPA'} · {selectedPoint.kind}
+            <aside className="lg:col-span-4 bg-[#171615] text-[#F3EFE7] p-6 border border-[#302D2A]">
+              <p className="text-xs font-mono text-[#D47A72] font-medium mb-1">
+                {selectedPoint.region === 'TR' ? 'Türkiye' : 'Avrupa'} · {selectedPoint.kind}
               </p>
-              <h3 className="font-poster text-2xl font-bold text-[#F4EFE6] mb-4">
+              <h3 className="font-poster text-2xl font-bold text-[#F3EFE7] mb-4">
                 {selectedPoint.label}
               </h3>
 
-              <div className="grid grid-cols-2 gap-4 py-4 border-y border-[#3A3430] mb-4">
+              <div className="grid grid-cols-2 gap-4 py-4 border-y border-[#302D2A] mb-4">
                 <div>
-                  <p className="text-xs text-[#C8C0B4]">1 İşçiye Yıllık Maliyet</p>
-                  <p className="font-mono text-xl font-bold text-[#F4EFE6] tabular-nums mt-1">
+                  <p className="text-xs text-[#C4BEB3]">1 İşçiye Yıllık Maliyet</p>
+                  <p className="font-mono text-xl font-bold text-[#F3EFE7] tabular-nums mt-1">
                     {formatTrNumber(selectedPoint.costEur)} €
                   </p>
                 </div>
                 <div>
-                  <p className="text-xs text-[#C8C0B4]">1 TL Maaşa Patron Kârı</p>
-                  <p className="font-mono text-xl font-bold text-[#EF4444] tabular-nums mt-1">
+                  <p className="text-xs text-[#C4BEB3]">1 TL Maaşa Patron Kârı</p>
+                  <p className="font-mono text-xl font-bold text-[#D47A72] tabular-nums mt-1">
                     {formatTrNumber(1 / selectedPoint.ratio, 2)} TL
                   </p>
                 </div>
               </div>
 
-              <p className="text-sm leading-relaxed text-[#DCD5C9] mb-4">{selectedPoint.note}</p>
+              <p className="text-sm leading-relaxed text-[#D2CCC2] mb-4">{selectedPoint.note}</p>
 
-              <p className="text-xs font-mono text-[#A89F93] pt-3 border-t border-[#3A3430]">
+              <p className="text-xs font-mono text-[#969086] pt-3 border-t border-[#302D2A]">
                 Kaynak:{' '}
                 <a
                   href={getSourceUrl(selectedPoint.id, selectedPoint.region)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="underline underline-offset-2 text-[#F4EFE6] hover:text-[#F87171] inline-flex items-center gap-1"
+                  className="underline underline-offset-2 text-[#F3EFE7] hover:text-[#D47A72] inline-flex items-center gap-1"
                 >
                   <span>{selectedPoint.source}</span>
                   <ExternalLink className="w-3 h-3 shrink-0" aria-hidden="true" />
                 </a>
               </p>
 
-              <div className="mt-5 pt-4 border-t border-[#3A3430]">
-                <p className="text-xs text-[#C8C0B4] mb-2">Hızlı Karşılaştır:</p>
+              <div className="mt-5 pt-4 border-t border-[#302D2A]">
+                <p className="text-xs text-[#C4BEB3] mb-2">Hızlı Karşılaştır:</p>
                 <div className="flex flex-wrap gap-1.5">
                   {['co-tupras', 'co-bmw', 'eu-c21', 'co-inditex', 'tr-47', 'tr-14'].map((pid) => {
                     const pt = SCATTER_POINTS.find((x) => x.id === pid);
@@ -594,8 +598,8 @@ export function MacroAtlas() {
                         onClick={() => setSelectedPoint(pt)}
                         className={`px-2.5 py-1 text-xs font-mono border transition-colors ${
                           selectedPoint.id === pid
-                            ? 'bg-[#CC1414] border-[#CC1414] text-[#F4EFE6]'
-                            : 'border-[#4A443D] text-[#D6CFC3] hover:border-[#F4EFE6]'
+                            ? 'bg-[#9E2A2B] border-[#9E2A2B] text-[#FAF8F3]'
+                            : 'border-[#3E3A36] text-[#C4BEB3] hover:border-[#F3EFE7] hover:text-[#F3EFE7]'
                         }`}
                       >
                         {pt.label}
@@ -607,6 +611,12 @@ export function MacroAtlas() {
             </aside>
           </div>
         )}
+
+        {/* Quiet Reflective Prompt */}
+        <p className="mt-8 pt-5 border-t border-[#D4CEC2] text-sm text-[#4F4B45] leading-relaxed">
+          <strong className="text-[#181715]">Düşün:</strong> Aynı işi Avrupa’nın üçte biri maliyetle
+          yapıyorsan, aradaki fark neden senin yaşamına değil de kâr tablolarına yazılıyor?
+        </p>
       </div>
     </section>
   );
