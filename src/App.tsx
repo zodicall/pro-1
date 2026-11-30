@@ -8,12 +8,13 @@ import { WorkdayCalculator } from './components/WorkdayCalculator';
 import { MacroAtlas } from './components/MacroAtlas';
 import { CorporateDossier } from './components/CorporateDossier';
 import { FinanceDrainSection } from './components/FinanceDrainSection';
-import { MythBusterAndBlackout } from './components/MythBusterAndBlackout';
+import { MythBusterAndBlackout, type BlackBoxTabId } from './components/MythBusterAndBlackout';
 import { ProtestActionSection } from './components/ProtestActionSection';
 import { MethodologyFooter } from './components/MethodologyFooter';
 
 export default function App() {
   const [selectedBenchmarkId, setSelectedBenchmarkId] = useState<string>('inditex');
+  const [karaKutuTab, setKaraKutuTab] = useState<BlackBoxTabId>('blackout');
   const [scrollProgress, setScrollProgress] = useState<number>(0);
 
   useEffect(() => {
@@ -58,7 +59,10 @@ export default function App() {
 
         <MacroAtlas />
 
-        <CorporateDossier onSendToCalculator={setSelectedBenchmarkId} />
+        <CorporateDossier
+          onSendToCalculator={setSelectedBenchmarkId}
+          onOpenProfitReality={() => setKaraKutuTab('reality')}
+        />
 
         <PosterBanner
           variant="ink"
@@ -70,7 +74,10 @@ export default function App() {
 
         <FinanceDrainSection />
 
-        <MythBusterAndBlackout />
+        <MythBusterAndBlackout
+          activeBlackBoxTab={karaKutuTab}
+          onChangeBlackBoxTab={setKaraKutuTab}
+        />
 
         <ProtestActionSection />
       </main>

@@ -10,6 +10,7 @@ import {
 
 interface CorporateDossierProps {
   onSendToCalculator: (companyId: string) => void;
+  onOpenProfitReality?: () => void;
 }
 
 const CALCULATOR_SUPPORTED_IDS = new Set([
@@ -51,7 +52,10 @@ function formatPlainBossRatio(
   return `1 ${unit} → ${formatTrNumber(bossPerUnit, 2)} ${unit}`;
 }
 
-export function CorporateDossier({ onSendToCalculator }: CorporateDossierProps) {
+export function CorporateDossier({
+  onSendToCalculator,
+  onOpenProfitReality,
+}: CorporateDossierProps) {
   const [region, setRegion] = useState<'ALL' | RegionCode>('ALL');
   const [sectorFilter, setSectorFilter] = useState<string>('ALL');
   const [searchQuery, setSearchQuery] = useState('');
@@ -658,6 +662,23 @@ export function CorporateDossier({ onSendToCalculator }: CorporateDossierProps) 
                 </div>
               );
             })}
+          </div>
+        )}
+
+        {onOpenProfitReality && (
+          <div className="mt-6 pt-5 border-t border-[#C9C2B5] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p className="text-xs sm:text-sm text-[#3F3C37] leading-relaxed">
+              <strong className="text-[#181715]">Peki bu 13 şirketin net kârı gerçek kâr mı?</strong>{' '}
+              Gerçek işletme nakdi, fiilen ödenen vergi, CEO/üst yönetim payı ve holding sızıntısını
+              tek tabloda incele.
+            </p>
+            <a
+              href="#kara-kutu"
+              onClick={onOpenProfitReality}
+              className="text-xs font-semibold text-[#9E2A2B] hover:text-[#181715] underline underline-offset-4 whitespace-nowrap shrink-0"
+            >
+              Bölüm 07 · Net Kâr Gerçek Kâr mı? Analizini Aç →
+            </a>
           </div>
         )}
       </div>

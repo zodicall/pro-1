@@ -36,8 +36,9 @@ export function MethodologyFooter() {
                   <strong className="text-[#181715]">1. Sadece Resmi Kayıtlar Kullanıldı:</strong>{' '}
                   Bu sitedeki tek bir sayı bile tahmini değildir. Tüm veriler Avrupa İstatistik
                   Kurumu (Eurostat), Fransa İstatistik Kurumu (INSEE), Türkiye İstatistik Kurumu
-                  (TÜİK 2025), Merkez Bankası (TCMB 2025), İSO 500 2025 ve şirketlerin devlete
-                  verdiği resmi 2025 gelir tablolarından (KAP / IFRS) alınmıştır.
+                  (TÜİK 2025), Merkez Bankası (TCMB 2025), İSO 500 2025, GİB, KGK, OECD, EU Tax
+                  Observatory, PCAOB, FRC, ESMA ve 13 dev şirketin bağımsız denetimden geçmiş 2025
+                  KAP / IFRS / URD mali tablolarından alınmıştır.
                 </p>
                 <p>
                   <strong className="text-[#181715]">2. Enflasyon ve Kur Hesabı:</strong> Türkiye
@@ -95,18 +96,26 @@ export function MethodologyFooter() {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-4">
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="/assets/aistudio/2025_Mali_Y_l__13_Dev__irket_B_t_nle_ik_Finansal_Analiz_Raporu_d5cd5a4f.pdf"
+              download="2025-13-Dev-Sirket-Butunlesik-Finansal-Analiz-Raporu.pdf"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold border border-[#9E2A2B] text-[#9E2A2B] hover:bg-[#9E2A2B] hover:text-[#FAF8F3] transition-colors whitespace-nowrap shrink-0"
+            >
+              <FileText className="w-3.5 h-3.5" aria-hidden="true" />
+              13 Dev Bütünleşik Rapor (PDF)
+            </a>
             <a
               href="/assets/aistudio/AB-TR-Personel-Maliyeti-Karlilik-Analizi-2025_fd2d626f.txt"
               download="AB-TR-Personel-Maliyeti-Karlilik-Analizi-2025.txt"
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold border border-[#181715] text-[#181715] hover:bg-[#171615] hover:text-[#F3EFE7] transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold border border-[#181715] text-[#181715] hover:bg-[#171615] hover:text-[#F3EFE7] transition-colors whitespace-nowrap shrink-0"
             >
               <FileText className="w-3.5 h-3.5" aria-hidden="true" />
-              Tüm Ham Raporu İndir (.txt)
+              Ham Makro Rapor (.txt)
             </a>
             <a
               href="#ust"
-              className="text-xs font-semibold text-[#4F4B45] hover:text-[#9E2A2B] underline underline-offset-4 whitespace-nowrap"
+              className="text-xs font-semibold text-[#4F4B45] hover:text-[#9E2A2B] underline underline-offset-4 whitespace-nowrap shrink-0"
             >
               Başa Dön
             </a>
