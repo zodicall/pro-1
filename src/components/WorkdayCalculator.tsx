@@ -227,22 +227,22 @@ export function WorkdayCalculator({
   return (
     <section
       id="hesaplayici"
-      className="scroll-mt-16 py-14 lg:py-20 border-b border-[#D4CEC2] bg-[#EAE5DB]"
+      className="scroll-mt-14 py-10 lg:py-14 border-b border-[#D4CEC2] bg-[#EAE5DB]"
     >
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
         {/* Section Header */}
-        <div className="max-w-3xl mb-10">
-          <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
-            02 · Ömür faturası hesaplayıcısı
-          </p>
-          <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#181715] leading-[1.02] mb-3">
-            Bir ömürde şirketin kârına kaç yılını veriyorsun?
-          </h2>
-          <p className="text-base text-[#3F3C37] leading-relaxed">
-            Günde birkaç saat gözüne küçük görünebilir. Bunu {careerYears} yıllık çalışma hayatına
-            çarptığında aşağıda göreceğin <strong>her koyu kırmızı kutu</strong>, bir daha asla geri
-            alamayacağın <strong>tam 1 yılın</strong> demek. İstersen{' '}
-            <strong>Son Kâr (Net Kâr)</strong> seçeneğine geçip vergi sonrası tabloyu da gör.
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-3 pb-5 mb-6 border-b border-[#D4CEC2]">
+          <div>
+            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-1">
+              02 · KENDİ ÖMÜR FATURAN · İNDİR VE PAYLAŞ
+            </p>
+            <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#181715] leading-[0.98]">
+              Bir ömürde kaç yılını şirkete veriyorsun?
+            </h2>
+          </div>
+          <p className="text-sm text-[#3F3C37] max-w-md">
+            Her <strong className="text-[#9E2A2B]">kırmızı kutu</strong>, {careerYears} yıllık
+            hayatında şirketin kârına giden <strong>tam 1 yılın</strong>. Kartını indir, paylaş.
           </p>
         </div>
 

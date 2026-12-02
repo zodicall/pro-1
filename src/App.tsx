@@ -1,20 +1,18 @@
 import { useEffect, useState } from 'react';
+import type { ProfitRealityLens } from './data/blackBoxRealityData';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
-import { PlainExplainer } from './components/PlainExplainer';
-import { ConfrontationQuiz } from './components/ConfrontationQuiz';
-import { PosterBanner } from './components/PosterBanner';
+import { ShockReelSection } from './components/ShockReelSection';
 import { WorkdayCalculator } from './components/WorkdayCalculator';
-import { MacroAtlas } from './components/MacroAtlas';
-import { CorporateDossier } from './components/CorporateDossier';
-import { FinanceDrainSection } from './components/FinanceDrainSection';
-import { MythBusterAndBlackout, type BlackBoxTabId } from './components/MythBusterAndBlackout';
+import { EvidenceHub, type EvidenceTabId } from './components/EvidenceHub';
 import { ProtestActionSection } from './components/ProtestActionSection';
 import { MethodologyFooter } from './components/MethodologyFooter';
 
 export default function App() {
   const [selectedBenchmarkId, setSelectedBenchmarkId] = useState<string>('inditex');
-  const [karaKutuTab, setKaraKutuTab] = useState<BlackBoxTabId>('blackout');
+  const [evidenceTab, setEvidenceTab] = useState<EvidenceTabId>('companies');
+  const [realityLens, setRealityLens] = useState<ProfitRealityLens>('all');
+  const [macroView, setMacroView] = useState<'sectors' | 'finance'>('sectors');
   const [scrollProgress, setScrollProgress] = useState<number>(0);
 
   useEffect(() => {
@@ -33,53 +31,50 @@ export default function App() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const handleJumpToEvidence = (opts: {
+    tab: EvidenceTabId;
+    realityLens?: ProfitRealityLens;
+    macroView?: 'sectors' | 'finance';
+  }) => {
+    setEvidenceTab(opts.tab);
+    if (opts.realityLens) setRealityLens(opts.realityLens);
+    if (opts.macroView) setMacroView(opts.macroView);
+    const hub = document.getElementById('kanit-arsivi');
+    if (hub) {
+      hub.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   return (
     <div className="min-h-screen bg-[#F5F2EB] text-[#181715]">
       <Header scrollProgress={scrollProgress} />
 
       <main>
+        {/* Beat 01: Opening Shock & Live Boss Clock (Dark) */}
         <HeroSection onSelectPresetForCalculator={setSelectedBenchmarkId} />
 
-        <PlainExplainer />
+        {/* Beat 02: 6 High-Contrast Outrage Poster Cards + 100 TL Bar (Paper) */}
+        <ShockReelSection onJumpToEvidence={handleJumpToEvidence} />
 
-        <ConfrontationQuiz />
-
+        {/* Beat 03: Personal Lifetime Bill & PNG Poster Generator (Warm Paper) */}
         <WorkdayCalculator
           selectedBenchmarkId={selectedBenchmarkId}
           onChangeBenchmarkId={setSelectedBenchmarkId}
         />
 
-        <PosterBanner
-          variant="crimson"
-          kicker="Gerçek 01 · Türkiye ve Avrupa farkı"
-          statement="Türkiye işçisi Avrupa’nın üçte biri maliyetle çalışıyor — ama ürettiği her 100 TL’den daha az pay alıyor."
-          subline="Türkiye fabrikalarında ürettiğin her 100 TL’nin 49 TL’si işçiye (maaş ve sigorta), 51 TL’si şirketin ilk kârına kalıyor. Avrupa’da ise 59 TL işçiye, 41 TL şirkete."
-          question="Soru: İşçilik 3 kat ucuzsa, aradaki bu fark kimin cebinde kalıyor?"
-        />
-
-        <MacroAtlas />
-
-        <CorporateDossier
+        {/* Beat 04: All 5 Deep-Dive Visual Explorers in One Compact Tabbed Archive (Dark) */}
+        <EvidenceHub
+          activeTab={evidenceTab}
+          onChangeTab={setEvidenceTab}
+          realityLens={realityLens}
+          onChangeRealityLens={setRealityLens}
+          macroView={macroView}
+          onChangeMacroView={setMacroView}
           onSendToCalculator={setSelectedBenchmarkId}
-          onOpenProfitReality={() => setKaraKutuTab('reality')}
         />
 
-        <PosterBanner
-          variant="ink"
-          kicker="Gerçek 02 · “Zam yaparsak batarız” sözü"
-          statement="“İşçiye zam verecek para yok” denilen 2025’te, en büyük 500 fabrikanın kârının %85’i bankalara faiz diye gitti."
-          subline="İSO 500 resmi kayıtlarına göre 500 dev fabrikanın üretimden kazandığı her 100 TL kârın 85 TL’sini işçiler değil, bankalar faiz olarak aldı."
-          question="Soru: Bankalara 85 TL ödenirken, kemer sıkma faturası neden hep çalışana kesiliyor?"
-        />
-
-        <FinanceDrainSection />
-
-        <MythBusterAndBlackout
-          activeBlackBoxTab={karaKutuTab}
-          onChangeBlackBoxTab={setKaraKutuTab}
-        />
-
-        <ProtestActionSection />
+        {/* Beat 05: Crisp Closing Punch & 1-Click Share (Warm Paper) */}
+        <ProtestActionSection onJumpToEvidence={handleJumpToEvidence} />
       </main>
 
       <MethodologyFooter />

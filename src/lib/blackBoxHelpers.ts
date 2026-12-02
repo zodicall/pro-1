@@ -9,6 +9,63 @@ export type ProfitRealitySortKey =
   | 'exec-share-desc'
   | 'related-party-desc';
 
+export function unitToSymbol(unit: CompanyProfitRealityRow['currencyUnit']): 'TL' | '€' | '$' {
+  if (unit === 'Mn TL') return 'TL';
+  if (unit === 'Mn $') return '$';
+  return '€';
+}
+
+/**
+ * Converts a figure denominated in millions into everyday Turkish ("Milyar" / "Milyon")
+ * so non-specialists immediately grasp magnitude (e.g., 49464.7 Mn TL -> "49,5 Milyar TL").
+ */
+export function formatPlainBillionsOrMillions(
+  amountInMillions: number,
+  symbol: 'TL' | '€' | '$'
+): string {
+  const abs = Math.abs(amountInMillions);
+  const sign = amountInMillions < 0 ? '-' : '';
+  if (abs >= 1000) {
+    const billions = abs / 1000;
+    const decimals = billions >= 10 ? 1 : 2;
+    return `${sign}${formatTrNumber(billions, decimals)} Milyar ${symbol}`;
+  }
+  const decimals = abs > 0 && abs < 10 ? 1 : 0;
+  return `${sign}${formatTrNumber(abs, decimals)} Milyon ${symbol}`;
+}
+
+/**
+ * Scales a non-negative metric against a domain max into a safe visual bar width (0..100%).
+ * Returns at least minPositivePct for small non-zero positive values so tiny bars stay visible.
+ */
+export function computeBarPct(
+  value: number | null | undefined,
+  maxDomain: number,
+  minPositivePct = 3
+): number {
+  if (value === null || value === undefined || !Number.isFinite(value) || value <= 0 || maxDomain <= 0) {
+    return 0;
+  }
+  const raw = (value / maxDomain) * 100;
+  return Math.min(100, Math.max(minPositivePct, Math.round(raw * 10) / 10));
+}
+
+/**
+ * Computes integer 100-unit split (workerShare + companyShare = 100) from payroll and positive profit.
+ * Returns null if profit is missing or <= 0 (loss).
+ */
+export function computeProfitSplit100(
+  payroll: number,
+  profit: number | null | undefined
+): { worker: number; company: number } | null {
+  if (profit === null || profit === undefined || profit <= 0 || payroll <= 0) {
+    return null;
+  }
+  const total = payroll + profit;
+  const worker = Math.max(1, Math.min(99, Math.round((payroll / total) * 100)));
+  return { worker, company: 100 - worker };
+}
+
 /**
  * Formats a verified numerical amount with its original reporting currency unit.
  * Never invents values; uses explicit Turkish tabular formatting.

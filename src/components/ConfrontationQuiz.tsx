@@ -2,6 +2,13 @@ import { useState } from 'react';
 import { ArrowRight, ExternalLink, RotateCcw } from 'lucide-react';
 import { getSourceUrl } from '../data/sourceLinks';
 
+interface QuizBarItem {
+  label: string;
+  valueLabel: string;
+  widthPct: number;
+  highlight?: boolean;
+}
+
 interface ConfrontationQuestion {
   id: string;
   sourceId: string;
@@ -12,6 +19,7 @@ interface ConfrontationQuestion {
   correctOptionId: string;
   shockFigure: string;
   shockHeadline: string;
+  visualBars: QuizBarItem[];
   psychologicalHit: string;
   citation: string;
 }
@@ -23,17 +31,22 @@ const QUESTIONS: ConfrontationQuestion[] = [
     step: 'Soru 01 / 03',
     prompt:
       'Zara’nın sahibi şirket, 162 bin çalışanının TAMAMINA ödediği maaşlardan daha fazla temiz kâr (vergi sonrası net kâr) kazanmış olabilir mi?',
-    subprompt: 'Önce tahminini seç. Tıkladığın anda 2025’in resmi raporu açılacak.',
+    subprompt: 'Önce tahminini seç. Tıkladığın anda 2025’in resmi grafiği açılacak.',
     options: [
       { id: 'a', label: 'İmkânsız — maaşlar kârın en az iki katıdır' },
       { id: 'b', label: 'Aşağı yukarı eşit çıkıyordur' },
       { id: 'c', label: 'Evet — vergi sonrası net kâr bile tüm maaşlardan büyüktür' },
     ],
     correctOptionId: 'c',
-    shockFigure: 'Maaşlar: 5,91 Mr € · Net Kâr: 6,22 Mr €',
-    shockHeadline: 'Vergiler ödendikten sonra kalan net kâr bile 162 bin kişinin tüm maaşını geçti.',
+    shockFigure: 'Net Kâr (6,22 Mr €) > Tüm Maaşlar (5,91 Mr €)',
+    shockHeadline: 'Vergi sonrası temiz kâr bile 162 bin kişinin tüm maaşını geçti.',
+    visualBars: [
+      { label: '162 bin çalışana ödenen maaş', valueLabel: '5,91 Milyar €', widthPct: 52 },
+      { label: 'Vergi sonrası net kâr', valueLabel: '6,22 Milyar €', widthPct: 55, highlight: true },
+      { label: 'İlk kâr (vergi öncesi)', valueLabel: '11,27 Milyar €', widthPct: 100, highlight: true },
+    ],
     psychologicalHit:
-      'Vergi ve faiz öncesi ilk kârı (11,27 milyar €) ise tüm maaşların neredeyse 2 katı. Üstelik dikişin büyük bölümü Türkiye gibi düşük ücretli fason atölyelere yaptırıldığı için gerçek üretim emeği bu maliyette bile görünmüyor.',
+      'Üstelik dikişin büyük bölümü Türkiye gibi düşük ücretli fason atölyelere yaptırıldığı için gerçek üretim emeği bu maaş satırında bile görünmüyor.',
     citation: 'Inditex 2025 Resmi Yıllık Raporu, Not 6 (s. 42)',
   },
   {
@@ -49,10 +62,14 @@ const QUESTIONS: ConfrontationQuestion[] = [
       { id: 'c', label: '85 TL — neredeyse kârın tamamı bankalara gitti' },
     ],
     correctOptionId: 'c',
-    shockFigure: '100 TL’de 85 TL Bankaya (2024’te 97 TL’ydi)',
+    shockFigure: '100 TL’de 85 TL Bankalara Faiz',
     shockHeadline: 'Fabrikaların kârını işçi maaşı değil, bankaların faiz faturası yuttu.',
+    visualBars: [
+      { label: 'Bankalara ödenen faiz (İSO 500)', valueLabel: '85 TL', widthPct: 85, highlight: true },
+      { label: 'Fabrikada kalan kâr', valueLabel: '15 TL', widthPct: 15 },
+    ],
     psychologicalHit:
-      'Merkez Bankası ve TÜİK kayıtlarına göre Türkiye’deki tüm fabrikalar 2025’te üretimden 2,24 trilyon TL kâr etti; bunun 1,55 trilyon TL’si (her 100 TL’nin 69 TL’si) bankalara faiz diye ödendi. En büyük 500 fabrikada bu oran %84,9. Kemer sıkan hep işçi, kazanan hep faiz düzeni.',
+      'Türkiye’deki tüm fabrikalarda üretimden 2,24 trilyon TL kâr edildi; bunun 1,55 trilyon TL’si (her 100 TL’de 69 TL) bankalara faiz diye ödendi.',
     citation: 'İSO 500 2025 Resmi Özeti & TCMB-TÜİK 2025 Sektör Bilançoları',
   },
   {
@@ -68,15 +85,19 @@ const QUESTIONS: ConfrontationQuestion[] = [
       { id: 'c', label: '28 TL’den bile azını — kalan 72 TL şirkete kalır' },
     ],
     correctOptionId: 'c',
-    shockFigure: 'İşçiye en fazla 28 TL · Şirkete en az 72 TL',
-    shockHeadline: 'Yüksek maaş şirketi batırmıyor — en büyük kârı zaten en yüksek maaş verenler topluyor.',
+    shockFigure: 'İşçiye 28 TL · Şirkete 72 TL',
+    shockHeadline: 'En yüksek maaşı ödeyenler zaten en büyük kârı topluyor.',
+    visualBars: [
+      { label: 'İşçiye kalan pay (en fazla)', valueLabel: '28 TL', widthPct: 28 },
+      { label: 'Şirketin kasasına kalan kâr', valueLabel: '72 TL', widthPct: 72, highlight: true },
+    ],
     psychologicalHit:
-      'Avrupa ilaç fabrikalarında bir işçi yılda 316.880 € değer üretiyor ama aldığı pay en fazla %27,6. Türkiye’de en yüksek maaş veren Tüpraş’ta bile vergi sonrası net kâr tüm çalışanların toplam maaşını geçti. Düşük maaş “imkânsızlık” değil, bölüşüm tercihidir.',
+      'Avrupa ilaç fabrikalarında 1 işçi yılda 316.880 € üretiyor; Türkiye’nin en yüksek maaş veren Tüpraş’ında bile net kâr tüm maaşları geçti.',
     citation: 'Eurostat SBS 2023–2024 & Tüpraş 2025 Resmi Mali Tabloları',
   },
 ];
 
-export function ConfrontationQuiz() {
+export function ConfrontationQuiz({ embedded = false }: { embedded?: boolean }) {
   const [answers, setAnswers] = useState<Record<string, string>>({});
 
   const answeredCount = Object.keys(answers).length;
@@ -91,23 +112,34 @@ export function ConfrontationQuiz() {
     setAnswers({});
   };
 
+  const Wrapper = embedded ? 'div' : 'section';
+
   return (
-    <section
+    <Wrapper
       id="yuzlesme"
-      className="scroll-mt-16 py-14 lg:py-20 bg-[#F5F2EB] border-b border-[#D4CEC2]"
+      className={
+        embedded
+          ? 'scroll-mt-20'
+          : 'scroll-mt-16 py-14 lg:py-20 bg-[#F5F2EB] border-b border-[#D4CEC2]'
+      }
     >
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 pb-6 border-b border-[#D4CEC2]">
+      <div className={embedded ? '' : 'max-w-[1240px] mx-auto px-4 sm:px-6'}>
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 pb-4 border-b border-[#D4CEC2]">
           <div className="max-w-3xl">
-            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
-              01 · 3 soruda gerçekle yüzleş
-            </p>
-            <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#181715] leading-[1.02] mb-3">
-              Sana anlatılan hikâyeye ne kadar inanıyorsun?
-            </h2>
-            <p className="text-base text-[#4F4B45] leading-relaxed">
-              Yıllardır duyduğun “para yok, maaşlar çok yüksek” sözlerini test et. Aşağıdaki 3
-              soruda önce kendi tahminini seç; tıkladığın anda 2025’in resmi kayıtları açılacak.
+            {!embedded && (
+              <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
+                01 · 3 soruda gerçekle yüzleş
+              </p>
+            )}
+            <h3
+              className={`font-poster font-bold text-[#181715] leading-[1.02] mb-2 ${
+                embedded ? 'text-2xl sm:text-3xl' : 'text-3xl sm:text-5xl'
+              }`}
+            >
+              Sana anlatılan “para yok” hikâyesine ne kadar inanıyorsun?
+            </h3>
+            <p className="text-xs sm:text-sm text-[#4F4B45] leading-relaxed">
+              Önce kendi tahminini seç; tıkladığın anda 2025’in resmi grafiği açılacak.
             </p>
           </div>
           <div className="flex items-center gap-4 shrink-0 font-mono text-xs">
@@ -187,14 +219,40 @@ export function ConfrontationQuiz() {
                         <p className="text-[11px] font-mono text-[#D47A72] mb-1">
                           2025 resmi kaydı
                         </p>
-                        <p className="font-poster text-2xl font-bold tabular-nums text-[#F3EFE7]">
+                        <p className="font-poster text-xl sm:text-2xl font-bold tabular-nums text-[#F3EFE7] mb-3">
                           {q.shockFigure}
                         </p>
+                        <div className="space-y-2.5 font-mono text-[11px] tabular-nums">
+                          {q.visualBars.map((bar) => (
+                            <div key={bar.label}>
+                              <div className="flex justify-between gap-2 mb-1">
+                                <span className="text-[#C4BEB3]">{bar.label}</span>
+                                <span
+                                  className={
+                                    bar.highlight
+                                      ? 'text-[#D47A72] font-semibold'
+                                      : 'text-[#F3EFE7] font-semibold'
+                                  }
+                                >
+                                  {bar.valueLabel}
+                                </span>
+                              </div>
+                              <div className="h-3 bg-[#171615] border border-[#322E2A] w-full">
+                                <div
+                                  className={
+                                    bar.highlight ? 'h-full bg-[#9E2A2B]' : 'h-full bg-[#6E6962]'
+                                  }
+                                  style={{ width: `${bar.widthPct}%` }}
+                                />
+                              </div>
+                            </div>
+                          ))}
+                        </div>
                       </div>
-                      <p className="text-sm font-semibold text-[#F3EFE7] mb-2">
+                      <p className="text-sm font-semibold text-[#F3EFE7] mb-1.5">
                         {q.shockHeadline}
                       </p>
-                      <p className="text-xs sm:text-sm leading-relaxed text-[#C4BEB3] mb-4">
+                      <p className="text-xs leading-relaxed text-[#C4BEB3]">
                         {q.psychologicalHit}
                       </p>
                     </div>
@@ -250,6 +308,6 @@ export function ConfrontationQuiz() {
           </div>
         )}
       </div>
-    </section>
+    </Wrapper>
   );
 }

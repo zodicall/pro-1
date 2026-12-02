@@ -18,33 +18,6 @@ const TR_GOS_PER_SECOND_TL = calculateSurplusPerSecond(10843.45);
 // TÜİK 2025 İmalat Sanayii Brüt İşletme Artığı: 3.740,99 Milyar TL / 31.536.000 saniye
 const TR_MFG_PER_SECOND_TL = calculateSurplusPerSecond(3740.99);
 
-const PROOF_METRICS = [
-  {
-    figure: '2 Katı',
-    subject: 'Zara’da Şirket Kârı Maaşların 2 Katı',
-    detail:
-      '162 bin çalışana ödenen her 1 € maaşa karşılık şirketin kasasına 1,91 € ilk kâr giriyor. Vergi sonrası net kâr bile tüm maaşlardan büyük.',
-  },
-  {
-    figure: '100 TL’de 85 TL',
-    subject: 'Kârı İşçi Değil Bankalar Aldı',
-    detail:
-      'Türkiye’nin en büyük 500 fabrikasında kazanılan her 100 TL kârın 85 TL’si işçiye zam diye değil, bankalara faiz diye ödendi.',
-  },
-  {
-    figure: '1000’de 2 Dev',
-    subject: 'Ekonominin Yarısını Topluyor',
-    detail:
-      'Avrupa’da her 1.000 işyerinden 998’i küçük esnaf. Ama geri kalan sadece 2 dev şirket, üretilen paranın neredeyse yarısını (%49,1) alıyor.',
-  },
-  {
-    figure: '17 Dev Şirket',
-    subject: 'İşçiye Ödediğini Açıklamıyor',
-    detail:
-      'Koç, Arçelik, Erdemir, Nestlé ve H&M milyarlarca kârını gururla duyuruyor ama “çalışanlara toplam kaç para verdik” satırını gizliyor.',
-  },
-];
-
 export function HeroSection({ onSelectPresetForCalculator }: HeroSectionProps) {
   const [selectedId, setSelectedId] = useState<string>(HERO_WORKDAY_PRESETS[0].id);
   const [profitMode, setProfitMode] = useState<'gross' | 'net'>('gross');
@@ -92,11 +65,11 @@ export function HeroSection({ onSelectPresetForCalculator }: HeroSectionProps) {
       id="ust"
       className="scroll-mt-16 bg-[#171615] text-[#F3EFE7] border-b border-[#2F2C29]"
     >
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 pt-4 pb-8 lg:pt-6 lg:pb-10">
+      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 pt-3 pb-7 lg:pt-5 lg:pb-8">
         {/* Quiet editorial masthead line */}
-        <div className="flex flex-wrap items-center justify-between gap-2 pb-3 mb-5 border-b border-[#2F2C29] text-xs text-[#A69F95] font-mono">
-          <span>2025 Resmi Devlet ve Şirket Kayıtları · TÜİK, Eurostat, KAP ve Şirket Raporları</span>
-          <span>Tahmin Yok · Uydurma Yok · Doğrulanabilir Kaynaklar</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-4 border-b border-[#2F2C29] text-xs text-[#A69F95] font-mono">
+          <span>2025 Resmi Devlet ve Şirket Kayıtları · TÜİK, Eurostat, KAP</span>
+          <span>Sıfır Tahmin · Doğrulanabilir Kaynaklar</span>
         </div>
 
         {/* 2-Column Calm High-Authority Protest Split */}
@@ -104,16 +77,15 @@ export function HeroSection({ onSelectPresetForCalculator }: HeroSectionProps) {
           {/* Left Column */}
           <div className="lg:col-span-6 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-mono text-[#D47A72] font-medium mb-2.5">
-                Sabah 09:00’da işe gittin · Peki kimin ömrünü harcıyorsun?
+              <p className="text-xs font-mono text-[#D47A72] font-medium mb-2">
+                Sabah 09:00’da işe gittin · Peki saat kaçtan sonra patrona çalışıyorsun?
               </p>
-              <h1 className="font-poster text-[clamp(2.55rem,4.9vw,4.35rem)] leading-[0.96] font-bold tracking-tight text-[#F3EFE7] mb-3.5">
+              <h1 className="font-poster text-[clamp(2.55rem,4.9vw,4.35rem)] leading-[0.95] font-bold tracking-tight text-[#F3EFE7] mb-3">
                 Ömrünün yarısı <span className="text-[#D47A72]">senin değil.</span>
               </h1>
-              <p className="text-sm sm:text-base leading-relaxed text-[#D2CCC2] max-w-[54ch] mb-4">
-                Her sabah “ekmek parası” diye uyanıyorsun. Oysa devletin ve şirketlerin kendi 2025
-                resmi kayıtlarına göre kendi maaşını daha öğle yemeğine bile oturmadan çıkarıyorsun.
-                Günün geri kalanında harcadığın şey emeğin değil, bir daha geri gelmeyecek ömründür.
+              <p className="text-sm sm:text-base leading-relaxed text-[#D2CCC2] max-w-[50ch] mb-4">
+                2025’in resmi kayıtlarına göre maaşını öğleye bile gelmeden çıkarıyorsun. Günün geri
+                kalanında harcadığın şey sadece mesai değil, şirket kasasına yazılan ömründür.
               </p>
 
               {/* Calm Matte Live Counter */}
@@ -188,11 +160,11 @@ export function HeroSection({ onSelectPresetForCalculator }: HeroSectionProps) {
 
             <div className="flex flex-wrap items-center gap-3">
               <a
-                href="#basit-ozet"
+                href="#vurgunlar"
                 data-testid="hero-cta-primary"
                 className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold bg-[#9E2A2B] text-[#F3EFE7] hover:bg-[#7D2021] transition-colors whitespace-nowrap"
               >
-                1 Dakikada Nasıl Çalışıyor?
+                6 Büyük Vurgunu Gör
                 <ArrowDownRight className="w-4 h-4" aria-hidden="true" />
               </a>
               <a
@@ -424,22 +396,6 @@ export function HeroSection({ onSelectPresetForCalculator }: HeroSectionProps) {
               </p>
             </div>
           </div>
-        </div>
-
-        {/* Full-Width 4-Column Proof Strip */}
-        <div className="mt-7 pt-6 border-t border-[#2F2C29] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {PROOF_METRICS.map((item, idx) => (
-            <div
-              key={item.subject}
-              className={`${idx > 0 ? 'lg:border-l lg:border-[#2F2C29] lg:pl-5' : ''}`}
-            >
-              <p className="font-poster text-3xl sm:text-4xl font-bold text-[#D47A72] tabular-nums tracking-tight mb-1">
-                {item.figure}
-              </p>
-              <p className="text-sm font-semibold text-[#F3EFE7] mb-1">{item.subject}</p>
-              <p className="text-xs leading-relaxed text-[#B8B2A7]">{item.detail}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>

@@ -1,52 +1,58 @@
 import { useState } from 'react';
 import { ArrowUpRight, Check, Copy } from 'lucide-react';
+import type { EvidenceTabId } from './EvidenceHub';
 
-const ACTION_STEPS = [
+interface ProtestActionSectionProps {
+  onJumpToEvidence?: (opts: { tab: EvidenceTabId; macroView?: 'sectors' | 'finance' }) => void;
+}
+
+const ACTION_STEPS: {
+  number: string;
+  title: string;
+  shortText: string;
+  ctaLabel: string;
+  ctaHref: string;
+  targetTab?: EvidenceTabId;
+}[] = [
   {
     number: '01',
-    title: 'Sessizliği boz: Ücret ve kâr tabusunu yık',
-    plainWhy:
-      'İşyerlerinde çalışanların birbirinin maaşını ve şirketin gerçek kârını bilmemesi tesadüf değil; pazarlık gücünü zayıflatan en büyük duvardır.',
-    concreteStep:
-      'Yemek molasında ya da iş arkadaşlarının grubunda şu basit soruyu sor: “Bizim ürettiğimiz her 100 TL’nin ne kadarı bize, ne kadarı şirkete kalıyor?”',
-    ctaLabel: 'Ömür Hesaplayıcısına Git',
+    title: 'Sessizliği boz',
+    shortText:
+      'Maaş ve kâr tabusunu yık. Yemek molasında sor: “Bizim ürettiğimiz 100 TL’nin kaçı bize, kaçı kasaya kalıyor?”',
+    ctaLabel: 'Ömür Hesabına Dön',
     ctaHref: '#hesaplayici',
   },
   {
     number: '02',
-    title: 'Kendi ömür faturanı indir, görünür kıl',
-    plainWhy:
-      'İnsanlar karmaşık ekonomi tablolarını okumaz; ama “Saat 11:44’ten sonra patrona çalışıyorum” cümlesini herkes 3 saniyede anlar.',
-    concreteStep:
-      'Yukarıdaki hesaplayıcıdan kendi iş kolunu seçip hazır görsel kartı (Story veya X formatında) indir. Kendi çevrende paylaşarak bu soruyu çoğalt.',
-    ctaLabel: 'Görsel Kartını Hazırla',
+    title: 'Ömür kartını paylaş',
+    shortText:
+      'Kimse 50 sayfa bilanço okumaz ama “Saat 11:44’ten sonra patrona çalışıyorum” cümlesini herkes 3 saniyede anlar.',
+    ctaLabel: 'Story / X Kartı İndir',
     ctaHref: '#hesaplayici',
   },
   {
     number: '03',
-    title: 'Çalıştığın şirketin kaydını kontrol et',
-    plainWhy:
-      '“Paramız yok, krizdeyiz” sözünü sorgulamadan kabul etmek yerine, şirketin devlete sunduğu resmi tabloya bakmak en temel hakkındır.',
-    concreteStep:
-      'Şirketin borsadaysa KAP sayfasından kârını ve çalışan giderini incele. İşçiye ne ödediğini gizleyen 17 devden biriyse bu şeffaflık eksikliğini dile getir.',
-    ctaLabel: '13 Dev Şirket & Kara Kutu',
-    ctaHref: '#sirket-karnesi',
+    title: 'Şirketinin kaydını aç',
+    shortText:
+      '“Para yok” diyen şirketin kârını, ödediği nakit vergiyi ve holding faturasını resmi kanıt arşivinden çıkar.',
+    ctaLabel: 'Kanıt Arşivini Aç',
+    ctaHref: '#kanit-arsivi',
+    targetTab: 'companies',
   },
   {
     number: '04',
-    title: 'Tek başına değil, birlikte pazarlık et',
-    plainWhy:
-      'Avrupa fabrikalarında işçilerin aynı üretimden %59, Türkiye’de %49 pay almasının sebebi patronların cömertliği değil; örgütlü toplu pazarlık gücüdür.',
-    concreteStep:
-      'Tek başına zam istemek kolayca geri çevrilir. İş kolundaki sendikaları araştır, e-Devlet üzerinden üyelik haklarını incele ve işyerinde yan yana dur.',
-    ctaLabel: 'TR ve Avrupa Farkına Bak',
-    ctaHref: '#makro-atlas',
+    title: 'Tek başına değil, yan yana dur',
+    shortText:
+      'Avrupa’da işçiye 100 TL’de 59 TL, Türkiye’de 49 TL kalmasının sebebi cömertlik değil — örgütlü toplu pazarlıktır.',
+    ctaLabel: 'TR vs Avrupa Grafiği',
+    ctaHref: '#kanit-arsivi',
+    targetTab: 'macro',
   },
 ];
 
-const SHAREABLE_MESSAGE = `Bugün resmi 2025 TÜİK ve şirket kayıtlarına baktım: Türkiye fabrikalarında işçilerin ürettiği her 100 TL’nin 49 TL’si işçiye (maaş+sigorta), 51 TL’si şirketin ilk kârına gidiyor. Zara’da bu oran 34 TL işçiye, 66 TL şirkete — yani çalışan saat 11:44’te kendi maaşını çıkarıp akşama kadar patronun kârına çalışıyor. Sen kendi iş kolunda saat kaçta patrona çalışmaya başlıyorsun?`;
+const SHAREABLE_MESSAGE = `2025 resmi TÜİK ve şirket kayıtlarına baktım: Türkiye fabrikalarında işçilerin ürettiği 100 TL’nin 49’u işçiye, 51’i şirkete gidiyor. Zara’da net kâr bile 162 bin işçinin maaşını geçti — saat 11:44’ten sonra patrona çalışıyorlar. İSO 500’de kârın %85’i bankaya faiz gitti, devler %4–9 nakit vergi ödedi. Sen saat kaçta patrona çalışmaya başlıyorsun?`;
 
-export function ProtestActionSection() {
+export function ProtestActionSection({ onJumpToEvidence }: ProtestActionSectionProps = {}) {
   const [copiedMessage, setCopiedMessage] = useState(false);
 
   const handleCopyMessage = async () => {
@@ -63,63 +69,30 @@ export function ProtestActionSection() {
   return (
     <section
       id="eylem"
-      className="scroll-mt-16 py-16 lg:py-24 bg-[#EAE5DB] text-[#181715] border-b border-[#D4CEC2]"
+      className="scroll-mt-14 py-12 lg:py-16 bg-[#EAE5DB] text-[#181715] border-b border-[#D4CEC2]"
     >
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
-        <div className="max-w-3xl mb-12">
-          <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
-            08 · DÜŞÜNMEKTEN EYLEME · ŞİMDİ NE YAPABİLİRSİN?
-          </p>
-          <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#181715] leading-[1.02] mb-4">
-            Bu sayıları bilmek yetmez. Susmadığında düzen değişmeye başlar.
-          </h2>
-          <p className="text-base text-[#3F3C37] leading-relaxed">
-            Öfkeni sadece ekrana bakıp kapatma. İster bir fabrikada, ister bir mağazada, ister bir
-            ofiste çalış — emeğinin hakkını sormak için bugün atabileceğin 4 somut, gerçekçi adım:
-          </p>
-        </div>
-
-        {/* 4 Concrete Action Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-          {ACTION_STEPS.map((step) => (
-            <div
-              key={step.number}
-              className="bg-[#FAF8F3] border border-[#D4CEC2] p-6 sm:p-7 flex flex-col justify-between"
-            >
-              <div>
-                <p className="font-mono text-xs font-semibold text-[#9E2A2B] mb-2">
-                  Adım {step.number}
-                </p>
-                <h3 className="font-poster text-2xl font-bold text-[#181715] leading-snug mb-3">
-                  {step.title}
-                </h3>
-                <p className="text-sm text-[#4F4B45] leading-relaxed mb-3">
-                  <strong className="text-[#181715]">Neden önemli?</strong> {step.plainWhy}
-                </p>
-                <p className="text-sm text-[#181715] leading-relaxed bg-[#F5F2EB] border border-[#DDD7CB] p-3.5 mb-5">
-                  <strong className="text-[#9E2A2B]">Bugün ne yapabilirsin?</strong>{' '}
-                  {step.concreteStep}
-                </p>
-              </div>
-
-              <a
-                href={step.ctaHref}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#181715] hover:text-[#9E2A2B] underline underline-offset-4 transition-colors self-start"
-              >
-                <span>{step.ctaLabel}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-              </a>
-            </div>
-          ))}
-        </div>
-
-        {/* Ready-to-Share Workplace / WhatsApp Discussion Starter */}
-        <div className="bg-[#171615] text-[#F3EFE7] border border-[#302D2A] p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div className="max-w-3xl">
-            <p className="text-xs font-mono text-[#D47A72] font-semibold mb-2">
-              İŞ ARKADAŞLARINLA PAYLAŞMAK İÇİN HAZIR KISA METİN
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-5 mb-6 border-b border-[#D4CEC2]">
+          <div>
+            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-1">
+              04 · SUSMA, PAYLAŞ · ÖFKENİ EKRANDA BIRAKMA
             </p>
-            <p className="text-sm sm:text-base text-[#E6E0D6] leading-relaxed">
+            <h2 className="font-poster text-3xl sm:text-5xl font-bold text-[#181715] leading-[0.98]">
+              Bunu bilmek yetmez. Göster ki herkes görsün.
+            </h2>
+          </div>
+          <p className="text-sm text-[#3F3C37] max-w-sm">
+            Bu sayıları tek tıkla iş arkadaşlarının grubuna at — düzen sessizlikten beslenir.
+          </p>
+        </div>
+
+        {/* Prominent 1-Click Share Box */}
+        <div className="bg-[#171615] text-[#F3EFE7] border border-[#302D2A] p-5 sm:p-6 mb-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div className="max-w-3xl">
+            <p className="text-xs font-mono text-[#D47A72] font-semibold mb-1.5">
+              WHATSAPP / X İÇİN HAZIR KISA METİN
+            </p>
+            <p className="text-sm sm:text-[15px] text-[#E6E0D6] leading-relaxed">
               “{SHAREABLE_MESSAGE}”
             </p>
           </div>
@@ -132,15 +105,61 @@ export function ProtestActionSection() {
             {copiedMessage ? (
               <>
                 <Check className="w-4 h-4" aria-hidden="true" />
-                Paylaşım Metni Kopyalandı
+                Kopyalandı — Şimdi Gönder
               </>
             ) : (
               <>
                 <Copy className="w-4 h-4" aria-hidden="true" />
-                Bu Metni Kopyala & Paylaş
+                Metni Kopyala &amp; Paylaş
               </>
             )}
           </button>
+        </div>
+
+        {/* 4 Ultra-Concise Action Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {ACTION_STEPS.map((step) => (
+            <div
+              key={step.number}
+              className="bg-[#FAF8F3] border border-[#D4CEC2] p-5 flex flex-col justify-between gap-4"
+            >
+              <div>
+                <p className="font-mono text-xs font-semibold text-[#9E2A2B] mb-1">
+                  {step.number}
+                </p>
+                <h3 className="font-poster text-xl font-bold text-[#181715] leading-snug mb-2">
+                  {step.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-[#4F4B45] leading-relaxed">
+                  {step.shortText}
+                </p>
+              </div>
+
+              {step.targetTab && onJumpToEvidence ? (
+                <button
+                  type="button"
+                  onClick={() =>
+                    onJumpToEvidence({
+                      tab: step.targetTab!,
+                      macroView: step.targetTab === 'macro' ? 'sectors' : undefined,
+                    })
+                  }
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#181715] hover:text-[#9E2A2B] underline underline-offset-4 transition-colors self-start"
+                >
+                  <span>{step.ctaLabel}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </button>
+              ) : (
+                <a
+                  href={step.ctaHref}
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#181715] hover:text-[#9E2A2B] underline underline-offset-4 transition-colors self-start"
+                >
+                  <span>{step.ctaLabel}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </a>
+              )}
+            </div>
+          ))}
         </div>
       </div>
     </section>

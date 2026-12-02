@@ -6,11 +6,10 @@ interface HeaderProps {
 }
 
 const NAV_LINKS = [
-  { href: '#basit-ozet', label: 'Nasıl Çalışıyor?' },
-  { href: '#yuzlesme', label: '3 Soru' },
+  { href: '#vurgunlar', label: '6 Büyük Vurgun' },
   { href: '#hesaplayici', label: 'Ömür Hesabı' },
-  { href: '#sirket-karnesi', label: '13 Dev Şirket' },
-  { href: '#eylem', label: 'Ne Yapmalı?' },
+  { href: '#kanit-arsivi', label: 'Kanıt Arşivi' },
+  { href: '#eylem', label: 'Susma, Paylaş' },
 ];
 
 export function Header({ scrollProgress }: HeaderProps) {

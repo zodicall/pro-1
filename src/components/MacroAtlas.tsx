@@ -46,7 +46,7 @@ const SCATTER_POINTS: ScatterPoint[] = [
   })),
 ];
 
-export function MacroAtlas() {
+export function MacroAtlas({ embedded = false }: { embedded?: boolean }) {
   const [activeTab, setActiveTab] = useState<'shares' | 'paradox'>('shares');
   const [regionFilter, setRegionFilter] = useState<'ALL' | RegionCode>('ALL');
   const [sortBy, setSortBy] = useState<MacroSortKey>('capital-desc');
@@ -58,41 +58,50 @@ export function MacroAtlas() {
   const visibleSectors = filterAndSortMacroSectors(MACRO_SECTORS, regionFilter, sortBy);
 
   const svgW = 760;
-  const svgH = 400;
-  const padL = 62;
+  const svgH = 415;
+  const padL = 68;
   const padR = 28;
-  const padT = 26;
-  const padB = 48;
+  const padT = 36;
+  const padB = 52;
   const maxCost = 140000;
-  const maxRatio = 2.9;
+  const maxBossShare = 80; // Out of 100 TL produced, up to 80 TL goes to company profit
 
+  const getBossShareOf100 = (ratio: number) => (1 / (1 + ratio)) * 100;
   const mapX = (cost: number) => padL + (Math.min(cost, maxCost) / maxCost) * (svgW - padL - padR);
-  const mapY = (ratio: number) =>
-    svgH - padB - (Math.min(ratio, maxRatio) / maxRatio) * (svgH - padT - padB);
+  const mapY = (bossShare: number) =>
+    svgH - padB - (Math.min(bossShare, maxBossShare) / maxBossShare) * (svgH - padT - padB);
 
   const selectedBossPer1Tl = 1 / selectedSector.payrollToGos;
 
+  const Wrapper = embedded ? 'div' : 'section';
   return (
-    <section
+    <Wrapper
       id="makro-atlas"
-      className="scroll-mt-16 py-16 lg:py-22 border-b border-[#D4CEC2] bg-[#F5F2EB]"
+      className={
+        embedded
+          ? 'scroll-mt-20'
+          : 'scroll-mt-16 py-16 lg:py-22 border-b border-[#D4CEC2] bg-[#F5F2EB]'
+      }
     >
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
+      <div className={embedded ? '' : 'max-w-[1200px] mx-auto px-4 sm:px-6'}>
         {/* Section Header */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 pb-6 border-b border-[#D4CEC2]">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 pb-4 border-b border-[#D4CEC2]">
           <div className="max-w-2xl">
-            <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
-              03 · Türkiye ve Avrupa Karşılaştırması (Resmi Devlet Verileri)
-            </p>
-            <h2 className="font-poster text-3xl sm:text-4xl lg:text-5xl font-bold text-[#181715] leading-[1.06] mb-3">
-              Üretilen her 100 TL kimin cebine gidiyor?
-            </h2>
-            <p className="text-sm sm:text-base text-[#3F3C37] leading-relaxed">
-              Elektrik, kira ve ham madde çıktıktan sonra ortada kalan her 100 TL ikiye bölünür: bir
-              kısmı <strong>çalışana maaş</strong>, geri kalanı <strong>şirkete kâr</strong> olarak
-              yazılır. Avrupa fabrikalarında bu 100 TL’nin <strong>59 TL’si işçiye</strong> giderken,
-              Türkiye’de sadece <strong>49 TL’si işçiye</strong> kalıyor — üstelik Türkiye’deki işçi
-              maliyeti Avrupa’nın üçte birinden bile düşük.
+            {!embedded && (
+              <p className="text-xs font-mono text-[#9E2A2B] font-semibold mb-2">
+                03 · Türkiye ve Avrupa Karşılaştırması (Resmi Devlet Verileri)
+              </p>
+            )}
+            <h3
+              className={`font-poster font-bold text-[#181715] leading-[1.06] mb-2 ${
+                embedded ? 'text-2xl sm:text-3xl' : 'text-3xl sm:text-4xl lg:text-5xl'
+              }`}
+            >
+              Avrupa’da 100 TL’de 59 TL işçiye, Türkiye’de 49 TL
+            </h3>
+            <p className="text-xs sm:text-sm text-[#3F3C37] leading-relaxed">
+              Türkiye’de işçi maliyeti Avrupa’nın üçte birinden düşük ama işçinin ürettiğinden aldığı
+              pay da <strong>10 TL daha az</strong>. 27 resmi iş kolunu grafikte kıyasla.
             </p>
           </div>
 
@@ -169,9 +178,9 @@ export function MacroAtlas() {
                   onChange={(e) => setSortBy(e.target.value as MacroSortKey)}
                   className="px-3 py-2 text-xs font-medium bg-[#FAF8F3] border border-[#C9C2B5] text-[#181715] focus:outline-none focus:border-[#181715]"
                 >
-                  <option value="capital-desc">Patronun Payı (En Yüksek Önce)</option>
-                  <option value="wage-desc">İşçi Maaşı (En Yüksek Önce)</option>
-                  <option value="ratio-asc">Patronun Kâr Katı (En Sert Önce)</option>
+                  <option value="capital-desc">Patronun Payı En Yüksek</option>
+                  <option value="wage-desc">İşçi Maaşı En Yüksek</option>
+                  <option value="ratio-asc">İşçinin Payı En Düşük</option>
                 </select>
               </div>
             </div>
@@ -233,23 +242,23 @@ export function MacroAtlas() {
                       </div>
 
                       {/* 100 TL Split Bar */}
-                      <div className="w-full h-6 flex overflow-hidden border border-[#C9C2B5]">
+                      <div className="w-full h-7 flex overflow-hidden border border-[#C9C2B5]">
                         <div
-                          className="h-full bg-[#262422] text-[#F3EFE7] text-[11px] font-mono font-medium flex items-center pl-2 tabular-nums overflow-hidden"
+                          className="h-full bg-[#262422] text-[#F3EFE7] text-[11px] font-mono font-medium flex items-center pl-2.5 tabular-nums overflow-hidden"
                           style={{ width: `${sector.laborSharePct}%` }}
                         >
                           <span className="truncate">
-                            İşçi: {sector.isUpperBound ? '<=' : ''}%
-                            {formatTrNumber(sector.laborSharePct, 1)}
+                            İşçi: {sector.isUpperBound ? 'en çok ' : ''}
+                            {formatTrNumber(sector.laborSharePct, 0)} TL
                           </span>
                         </div>
                         <div
-                          className="h-full bg-[#9E2A2B] text-[#FAF8F3] text-[11px] font-mono font-semibold flex items-center justify-end pr-2 tabular-nums overflow-hidden"
+                          className="h-full bg-[#9E2A2B] text-[#FAF8F3] text-[11px] font-mono font-semibold flex items-center justify-end pr-2.5 tabular-nums overflow-hidden"
                           style={{ width: `${sector.capitalSharePct}%` }}
                         >
                           <span className="truncate">
-                            Patron: {sector.isUpperBound ? '>=' : ''}%
-                            {formatTrNumber(sector.capitalSharePct, 1)}
+                            Patron: {sector.isUpperBound ? 'en az ' : ''}
+                            {formatTrNumber(sector.capitalSharePct, 0)} TL
                           </span>
                         </div>
                       </div>
@@ -369,9 +378,10 @@ export function MacroAtlas() {
                     Yüksek maaş veren şirketler gerçekten batıyor mu?
                   </h3>
                   <p className="text-xs sm:text-sm text-[#3F3C37] mt-1 leading-relaxed">
-                    Sağa gittikçe işçiye ödenen maaş artıyor; aşağı indikçe patronun aldığı kâr payı
-                    büyüyor. Noktalara tıkla: <strong>En yüksek maaş ödeyen yerler (Tüpraş, BMW, İlaç)</strong>{' '}
-                    en çok kâr toplayan alt bölgede duruyor.
+                    <strong>Sağa gittikçe</strong> işçi maaşı artar, <strong>yukarı çıktıkça</strong>{' '}
+                    üretilen her 100 TL’den patronun aldığı pay büyür. Noktalara tıkla:{' '}
+                    <strong>En yüksek maaş ödeyenler (Tüpraş, BMW, İlaç)</strong> aynı zamanda en
+                    çok kâr toplayan üst-sağ bölgede duruyor.
                   </p>
                 </div>
                 <div className="flex items-center gap-4 text-xs font-mono text-[#181715]">
@@ -391,47 +401,57 @@ export function MacroAtlas() {
                   viewBox={`0 0 ${svgW} ${svgH}`}
                   className="w-full h-auto min-w-[540px]"
                   role="img"
-                  aria-label="Yüksek maaş ödeyen şirketlerin bile patrona çok büyük kâr bıraktığını gösteren grafik"
+                  aria-label="Yüksek maaş ödeyen şirketlerin bile üretilen 100 TL'den çok büyük kâr payı aldığını gösteren grafik"
                 >
-                  {/* Quadrant background highlight */}
+                  {/* Top-left plain Y-axis caption */}
+                  <text
+                    x={padL}
+                    y={18}
+                    textAnchor="start"
+                    className="fill-[#3F3C37] text-[11px] font-sans font-semibold"
+                  >
+                    ↑ Üretilen 100 TL’den Patrona Kalan Pay (Yukarı çıktıkça kâr büyür)
+                  </text>
+
+                  {/* Top-Right Quadrant highlight: High wage AND high boss share (>50 TL) */}
                   <rect
                     x={mapX(50000)}
-                    y={mapY(1.0)}
+                    y={padT}
                     width={svgW - padR - mapX(50000)}
-                    height={svgH - padB - mapY(1.0)}
+                    height={mapY(50) - padT}
                     fill="#9E2A2B"
-                    fillOpacity="0.08"
+                    fillOpacity="0.09"
                   />
                   <text
                     x={svgW - padR - 8}
-                    y={svgH - padB - 10}
+                    y={padT + 18}
                     textAnchor="end"
-                    className="fill-[#7D2021] text-[10px] font-mono font-semibold"
+                    className="fill-[#7D2021] text-[10.5px] font-mono font-semibold"
                   >
-                    Hem yüksek maaş hem büyük patron kârı
+                    Hem yüksek maaş hem yüksek patron kârı
                   </text>
 
-                  {/* Horizontal parity line at 1.0x */}
+                  {/* Horizontal 50 TL parity line */}
                   <line
                     x1={padL}
                     x2={svgW - padR}
-                    y1={mapY(1.0)}
-                    y2={mapY(1.0)}
+                    y1={mapY(50)}
+                    y2={mapY(50)}
                     stroke="#9E2A2B"
                     strokeDasharray="4 4"
                     strokeWidth="1.5"
                   />
                   <text
                     x={svgW - padR - 6}
-                    y={mapY(1.0) - 7}
+                    y={mapY(50) - 7}
                     textAnchor="end"
-                    className="fill-[#9E2A2B] text-[10px] font-mono font-semibold"
+                    className="fill-[#9E2A2B] text-[10.5px] font-mono font-semibold"
                   >
-                    Bu çizginin altı: Patron işçiden fazla alıyor
+                    50 TL’nin üstü: Patron işçiden fazla alıyor
                   </text>
 
-                  {/* Y-axis gridlines & labels */}
-                  {[0, 0.5, 1.0, 1.5, 2.0, 2.5].map((tick) => (
+                  {/* Y-axis gridlines & plain TL labels */}
+                  {[0, 20, 40, 50, 60, 80].map((tick) => (
                     <g key={tick}>
                       <line
                         x1={padL}
@@ -447,7 +467,7 @@ export function MacroAtlas() {
                         textAnchor="end"
                         className="fill-[#6E6962] text-[11px] font-mono"
                       >
-                        {formatTrNumber(tick, 1)}x
+                        {tick} TL
                       </text>
                     </g>
                   ))}
@@ -476,7 +496,7 @@ export function MacroAtlas() {
 
                   <text
                     x={(padL + svgW - padR) / 2}
-                    y={svgH - 8}
+                    y={svgH - 10}
                     textAnchor="middle"
                     className="fill-[#3F3C37] text-[11px] font-sans font-semibold"
                   >
@@ -486,7 +506,8 @@ export function MacroAtlas() {
                   {/* Data points */}
                   {SCATTER_POINTS.map((point) => {
                     const cx = mapX(point.costEur);
-                    const cy = mapY(point.ratio);
+                    const bossShare = getBossShareOf100(point.ratio);
+                    const cy = mapY(bossShare);
                     const isSelected = selectedPoint.id === point.id;
                     const fillColor = point.region === 'TR' ? '#9E2A2B' : '#262422';
                     const showLabel =
@@ -499,7 +520,7 @@ export function MacroAtlas() {
                         key={point.id}
                         role="button"
                         tabIndex={0}
-                        aria-label={`${point.label}: yıllık ${formatTrNumber(point.costEur)} Euro`}
+                        aria-label={`${point.label}: yıllık ${formatTrNumber(point.costEur)} Euro, 100 TL'den patrona ${formatTrNumber(bossShare, 0)} TL`}
                         onClick={() => setSelectedPoint(point)}
                         onKeyDown={(e) => {
                           if (e.key === 'Enter' || e.key === ' ') {
@@ -563,9 +584,9 @@ export function MacroAtlas() {
                   </p>
                 </div>
                 <div>
-                  <p className="text-xs text-[#C4BEB3]">1 TL Maaşa Patron Kârı</p>
+                  <p className="text-xs text-[#C4BEB3]">100 TL’den Patrona Kalan</p>
                   <p className="font-mono text-xl font-bold text-[#D47A72] tabular-nums mt-1">
-                    {formatTrNumber(1 / selectedPoint.ratio, 2)} TL
+                    {formatTrNumber(getBossShareOf100(selectedPoint.ratio), 0)} TL
                   </p>
                 </div>
               </div>
@@ -618,6 +639,6 @@ export function MacroAtlas() {
           yapıyorsan, aradaki fark neden senin yaşamına değil de kâr tablolarına yazılıyor?
         </p>
       </div>
-    </section>
+    </Wrapper>
   );
 }
